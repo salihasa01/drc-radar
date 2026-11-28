@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-11-28T04:52:49.311343+00:00",
+ "generated_at": "2026-11-28T13:55:16.384820+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "source": "Al Jazeera",
@@ -35,10 +35,43 @@
   {
    "source": "AP",
    "ok": true,
-   "count": 17
+   "count": 18
   }
  ],
  "items": [
+  {
+   "id": "7e8b929f66a224f4",
+   "title": "The perfect storm behind Congo’s deadliest Ebola outbreak",
+   "summary": "Patients and health workers pay a staggering cost as war and a failing health system collide with a deadly virus.",
+   "link": "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-28T11:27:34+00:00",
+   "found": "2026-11-28T13:55:10.429612+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "outbreak",
+    "war"
+   ],
+   "title_tr": "Kongo'daki en ölümcül Ebola salgınının ardındaki mükemmel fırtına",
+   "summary_tr": "Savaş ve başarısız bir sağlık sistemi ölümcül bir virüsle çarpıştığında hastalar ve sağlık çalışanları ağır bir bedel ödüyor."
+  },
+  {
+   "id": "a1309e69db04dcb3",
+   "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
+   "summary": "The trial targets the less common Bundibugyo strain behind the Ebola outbreak in neighbouring DRC.",
+   "link": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-28T07:22:17+00:00",
+   "found": "2026-11-28T13:55:10.434542+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "outbreak"
+   ],
+   "title_tr": "Uganda, Afrika'da ilk kez mRNA Ebola aşısı denemesine başlıyor",
+   "summary_tr": "Deneme, komşu Demokratik Kongo Cumhuriyeti'ndeki (DKC) Ebola salgınının arkasındaki daha az yaygın Bundibugyo suşunu hedef alıyor."
+  },
   {
    "id": "f47deb9c47023d2f",
    "title": "RDC: l'armée ougandaise annonce son retrait dans l'Est, Kinshasa et Kampala tentent d'apaiser les tensions",
