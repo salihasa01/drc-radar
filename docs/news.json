@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-11-29T11:34:01.074322+00:00",
+ "generated_at": "2026-11-29T19:58:47.674758+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "source": "Reuters",
@@ -35,10 +35,76 @@
   {
    "source": "AP",
    "ok": true,
-   "count": 29
+   "count": 100
   }
  ],
  "items": [
+  {
+   "id": "a4ebcc035eac4a9e",
+   "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
+   "summary": "What does it mean for the country trying to control its rapidly spreading Ebola outbreak?",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-29T19:34:45+00:00",
+   "found": "2026-11-29T19:58:35.653168+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "m23",
+    "outbreak",
+    "violence"
+   ],
+   "title_tr": "Yeniden markalaşan M23 grubu, Demokratik Kongo Cumhuriyeti'nde yeni bir şiddet dalgası başlattı",
+   "summary_tr": "Bu, hızla yayılan Ebola salgınını kontrol etmeye çalışan ülke için ne anlama geliyor?"
+  },
+  {
+   "id": "1a4253b5c8ac0989",
+   "title": "RDC: l'épidémie d'Ebola franchit le seuil des 6000 morts",
+   "summary": "En RDC, l'épidémie d'Ebola vient de franchir un cap tragique : plus de 6 000 morts. C'est le dernier bilan du gouvernement congolais, publié samedi 28 novembre. Une épidémie d'une rapidité inédite, qui touche huit provinces et que la riposte peine toujours à contenir.",
+   "link": "https://www.rfi.fr/fr/afrique/20261129-rdc-l-%C3%A9pid%C3%A9mie-d-ebola-franchit-le-seuil-des-6000-morts",
+   "source": "RFI (FR)",
+   "published": "2026-11-29T18:20:57+00:00",
+   "found": "2026-11-29T19:58:36.334299+00:00",
+   "priority": "high",
+   "tags": [
+    "ebola",
+    "morts"
+   ],
+   "title_tr": "Demokratik Kongo Cumhuriyeti: Ebola salgını 6000 ölüm eşiğini aştı",
+   "summary_tr": "Kongo Demokratik Cumhuriyeti'nde (KDC) Ebola salgını trajik bir eşiği aştı: 6.000'den fazla ölüm. Bu, Kongo hükümetinin 28 Kasım Cumartesi günü yayımladığı son rapordaki rakam. Sekiz ili etkileyen ve müdahale ekiplerinin hâlâ kontrol altına almakta zorlandığı, benzeri görülmemiş bir hızla yayılan bir salgın."
+  },
+  {
+   "id": "9e8af9e526acba5b",
+   "title": "Ebola deaths surpass 6,000 in DR Congo’s worst outbreak",
+   "summary": "Armed conflict and gaps in healthcare hamper containment efforts as researchers race to develop vaccines.",
+   "link": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-11-29T15:13:09+00:00",
+   "found": "2026-11-29T19:58:35.660071+00:00",
+   "priority": "high",
+   "tags": [
+    "deaths",
+    "ebola",
+    "outbreak"
+   ],
+   "title_tr": "Demokratik Kongo Cumhuriyeti'ndeki en kötü salgında Ebola ölümleri 6 bini aştı",
+   "summary_tr": "Silahlı çatışmalar ve sağlık hizmetlerindeki eksiklikler, araştırmacılar aşı geliştirmek için yarışırken kontrol altına alma çabalarını engelliyor."
+  },
+  {
+   "id": "60367be24ad90ec4",
+   "title": "Ebola deaths in Congo exceed 6,000, government data show",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaW9LWmRkbXU0N0xYX1JuWkVYVjhpTkliblIwSmZYa0pLWEU3S2w0ektOQlFqVW03bWgyTkxZV1JVeVFLQWhHZ0xTakt0aHRUV1VPY0FhNzFIMm1JLW1hVDhfUTlEOVdwMFIycUpLdEhPLVhoRTBIUEJROXFjWFNjY3pDYlFBbVNiVnV6OERzMTJadjlwR09Vd29pN0lwNWQ3dmF6eWdVcHR4LUxvM0Y1QkhCRHllMnFWSmRHbXZBR2UzQQ?oc=5",
+   "source": "Reuters",
+   "published": "2026-11-29T12:25:57+00:00",
+   "found": "2026-11-29T19:58:36.946850+00:00",
+   "priority": "high",
+   "tags": [
+    "deaths",
+    "ebola"
+   ],
+   "title_tr": "Hükümet verileri, Kongo'da Ebola ölümlerinin 6 bini aştığını gösteriyor"
+  },
   {
    "id": "abfd7053abf2ce12",
    "title": "As Congo’s Ebola outbreak proves especially deadly for children, a newborn baby survives",
@@ -958,22 +1024,6 @@
    ],
    "title_tr": "Afrika Hastalık Kontrol ve Önleme Merkezi (CDC), Demokratik Kongo Cumhuriyeti'ndeki Ebola salgınının \"hâlâ kontrol altında olmadığını\" söylüyor",
    "summary_tr": "Afrika Hastalık Kontrol ve Önleme Merkezi (CDC) Direktörü, \"Bu salgını şimdi durdurmazsak en kötü Ebola salgını olur\" diyor."
-  },
-  {
-   "id": "675a6e8b06b05884",
-   "title": "Ebola: «L'absence de vaccin explique l'ampleur de cette épidémie», selon Jean Kaseya (Africa CDC)",
-   "summary": "Six mois jour pour jour après le déclenchement de l'épidémie d'Ebola en République démocratique du Congo, le bilan est dramatique : plus de 11 000 contaminations, près de 5 500 morts. Le virus continue de se propager, malgré les moyens considérables mobilisés pour tenter de l'endiguer. Pour en parler, notre invité est Jean Kaseya, directeur général d'Africa CDC, le Centre africain de contrôle et d",
-   "link": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261115-ebola-l-absence-de-vaccin-explique-l-ampleur-de-cette-%C3%A9pid%C3%A9mie-dit-jean-kaseya-africa-cdc",
-   "source": "RFI (FR)",
-   "published": "2026-11-15T13:53:29+00:00",
-   "found": "2026-11-15T16:50:28.790066+00:00",
-   "priority": "high",
-   "tags": [
-    "ebola",
-    "morts"
-   ],
-   "title_tr": "Ebola: Jean Kaseya'ya (Afrika CDC) göre \"Bu salgının boyutunun nedeni, bir aşının olmamasıdır\"",
-   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde Ebola salgınının başlamasından tam altı ay sonra, bilanço dramatik: 11.000'den fazla enfeksiyon vakası, yaklaşık 5.500 ölüm. Virüs, yayılmasını önlemeye yönelik seferber edilen önemli kaynaklara rağmen yayılmaya devam ediyor. Bu konuda konuşmak üzere konuğumuz Afrika Hastalık Kontrol ve Önleme Merkezi (Africa CDC) Genel Müdürü Jean Kaseya."
   }
  ]
 }
