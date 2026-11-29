@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-11-28T21:35:07.221203+00:00",
+ "generated_at": "2026-11-29T02:51:19.201148+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "source": "Al Jazeera",
@@ -30,15 +30,30 @@
   {
    "source": "Reuters",
    "ok": true,
-   "count": 100
+   "count": 99
   },
   {
    "source": "AP",
    "ok": true,
-   "count": 25
+   "count": 30
   }
  ],
  "items": [
+  {
+   "id": "abfd7053abf2ce12",
+   "title": "As Congo’s Ebola outbreak proves especially deadly for children, a newborn baby survives",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZC03M3ROYV80SVRxY25BZlJ5c0tIMWc1Q3FSNVNOby1wM0dJdk1XeUZSOXQtSEZOWGs4OUx3SVRzQWJrWFUzR0YySXA1b3hacE1kQmVwTXdEaWFLaDFhR0pWUkQwQ1FfUW1YNjQ0cEZVN3RYYjBpekUxSGtFSVN0cXRINXJSQ185ZThXVnEtMWhKWG5rX2xJeDdaTi0yYmVlRFBIejcxNWpXeDg1cl9kbWVudUNfRGlJejNqc1NWUEQzQU9LSmxoYXp2TXh1czFQc1lIS2ZSQlFEbEgy?oc=5",
+   "source": "AP",
+   "published": "2026-11-28T18:53:00+00:00",
+   "found": "2026-11-29T02:51:17.529425+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "outbreak"
+   ],
+   "title_tr": "Kongo'daki Ebola salgını çocuklar için özellikle ölümcül olsa da bir yenidoğan bebek hayatta kalıyor"
+  },
   {
    "id": "7e8b929f66a224f4",
    "title": "The perfect storm behind Congo’s deadliest Ebola outbreak",
@@ -1004,22 +1019,6 @@
    ],
    "title_tr": "RDC'de Ebola: Görülmeye başlamasından altı ay sonra salgın yayılmaya devam ediyor",
    "summary_tr": "Geçtiğimiz 15 Mayıs'ta resmen ilan edilen ve şu anda Demokratik Kongo Cumhuriyeti'nin (DKC) doğusunda etkili olan Ebola salgını yayılmaya devam ediyor: Ituri'de patlak vermesinden altı ay sonra, artık Kongo topraklarının sekiz eyaletini etkilemektedir. Tedavi ve aşı geliştirme çalışmaları ilerleme kaydetse de, sahada verilen mücadele çeşitli engellerle karşı karşıya kalmaktadır."
-  },
-  {
-   "id": "1ac3da7d3147fcdb",
-   "title": "My mother told me I would die if I sought treatment for Ebola - I am proof you can survive",
-   "summary": "Fear and misinformation surrounds the Ebola outbreak in DR Congo - Dr Kamwanga's mother was not immune.",
-   "link": "https://www.bbc.co.uk/news/articles/cmvg2e2q28w1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "published": "2026-11-15T00:06:55+00:00",
-   "found": "2026-11-15T02:26:08.807217+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "outbreak"
-   ],
-   "title_tr": "Annem Ebola için tedavi olursam öleceğimi söyledi. Hayatta kalabileceğinizin kanıtıyım.",
-   "summary_tr": "DR Kongo'daki Ebola salgını korku ve yanlış bilgilerle çevrili. Dr. Kamwanga'nın annesi de bundan muaf değildi."
   }
  ]
 }
