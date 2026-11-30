@@ -81,6 +81,7 @@ country_terms:
   - rutshuru
   - walikale
   - tshisekedi
+  - kabila
 
 # Tek başına yeterli terimler (silahlı gruplar, güvenlik aktörleri)
 strong_terms:
@@ -147,6 +148,9 @@ security_terms:
   - war
   - ebola
   - outbreak
+  - espionage 
+  - air defence
+  - uav
   # Fransızca
   - attaque
   - tués
