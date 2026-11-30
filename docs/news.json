@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-11-30T01:53:29.100951+00:00",
+ "generated_at": "2026-11-30T11:08:45.520876+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "source": "Al Jazeera",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 26
+   "count": 23
   },
   {
    "source": "Reuters",
@@ -36,9 +36,110 @@
    "source": "AP",
    "ok": true,
    "count": 100
+  },
+  {
+   "source": "Africa Intelligence",
+   "ok": false,
+   "count": 0
   }
  ],
  "items": [
+  {
+   "id": "dbf13964f2fc8dbe",
+   "title": "Ebola: les certitudes des scientifiques sur une maladie qui n'a pas révélé tous ses secrets",
+   "summary": "L'épidémie d'Ebola a fait plus de 6 000 morts sur plus de 12 000 cas confirmés en République démocratique du Congo (RDC), un peu plus de six mois après sa déclaration mi-mai, mais le bilan réel de cette épidémie, la 17e et la plus meurtrière dans l'histoire du pays, pourrait être bien supérieur. D’une épidémie à l’autre, cette maladie infectieuse découverte il y a 50 ans et hautement mortelle se m",
+   "link": "https://www.rfi.fr/fr/afrique/20261130-ebola-les-certitudes-des-scientifiques-sur-une-maladie-qui-n-a-pas-r%C3%A9v%C3%A9l%C3%A9-tous-ses-secrets",
+   "source": "RFI (FR)",
+   "published": "2026-11-30T08:29:28+00:00",
+   "found": "2026-11-30T11:08:25.050496+00:00",
+   "priority": "high",
+   "tags": [
+    "ebola",
+    "morts"
+   ],
+   "title_tr": "Ebola: Bilim insanlarının, tüm sırlarını henüz açıklamamış bir hastalık hakkındaki kesin bilgileri",
+   "summary_tr": "Ebola salgını, Mayıs ayının ortasında ilan edilmesinden yaklaşık altı ay sonra Demokratik Kongo Cumhuriyeti'nde (DKC) 12.000'den fazla doğrulanmış vaka arasında 6.000'den fazla kişinin ölümüne neden oldu, ancak ülkenin tarihinde 17. ve en ölümcül olan bu salgının gerçek bilançosu çok daha yüksek olabilir. 50 yıl önce keşfedilen ve ölümcüllük oranı yüksek olan bu bulaşıcı hastalık, salgından salgına geçiş yaparak yayılıyor."
+  },
+  {
+   "id": "588b4a57eeea0a3d",
+   "title": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVXFkWjdUY1ZzTW1kcWh6MFFndTBiR0w5WWFWbm9IVFctcVFXQnVJQVB2Tmxaa0RxWjdFVXllMW1HLS1iVG1KbnNmWXBEcm1yeVhYX01zemJIa2xhWGhoN3laQjAxcmxIM1hMUGFoRG1VZ0hVYlVOenM2TmY4dkN4TzZMUUR3RGdSa3FvbzA5REZONnNqYjdtbXRheDRNdV84VlNmYkFkd1ozWjg?oc=5",
+   "source": "AP",
+   "published": "2026-11-30T07:47:00+00:00",
+   "found": "2026-11-30T11:08:26.086030+00:00",
+   "priority": "high",
+   "tags": [
+    "deaths",
+    "ebola",
+    "outbreak"
+   ],
+   "title_tr": "Kongo'daki Ebola salgınında ölü sayısı 6 bine ulaşırken sağlık çalışanları saldırılara maruz kalıyor"
+  },
+  {
+   "id": "4e62080915407fa1",
+   "title": "The psychologists helping Congo's Ebola patients survive isolation",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUWNEUWZVYWJwUVpLbWZLMUEyZERNTmplUlJMaTRCeUFTOFZNVmFlRklpdDFTYl9POXA1SmMxb3pfUjdRTzhNQ2NYU0poUUlGUGk1OFlqUW8wREl3dmVyV1FWVWxab2lvWlZCYVpOLXN1M0V5U3hLMExfTnJQMWk5d1JfQVo2SEMxSEY4MXRkY2lzeVBqaGl6anlHV1k3eXplODNZbEtCVVJjd1NMNnhmWjBSVnBTOHVEQk1WcnViVjdMVDhIekZFZFNua3RSUQ?oc=5",
+   "source": "Reuters",
+   "published": "2026-11-30T07:03:00+00:00",
+   "found": "2026-11-30T11:08:25.506579+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola"
+   ],
+   "title_tr": "Kongo'daki Ebola hastalarının izolasyondan sağ çıkmasına yardımcı olan psikologlar"
+  },
+  {
+   "id": "a389d3f364e3af6f",
+   "title": "Health clinic attacked as deaths top 6,000 in Congo’s Ebola outbreak",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZVlkS19vdV9jb2h3MmFQRl9lallYTjEydEc0ZmUwWkc2S1BwdTJpclFDNUNXWjlXUk05cGRkNTRCUVNYY2p4TjZWOFVDYXZvdE14cjhFbS1wOFFvMHB2NGQ4MjNweW1zeFpxRngzMFVKZHFWeGlTX3FtcWNYWDRoTndZX0ZfZElvUWFlbi1ySmUyMVBaSlJyY3hhUjREckNWYUpkc05GOHZZVXh4cGljeXh5NXVpc0ZXZWdFYXpfNnpaUQ?oc=5",
+   "source": "AP",
+   "published": "2026-11-30T06:23:00+00:00",
+   "found": "2026-11-30T11:08:26.099309+00:00",
+   "priority": "high",
+   "tags": [
+    "attacked",
+    "deaths",
+    "ebola",
+    "outbreak"
+   ],
+   "title_tr": "Kongo'daki Ebola salgınında ölü sayısı 6 bini aşarken sağlık kliniğine saldırı düzenlendi"
+  },
+  {
+   "id": "a079552b6e7025ac",
+   "title": "Ouganda: le chef de l’armée et fils du président Museveni désapprouve les efforts d’apaisement avec la RDC",
+   "summary": "Muhoozi Kainerugaba, fils du président Yoweri Museveni, potentiel successeur de son père et chef de l'armée, a publiquement désavoué son ministre des Affaires étrangères, après une tentative d’apaisement avec Kinshasa. À l’origine de cette nouvelle passe d’armes : les déclarations provocatrices du général sur la RDC, entre annonce du retrait des troupes ougandaises de Lubero, soutien affiché à la ",
+   "link": "https://www.rfi.fr/fr/afrique/20261130-ouganda-le-chef-de-l-arm%C3%A9e-et-fils-du-pr%C3%A9sident-museveni-d%C3%A9sapprouve-les-efforts-d-apaisement-avec-la-rdc",
+   "source": "RFI (FR)",
+   "published": "2026-11-30T04:11:40+00:00",
+   "found": "2026-11-30T11:08:25.057063+00:00",
+   "priority": "normal",
+   "tags": [
+    "armee",
+    "wazalendo"
+   ],
+   "title_tr": "Uganda: Ordu komutanı ve Cumhurbaşkanı Museveni'nin oğlu, Demokratik Kongo Cumhuriyeti ile barışma çabalarını onaylamıyor",
+   "summary_tr": "Başkan Yoweri Museveni'nin oğlu, babasının potansiyel halefi ve ordu komutanı Muhoozi Kainerugaba, Kinşasa ile gerilimi azaltma girişiminin ardından Dışişleri Bakanını alenen reddetti. Bu yeni söz düellosunun kaynağı, generalin Demokratik Kongo Cumhuriyeti (DRC) hakkındaki kışkırtıcı açıklamalarıdır. Bu açıklamalar, Uganda birliklerinin Lubero'dan çekileceğinin duyurulması ile"
+  },
+  {
+   "id": "86701f5a6a27bdb9",
+   "title": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
+   "summary": "Ebola has killed 6,025 people in the Democratic Republic of Congo since its worst outbreak began just over six months ago, according to official figures showed on Sunday, out of 12,254 recorded cases. Health and humanitarian sources said the actual toll could be higher because conflict has hampered patient tracking.",
+   "link": "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
+   "source": "France 24",
+   "published": "2026-11-30T03:51:47+00:00",
+   "found": "2026-11-30T11:08:24.814384+00:00",
+   "priority": "high",
+   "tags": [
+    "ebola",
+    "killed",
+    "outbreak"
+   ],
+   "title_tr": "Ebola'dan ölenlerin sayısı, Demokratik Kongo Cumhuriyeti'nde (DKC) şimdiye kadarki en kötü salgında 6 bini aştı",
+   "summary_tr": "Pazar günü açıklanan resmi rakamlara göre, altı ay kadar önce başlayan en kötü salgınından bu yana Ebola Demokratik Kongo Cumhuriyeti'nde 12.254 kayıtlı vaka arasından 6.025 kişinin ölümüne neden oldu. Sağlık ve insani yardım kaynakları, çatışmaların hastaların takibini engellediği için gerçek sayının daha yüksek olabileceğini söyledi."
+  },
   {
    "id": "47faa52e63d7bbae",
    "title": "Épidémie d'Ebola : la barre des 6 000 morts franchie en RD Congo",
@@ -51,7 +152,9 @@
    "tags": [
     "ebola",
     "morts"
-   ]
+   ],
+   "title_tr": "Ebola salgını: Demokratik Kongo Cumhuriyeti'nde 6.000 ölüm sınırını aştı",
+   "summary_tr": "Pazar günü Kongo makamlarının açıkladığı son rakamlara göre, Ebola salgını mayıs ayının ortasından bu yana tespit edilen 12.000'den fazla vakada 6.000'den fazla kişinin ölümüne neden oldu. DSÖ, salgını kontrol altına almak için Pazartesi günü Demokratik Kongo Cumhuriyeti'nin doğusunda iki deneysel aşının testlerine başlanacağını duyurdu."
   },
   {
    "id": "a4ebcc035eac4a9e",
@@ -977,36 +1080,6 @@
    ],
    "title_tr": "RDC'de Ebola: Salgın altı ayda 5.400'den fazla kişinin ölümüne neden oldu",
    "summary_tr": "🇨🇩 Demokratik Kongo Cumhuriyeti'nde, sağlık yetkililerinin son verilerine göre Ebola salgını altı ay içinde tespit edilen 11.197 vakanın 5.471'inin ölümüne neden oldu. 15 Mayıs'ta ilan edilen bu 17. salgın, ülke tarihindeki en ölümcül salgın."
-  },
-  {
-   "id": "2e022e06b887e218",
-   "title": "RDC: Grève contre l’interdiction des baleinières en bois et pour exiger une «décision concertée» avec Kinshasa",
-   "summary": "En RDC, les armateurs de baleinières en bois décrètent une grève générale de la navigation à partir de ce 16 novembre pour dénoncer leur interdiction à compter du 15 novembre. « C'est difficile d’avoir une embarcation métallique en deux mois ou trois mois », conteste un représentant de cette profession très critiquée suite aux nombreux naufrages fluviaux des dernières années. « Ces morts d'hommes ",
-   "link": "https://www.rfi.fr/fr/afrique/20261116-rdc-gr%C3%A8ve-contre-l-interdiction-des-baleini%C3%A8res-en-bois-et-pour-exiger-une-d%C3%A9cision-concert%C3%A9e-avec-kinshasa",
-   "source": "RFI (FR)",
-   "published": "2026-11-16T08:54:57+00:00",
-   "found": "2026-11-16T18:46:51.367838+00:00",
-   "priority": "high",
-   "tags": [
-    "morts"
-   ],
-   "title_tr": "DRC: Ahşap kayıkların yasaklanmasına karşı ve Kinşasa ile \"ortak bir karar\" talep etmek için grev",
-   "summary_tr": "KDC'de ahşap kayık sahipleri, 15 Kasım'dan itibaren geçerli olacak yasaklamayı protesto etmek amacıyla 16 Kasım'dan itibaren genel bir sefer grevi ilan ettiler. Son yıllarda yaşanan çok sayıda nehir kazasının ardından yoğun eleştirilere maruz kalan bu mesleğin bir temsilcisi, \"İki veya üç ay içinde metal bir tekneye sahip olmak zor\" diyerek itiraz ediyor. \"Bu insan ölümleri"
-  },
-  {
-   "id": "e4ad3f615228930a",
-   "title": "Congo Ebola outbreak not under control six months in, says Africa CDC",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BNERXQU1KRXUxN1dzUWlnZjU0bDZ1MWZvTFFSOUZLd3lJUl9ZVHdaNG1taUJxUFU0Z192Q2pCQjgyZTgxcFYwSUUyQ1BqTFJrTzEtQ1FxdTlUVG1WYXRzME1xMHpkVWs?oc=5",
-   "source": "Reuters",
-   "published": "2026-11-16T02:42:32+00:00",
-   "found": "2026-11-16T08:19:55.667426+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "outbreak"
-   ],
-   "title_tr": "Afrika Hastalık Kontrol ve Önleme Merkezi (CDC), Kongo'daki Ebola salgınının altı aydır kontrol altına alınamadığını söylüyor"
   }
  ]
 }
