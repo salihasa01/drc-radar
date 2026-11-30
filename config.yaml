@@ -45,8 +45,9 @@ sources:
   - name: AP
     url: https://news.google.com/rss/search?q=(Congo+OR+DRC+OR+M23+OR+Kivu)+site:apnews.com+when:7d&hl=en-US&gl=US&ceid=US:en
   - name: Africa Intelligence
-    url: https://feeds.feedburner.com/AfricaIntelligence
-  # Örnek: yeni kaynak eklemek
+    url: https://www.africaintelligence.com/info/rss
+
+
   # - name: The Guardian
   #   url: https://www.theguardian.com/world/drc/rss
 
