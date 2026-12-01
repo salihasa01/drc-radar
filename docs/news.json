@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-01T00:15:46.428937+00:00",
+ "generated_at": "2026-12-01T16:28:15.205154+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 31
+   "count": 33
   },
   {
    "source": "Al Jazeera",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "source": "Reuters",
@@ -44,6 +44,67 @@
   }
  ],
  "items": [
+  {
+   "id": "a2d1a28e6cb2f5e7",
+   "title": "Congo rebels pause southern advance towards strategic city after key gains",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQktOV3hld00yOHBRVkh6X3JkU1liZVF3dUdLU3VxMlV4TGFIeVFCZGtOSmhlWWprcDNjZnZkZXNHSkZIOC1zTFBVeTBWejVnU1FVYVY3MUlJdGZSeDh5LUtFdW5qd1BRSGJTNElTVmZ0MFd3YmgxaXJNcmgxc2ZaR3B3UUdwUFJDZndleUZrczJkODItWXR6V2xtbEJBbW02STRTZHhpS3FHdXF6UjBtb1p0RDJXdmFDRVhmTlZEams?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-01T15:45:40+00:00",
+   "found": "2026-12-01T16:28:02.680588+00:00",
+   "priority": "normal",
+   "tags": [
+    "rebels"
+   ],
+   "title_tr": "Kongo'daki isyancılar önemli kazanımların ardından stratejik şehre doğru güneydeki ilerlemelerine ara verdi"
+  },
+  {
+   "id": "6a35c28ddb70e601",
+   "title": "Est de la RDC: le CICR alerte sur les conséquences humanitaires des combats dans le Sud-Kivu",
+   "summary": "Au Sud-Kivu, les affrontements se poursuivent entre le nouveau groupe politico-militaire (FRN) de l'ancien président Joseph Kabila, soutenu par le Rwanda, et l’armée congolaise et ses alliés. Le FRN est entré le 29 novembre dans la localité de Luvungi, à environ 65 km au nord d’Uvira, provoquant d’importants mouvements de population. Une situation sécuritaire dégradée qui inquiète le Comité intern",
+   "link": "https://www.rfi.fr/fr/afrique/20261201-est-de-la-rdc-le-cicr-alerte-sur-les-cons%C3%A9quences-humanitaires-des-combats-dans-le-sud-kivu",
+   "source": "RFI (FR)",
+   "published": "2026-12-01T15:05:46+00:00",
+   "found": "2026-12-01T16:28:02.174214+00:00",
+   "priority": "normal",
+   "tags": [
+    "affrontements",
+    "armee",
+    "combats"
+   ],
+   "title_tr": "Kongo Demokratik Cumhuriyeti'nin doğusu: Uluslararası Kızılhaç Komitesi (ICRC), Güney Kivu'daki çatışmaların insani sonuçları konusunda uyarıda bulunuyor",
+   "summary_tr": "Güney Kivu'da, eski Cumhurbaşkanı Joseph Kabila'nın Ruanda destekli yeni siyasi-askeri grubu (FRN) ile Kongo ordusu ve müttefikleri arasındaki çatışmalar devam ediyor. FRN, 29 Kasım'da Uvira'nın yaklaşık 65 km kuzeyindeki Luvungi kasabasına girerek önemli nüfus hareketlerine neden oldu. Güvenlik durumunun kötüleşmesi Uluslararası Kızılhaç Komitesi'ni endişelendiriyor"
+  },
+  {
+   "id": "1c975e1b162c1ba1",
+   "title": "Testing of Ebola vaccine begins in Congo, where more than 6,000 people have died",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQzhQOTlZOXl6WFVfSU1ZbVhyUXM0X2JyWVpTSXZ5OVYyNHdkWFFxRTZzRlZiUVNhLXgwU2JHUG1SOEJub1dOZ3JZSmplaWNEbWlEcW1uRFVWbDE2Q2dGTl9JVkt3M0ZVcmM2VXBtY3NuQUVJVmw2Y0lnVDBYNFNCZG5IT0hmUlFzeEJ0N3N3?oc=5",
+   "source": "AP",
+   "published": "2026-12-01T13:50:00+00:00",
+   "found": "2026-12-01T16:28:03.272310+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola"
+   ],
+   "title_tr": "Ebola aşısının testleri, 6.000'den fazla kişinin öldüğü Kongo'da başlıyor"
+  },
+  {
+   "id": "8ca5df91fbb5ee37",
+   "title": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
+   "summary": "This is the most significant advance since former President Joseph Kabila was named leader of the new rebel alliance.",
+   "link": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "published": "2026-12-01T11:29:49+00:00",
+   "found": "2026-12-01T16:28:01.512680+00:00",
+   "priority": "normal",
+   "tags": [
+    "rebel",
+    "rebels"
+   ],
+   "title_tr": "Kabila liderliğindeki isyancıların Demokratik Kongo Cumhuriyeti'nde ilerlemesiyle binlerce kişi Burundi'ye kaçıyor",
+   "summary_tr": "Bu, eski Devlet Başkanı Joseph Kabila'nın yeni isyancı ittifakının lideri olarak atanmasından bu yana kaydedilen en önemli ilerleme."
+  },
   {
    "id": "a3584a3b763b0550",
    "title": "Ebola deaths in DR Congo top 6,000",
@@ -120,6 +181,23 @@
     "fighting"
    ],
    "title_tr": "Yeniden başlayan çatışmalar, Kongo'nun doğusundaki sakinleri kaçmaya zorluyor"
+  },
+  {
+   "id": "58785cd5ecb1813c",
+   "title": "UN peacekeepers patrol eastern Congo following surge in violence and Ebola outbreak",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYngwMHlUeHY0ajNuNGlIa3RQX1hjazlqQVBYMVRKVWl4NXc2ZVZ1ZnhNNUZNS2RJM1B6WkFlRXVZRG9lMkJ4MmV1VG5JSzg5SUlVMFRlT0FKTHk3eE1adi00dFVMS055RURENU85QVk1TEZHM2VuSnNaSThKbktpeW81ekZxc0dfcmF4cWNQR0VwX204NHFzaG04ak9KRk5Pb1BvRzFQNnhOUnZXb2dPTnN5YjJQckI5Y0ZUNGljN2RyV0tYemFtMnQ5LXp1Z2pIZHVybHdPVG0?oc=5",
+   "source": "AP",
+   "published": "2026-11-30T14:33:00+00:00",
+   "found": "2026-12-01T16:28:03.272597+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "outbreak",
+    "peacekeepers",
+    "violence"
+   ],
+   "title_tr": "BM barış güçleri, şiddet olaylarındaki artış ve Ebola salgınının ardından Doğu Kongo'da devriye geziyor"
   },
   {
    "id": "dbf13964f2fc8dbe",
@@ -1093,35 +1171,6 @@
    ],
    "title_tr": "DR Kongo'daki rakip barış girişimleri doğudaki şiddeti durduramıyor",
    "summary_tr": "Siviller çatışmanın bedelini ödemeye devam ederken, diplomatik çabalarla Doğu Demokratik Kongo Cumhuriyeti'ndeki (DCC) çatışmaları sona erdirmeye çalışılıyor."
-  },
-  {
-   "id": "b635c86e15a7b994",
-   "title": "Congo's Ebola outbreak is spreading and killing at a record pace",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOEFWMzBNRHVFZGVza1RSRXBVZkxZZlJuUmI3cDYzc1Z0RU4xTmZvM0lWZzBTdFRCXzlaUURKQTBRX2FBakk2eWtXN1JYelhKNjdvRmd1TDZxUFJCQ3puQ0lYOW5aYzd2cmF3YUxCaGtONUE4YXJPc1VRQmY0dGp1NjBZTzFSYUJUdHFramt0SEV1Tmx5TGVlUG1hVHlFbjh1WTdvUWR4N2NCRExCT1lVM1FUZjFiM0ZPeTkxTHJ5Z2w2M3pK?oc=5",
-   "source": "Reuters",
-   "published": "2026-11-17T10:45:45+00:00",
-   "found": "2026-11-17T10:58:54.740815+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "outbreak"
-   ],
-   "title_tr": "Kongo'daki Ebola salgını rekor bir hızla yayılıyor ve can alıyor"
-  },
-  {
-   "id": "3d84ef2ed8b6a4d8",
-   "title": "Barrick furloughing some Congo mine personnel over Ebola concerns",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWmtOMFNJRmJpM1ZqTkhVendhX3EyRnRlYjExbFNielVOQzdtVnQtcDZ0eHN0NXM3QXRqd2RGckNYWDhKNVFtMExLbGgwRVNIVjBkd2VicWYwcDN3cnJxTmhRRWthdTRLYTVfMEVZN0VoY3l1WlVTLVZXUnU0S1p2cnZVblFwc2ZXNzNKRzlQNlJpLWI3SEw5WTZrX0RUZ25NdFZMZ1M2Ri16YTRPQU1TYVFtaXVXb0c2NU9fU2ZiaHp2NmRlOHVPVlNiTUtCV1VzT3Y4?oc=5",
-   "source": "Reuters",
-   "published": "2026-11-17T07:35:00+00:00",
-   "found": "2026-11-17T10:58:54.740684+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola"
-   ],
-   "title_tr": "Barrick, Ebola endişeleri nedeniyle bazı Kongo maden personelini izne ayırıyor"
   }
  ]
 }
