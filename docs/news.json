@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-01T16:28:15.205154+00:00",
+ "generated_at": "2026-12-02T14:03:38.389245+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "source": "Reuters",
@@ -44,6 +44,116 @@
   }
  ],
  "items": [
+  {
+   "id": "03f34d696ff3df67",
+   "title": "RD Congo : le groupe politico-militaire FRN se rapproche d'Uvira",
+   "summary": "Dans l'Est de la RDC, les affrontements se poursuivent entre le FRN de l'ancien président Joseph Kabila, soutenu par le Rwanda et l'armée congolaise et ses alliés. Le FRN est entré dans la localité de Luvungi à environ 65 kilomètres au nord d’Uvira, provoquant un déplacement de population.",
+   "link": "https://www.france24.com/fr/vid%C3%A9o/20261202-rd-congo-le-groupe-politico-militaire-frn-se-rapproche-d-uvira",
+   "source": "France 24 (FR)",
+   "published": "2026-12-02T12:01:36+00:00",
+   "found": "2026-12-02T14:03:20.136726+00:00",
+   "priority": "normal",
+   "tags": [
+    "affrontements",
+    "armee"
+   ],
+   "title_tr": "Demokratik Kongo Cumhuriyeti: FRN siyasi-askeri grubu Uvira'ya yaklaşıyor",
+   "summary_tr": "DRC'nin doğusunda, Ruanda tarafından desteklenen eski Cumhurbaşkanı Joseph Kabila'nın FRN'si ile Kongo ordusu ve müttefikleri arasındaki çatışmalar devam ediyor. FRN, Uvira'nın yaklaşık 65 kilometre kuzeyindeki Luvungi kasabasına girerek nüfusun yerinden edilmesine neden oldu."
+  },
+  {
+   "id": "557e6a8ae48bc67a",
+   "title": "Meet the Congolese coders using AI to save school records from war",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xRG5mdHFNcHVRMUtTZUQ3N0d4M0FoLXhGV3VCbWxQSkRIbFdDY1BCS2dqN3VlVV9xNTBxdHpFYlM4UGtHNmE1d2lpVWtzNGZMcmxtR3l3OG9HTU9TWTNoOF9LX1EyUQ?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-02T11:56:50+00:00",
+   "found": "2026-12-02T14:03:20.869342+00:00",
+   "priority": "normal",
+   "tags": [
+    "war"
+   ],
+   "title_tr": "Okul kayıtlarını savaştan kurtarmak için yapay zekâ kullanan Kongolu kodlayıcılarla tanışın"
+  },
+  {
+   "id": "78e2c0a80027961c",
+   "title": "Aid cuts, neglected infrastructure worsened Congo Ebola outbreak, Oxfam says",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSzh1ejdrX1FsdG1xaEFYRjgzaC1kN2RsMS1DV0lsRXA4bC1DSmxNUUlVZVJjc0pkc0hIZW9hMy1DQ2pmMV9oTlBHZjY1bk95Q3hWcUlXSWticWFWM2pQNkM2M3ZjTEExaC1WNHAwT1RPZ0NKbkdONC1aRmZoa0VzWWt1cE05NHdNWVhySGl6Y2hhMUc4QmdibFZRV2M3Nkh5QklzQ0kzcTRJUXMtTXpuQzNpR1VKZ1k0TlBVT3Q2Vy1wbW15U0pYLUZaOVJIbGFFZmEzQURuTW8xbmpBSTF3?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-02T10:15:01+00:00",
+   "found": "2026-12-02T14:03:20.856020+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "outbreak"
+   ],
+   "title_tr": "Oxfam'a göre yardım kesintileri ve ihmal edilen altyapı Kongo'daki Ebola salgınını daha da kötüleştirdi"
+  },
+  {
+   "id": "e32dc8e754e1f9c8",
+   "title": "À la Une: Joseph Kabila à l’offensive",
+   "summary": "",
+   "link": "https://www.rfi.fr/fr/podcasts/revue-de-presse-afrique/20261202-%C3%A0-la-une-joseph-kabila-%C3%A0-l-offensive",
+   "source": "RFI (FR)",
+   "published": "2026-12-02T08:00:16+00:00",
+   "found": "2026-12-02T14:03:20.388557+00:00",
+   "priority": "high",
+   "tags": [
+    "offensive"
+   ],
+   "title_tr": "Gündem: Joseph Kabila saldırıya geçiyor"
+  },
+  {
+   "id": "fd213d6e46ea9b31",
+   "title": "«Les rebelles n’ont pas reculé»: des combats signalés au nord d'Uvira, à l'est de la RDC",
+   "summary": "En République démocratique du Congo, la situation était encore tendue mardi 1er décembre à Uvira, dans l’est du pays. Après la prise dimanche soir de la localité de Luvungi - a environ 60 km au nord d’Uvira - par le FRN, anciennement AFC-M23, groupe armé dirigé par l'ancien président Joseph Kabila, des combats se poursuivaient entre forces congolaises et le groupe armé au nord d’Uvira dans la plai",
+   "link": "https://www.rfi.fr/fr/afrique/20261202-les-rebelles-n-ont-pas-recul%C3%A9-des-combats-signal%C3%A9s-au-nord-d-uvira-%C3%A0-l-est-de-la-rdc",
+   "source": "RFI (FR)",
+   "published": "2026-12-02T01:53:34+00:00",
+   "found": "2026-12-02T14:03:20.394408+00:00",
+   "priority": "normal",
+   "tags": [
+    "combats",
+    "m23",
+    "rebelles"
+   ],
+   "title_tr": "\"İsyancılar geri çekilmedi\": Demokratik Kongo Cumhuriyeti'nin doğusundaki Uvira'nın kuzeyinde çatışmalar bildirildi",
+   "summary_tr": "Demokratik Kongo Cumhuriyeti'nin doğusundaki Uvira'da 1 Aralık Salı günü durum hâlâ gergindi. Pazar akşamı Uvira'nın yaklaşık 60 km kuzeyindeki Luvungi kasabasının eski Devlet Başkanı Joseph Kabila liderliğindeki silahlı grup FRN (eski adıyla AFC-M23) tarafından ele geçirilmesinin ardından, Kongo kuvvetleri ile silahlı grup arasında Uvira'nın kuzeyindeki ovada çatışmalar devam etti."
+  },
+  {
+   "id": "5b02610b21b549de",
+   "title": "Ghana banks hit by cyberattacks",
+   "summary": "In tonight's edition: Ghana says it has identified hackers behind cyberattacks that disrupted banking services and restricted withdrawals. Also, testing has started for the first vaccine developed specifically for the Bundibugyo strain of Ebola in DR Congo. And in the east of the country, the FRN rebel group, formerly known as the M23, has launched a new offensive in the province of South Kivu.",
+   "link": "https://www.france24.com/en/ghana-banks-hit-by-cyber-attacks",
+   "source": "France 24",
+   "published": "2026-12-01T21:28:49+00:00",
+   "found": "2026-12-02T14:03:20.027043+00:00",
+   "priority": "high",
+   "tags": [
+    "ebola",
+    "m23",
+    "offensive",
+    "rebel"
+   ],
+   "title_tr": "Gana bankaları siber saldırılara uğradı",
+   "summary_tr": "Bu akşamki bölümde: Gana, bankacılık hizmetlerini aksatan ve para çekme işlemlerini kısıtlayan siber saldırıların arkasındaki bilgisayar korsanlarını tespit ettiğini açıkladı. Ayrıca Demokratik Kongo Cumhuriyeti'nde Ebola'nın Bundibugyo türüne özel olarak geliştirilen ilk aşının testlerine başlandı. Ülkenin doğusunda ise eskiden M23 olarak bilinen FRN isyancı grubu, Güney Kivu eyaletinde yeni bir saldırı başlattı."
+  },
+  {
+   "id": "6269dfdd1bd79364",
+   "title": "Rebel leader Kabila accuses Congo of attacks on rebels following clashes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObnpfSzhPSE9iWUd0NGFKX1MyTUpfUjBUWDFUVWk0M0wwRzBxWFIyTUdVSmFweWZhVklHT2Z6c1hGQTF5WnBNWDVGWWowTGxPeWhaUlFYZmpGZm55aWJxNGYyUEhTbnlZbWExOXlRTWs4N2FVdDJ4dlFadVRENXlfX0Z6alNaTEZhTXpsMG54TmRXTE9BRVZqSA?oc=5",
+   "source": "AP",
+   "published": "2026-12-01T18:47:00+00:00",
+   "found": "2026-12-02T14:03:21.689533+00:00",
+   "priority": "normal",
+   "tags": [
+    "clashes",
+    "rebel",
+    "rebels"
+   ],
+   "title_tr": "İsyancı lider Kabila, çatışmaların ardından Kongo'yu isyancılara yönelik saldırılarla suçluyor"
+  },
   {
    "id": "a2d1a28e6cb2f5e7",
    "title": "Congo rebels pause southern advance towards strategic city after key gains",
@@ -1107,70 +1217,6 @@
    ],
    "title_tr": "KDC'de Ebola: MSF, Güney Kivu'daki çatışmalar nedeniyle bir hastanenin faaliyetlerini başka bir yere taşımak zorunda kaldı",
    "summary_tr": "Demokratik Kongo Cumhuriyeti'nde (DKC), Kongo ordusu (FARDC) ile eski Cumhurbaşkanı Joseph Kabila liderliğindeki ve Kigali tarafından desteklenen siyasi-askeri bir hareket olan Ulusu Yeniden Kurma Cephesi (FRN) arasında, ayın başından bu yana Kuzey Kivu eyaletine komşu olan Güney Kivu eyaletinin kuzeyinde çatışmalar yaşanmaktadır. Bu durum, önemli nüfus hareketlerine neden olmuştur."
-  },
-  {
-   "id": "6be1dd5e21f620a8",
-   "title": "Est de la RDC: des attaques attribuées aux ADF font au moins 75 morts",
-   "summary": "En République démocratique du Congo (RDC), une nouvelle flambée de violence est attribuée aux ADF, ce groupe armé jihadiste qui sévit dans l’est du pays. En une semaine, 75 civils ont été tués lors d’attaques sur différentes localités du territoire de Mambasa, dans la province de l’Ituri. La dernière a eu lieu en fin de matinée samedi 14 novembre à Ekatu.",
-   "link": "https://www.rfi.fr/fr/afrique/20261118-est-de-la-rdc-des-attaques-attribu%C3%A9es-aux-adf-font-au-moins-75-morts",
-   "source": "RFI (FR)",
-   "published": "2026-11-18T10:15:45+00:00",
-   "found": "2026-11-18T10:30:01.282432+00:00",
-   "priority": "high",
-   "tags": [
-    "adf",
-    "morts",
-    "tues",
-    "violence"
-   ],
-   "title_tr": "Doğu Demokratik Kongo Cumhuriyeti: ADF'ye atfedilen saldırılarda en az 75 kişi öldü",
-   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde (DKC), ülkenin doğusunda faaliyet gösteren silahlı cihatçı grup ADF'ye yeni bir şiddet dalgası atfediliyor. Bir hafta içinde, Ituri eyaletindeki Mambasa bölgesinin çeşitli yerleşim yerlerine düzenlenen saldırılarda 75 sivil öldürüldü. Son saldırı, 14 Kasım Cumartesi günü sabahın geç saatlerinde Ekatu'da gerçekleşti."
-  },
-  {
-   "id": "cdf14802ffb22f3e",
-   "title": "RDC: l'armée dément avoir bombardé une ferme appartenant à Joseph Kabila",
-   "summary": "Commandant de la 22e région militaire de RDC, le général Eddy Kapend a affirmé, mardi 17 novembre, que l'armée congolaise n'avait pas attaqué une ferme située à proximité de Lubumbashi appartenant à Joseph Kabila, contrairement à ce qu'affirme le Front pour la refondation de la nation (FRN) dirigé par l'ancien président.",
-   "link": "https://www.rfi.fr/fr/afrique/20261118-rdc-l-arm%C3%A9e-d%C3%A9ment-avoir-bombard%C3%A9-une-ferme-appartenant-%C3%A0-joseph-kabila",
-   "source": "RFI (FR)",
-   "published": "2026-11-18T03:59:54+00:00",
-   "found": "2026-11-18T10:30:01.285246+00:00",
-   "priority": "high",
-   "tags": [
-    "armee",
-    "attaque"
-   ],
-   "title_tr": "KDC: Ordu, Joseph Kabila'ya ait bir çiftliğe bomba attığını reddetti",
-   "summary_tr": "DRC'nin 22. Askeri Bölgesi Komutanı General Eddy Kapend, 17 Kasım Salı günü, eski Devlet Başkanı Joseph Kabila'nın liderliğindeki Ulusu Yeniden Kurma Cephesi'nin (FRN) iddialarının aksine, Kongo ordusunun Lubumbashi yakınlarındaki ve Kabila'ya ait bir çiftliğe saldırmadığını söyledi."
-  },
-  {
-   "id": "e097b5aa387210c0",
-   "title": "UN appeals for support as Ebola kills 5,500 people in DRC",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qQnVIUmtZWElqU1lwNTEwY29xLUJ2ck1LbnM3NV9XZnJaQWV0SkEwMXAyZWROeGFERDNqdkFlTW5idWZvVW85V3BhLU1BbENOa1ctRl8zSFNWdHloYmlzMHc3bmZoY0V0alRKS0tTZnFuUDJoU2g0?oc=5",
-   "source": "Reuters",
-   "published": "2026-11-18T03:40:53+00:00",
-   "found": "2026-11-18T10:30:01.750338+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola"
-   ],
-   "title_tr": "BM, Demokratik Kongo Cumhuriyeti'nde (DKC) Ebola'nın 5.500 kişiyi öldürmesi üzerine destek çağrısında bulundu"
-  },
-  {
-   "id": "4931add3adfc7289",
-   "title": "DR Congo’s rival peace efforts fail to halt violence in the east",
-   "summary": "Diplomatic efforts struggle to end fighting in eastern DRC as civilians continue to bear the cost of conflict.",
-   "link": "https://www.aljazeera.com/news/2026/11/18/dr-congos-rival-peace-efforts-fail-to-halt-violence-in-the-east?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-18T00:57:56+00:00",
-   "found": "2026-11-18T02:09:13.461340+00:00",
-   "priority": "normal",
-   "tags": [
-    "fighting",
-    "violence"
-   ],
-   "title_tr": "DR Kongo'daki rakip barış girişimleri doğudaki şiddeti durduramıyor",
-   "summary_tr": "Siviller çatışmanın bedelini ödemeye devam ederken, diplomatik çabalarla Doğu Demokratik Kongo Cumhuriyeti'ndeki (DCC) çatışmaları sona erdirmeye çalışılıyor."
   }
  ]
 }
