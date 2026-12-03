@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-02T14:03:38.389245+00:00",
+ "generated_at": "2026-12-03T16:47:01.889194+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 33
+   "count": 31
   },
   {
    "source": "Al Jazeera",
@@ -25,12 +25,12 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "source": "Reuters",
    "ok": true,
-   "count": 100
+   "count": 96
   },
   {
    "source": "AP",
@@ -44,6 +44,70 @@
   }
  ],
  "items": [
+  {
+   "id": "5d61f5c026c7f346",
+   "title": "New Ebola vaccine now being tested in DRC: Is it a silver bullet?",
+   "summary": "International health advocacy groups welcome rapid progress of the vaccine into human trials amid ongoing outbreak.",
+   "link": "https://www.aljazeera.com/news/2026/12/3/new-ebola-vaccine-now-being-tested-in-drc-is-it-a-silver-bullet?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-03T14:11:29+00:00",
+   "found": "2026-12-03T16:46:44.925381+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "outbreak"
+   ],
+   "title_tr": "Yeni Ebola aşısı şu anda Kongo Demokratik Cumhuriyeti'nde test ediliyor: Sihirli bir çözüm mü?",
+   "summary_tr": "Uluslararası sağlık savunuculuk grupları, devam eden salgının ortasında aşının insan denemelerinde hızla ilerlemesini memnuniyetle karşılıyor."
+  },
+  {
+   "id": "ec446d200238ef18",
+   "title": "RDC: le ministre de l’Intérieur rencontre le cardinal Ambongo suite à une messe empêchée et une manifestation dispersée",
+   "summary": "En République démocratique du Congo (RDC), le ministre de l’Intérieur et vice-Premier ministre, Jacquemain Shabani a rencontré le cardinal Ambongo le 2 décembre 2026. Au cœur de cette entrevue, les récents incidents qui ont impliqué des forces de sécurité et les religieux : à Kinshasa, le 22 novembre, lors de la célébration de la messe du Christ-Roi au stade Tata Raphaël et le 23 novembre avec l’i",
+   "link": "https://www.rfi.fr/fr/afrique/20261203-rdc-le-ministre-de-l-int%C3%A9rieur-rencontre-le-cardinal-ambongo-suite-%C3%A0-une-messe-emp%C3%AAch%C3%A9e-et-une-manifestation-dispers%C3%A9e",
+   "source": "RFI (FR)",
+   "published": "2026-12-03T13:34:43+00:00",
+   "found": "2026-12-03T16:46:45.215341+00:00",
+   "priority": "normal",
+   "tags": [
+    "securite"
+   ],
+   "title_tr": "Demokratik Kongo Cumhuriyeti: İçişleri Bakanı, engellenen kitle ve dağıtılan gösterinin ardından Kardinal Ambongo ile görüştü",
+   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde (DRC), İçişleri Bakanı ve Başbakan Yardımcısı Jacquemain Shabani, 2 Aralık 2026'da Kardinal Ambongo ile bir araya geldi. Bu röportajın merkezinde, güvenlik güçlerinin ve dindar kişilerin dahil olduğu son olaylar yer alıyor: 22 Kasım'da Kinşasa'da, Tata Raphaël stadyumunda Kral İsa ayini kutlamaları sırasında ve 23 Kasım'da i."
+  },
+  {
+   "id": "e7717e726b555d89",
+   "title": "RD Congo : avancée du FRN dans l'est, appels au calme à Uvira",
+   "summary": "À l'est de la République Démocratique du Congo, les combats se poursuivent entre le nouveau groupe politico-militaire (FRN) de l'ancien président Joseph Kabila, soutenu par le Rwanda, et l’armée congolaise et ses alliés. Les autorités tentent de rassurer la population d’Uvira, alors que les rebelles se rapprochent de la ville. La correspondance d'Aurélie Bazzara Kibangula.",
+   "link": "https://www.france24.com/fr/vid%C3%A9o/20261203-rd-congo-avanc%C3%A9e-du-frn-dans-l-est-appels-au-calme-%C3%A0-uvira",
+   "source": "France 24 (FR)",
+   "published": "2026-12-03T10:14:15+00:00",
+   "found": "2026-12-03T16:46:45.124465+00:00",
+   "priority": "normal",
+   "tags": [
+    "armee",
+    "combats",
+    "rebelles"
+   ],
+   "title_tr": "DR Kongo: FRN doğuda ilerliyor, Uvira'da sükunet çağrısı yapıyor",
+   "summary_tr": "Demokratik Kongo Cumhuriyeti'nin doğusunda, eski Devlet Başkanı Joseph Kabila'nın Ruanda tarafından desteklenen yeni siyasi-askeri grubu (FRN) ile Kongo ordusu ve müttefikleri arasında çatışmalar sürüyor. İsyancılar kasabaya yaklaşırken yetkililer Uvira halkını rahatlatmaya çalışıyor. Aurélie Bazzara Kibangula'nın yazışmaları."
+  },
+  {
+   "id": "773b9f9302d21b4b",
+   "title": "RDC: nouvelles attaques des ADF dans le territoire de Mambasa",
+   "summary": "En République démocratique du Congo, le groupe jihadiste ADF a une nouvelle fois attaqué une localité dans la province de l’Ituri. Il s’agit du village de Makumo, situé dans le territoire de Mambasa. Un territoire dans lequel les attaques se multiplient ces dernières semaines. Cette fois-ci, selon les chiffres de la société civile, 11 personnes ont été tuées et plusieurs maisons incendiées.",
+   "link": "https://www.rfi.fr/fr/afrique/20261203-rdc-nouvelles-attaques-des-adf-dans-le-territoire-de-mambasa",
+   "source": "RFI (FR)",
+   "published": "2026-12-03T03:34:06+00:00",
+   "found": "2026-12-03T16:46:45.221432+00:00",
+   "priority": "high",
+   "tags": [
+    "adf",
+    "attaque"
+   ],
+   "title_tr": "DRC: Mambasa bölgesinde yeni ADF saldırıları",
+   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde cihatçı grup ADF bir kez daha Ituri eyaletindeki bir yerleşime saldırdı. Burası Mambasa topraklarında bulunan Makumo köyü. Son haftalarda saldırıların arttığı bir bölge. Sivil toplum rakamlarına göre bu kez 11 kişi öldü, çok sayıda ev yakıldı."
+  },
   {
    "id": "03f34d696ff3df67",
    "title": "RD Congo : le groupe politico-militaire FRN se rapproche d'Uvira",
@@ -1198,25 +1262,6 @@
    ],
    "title_tr": "Ruanda Dışişleri Bakanı, ABD'nin Demokratik Kongo Cumhuriyeti anlaşmasına \"dengesiz bir yaklaşım\" sergilediğini söyledi",
    "summary_tr": "Ruanda Dışişleri Bakanı Olivier Nduhungirehe, FRANCE 24'e verdiği röportajda Trump yönetiminin aracılık ettiği Demokratik Kongo Cumhuriyeti barış anlaşmasını uygulamada \"dengesiz bir yaklaşım\" sergilediğini söyledi. Ayrıca, Uluslararası Frankofoni Örgütü'nün en üst düzey pozisyonuyla ilgili son tartışmanın \"Paris ve Kinşasa'da uydurulduğunu\" söyledi. Son olarak, Ruanda'nın reddedilen sığınmacılara ev sahipliği yapmasına ilişkin anlaşmayı savundu."
-  },
-  {
-   "id": "0e82a805b0dd3977",
-   "title": "Ebola en RDC: MSF forcée de déplacer les activités d'un hôpital suite à des combats dans le Sud-Kivu",
-   "summary": "En République démocratique du Congo (RDC), des affrontements entre l’armée congolaise (FARDC) et le Front pour la refondation de la Nation (FRN), mouvement politico-militaire dirigé par l’ex-président Joseph Kabila et soutenu par Kigali, ont lieu depuis le début du mois dans le nord de la province du Sud-Kivu, limitrophe de celle du Nord-Kivu. Une situation qui a provoqué d’importants mouvements d",
-   "link": "https://www.rfi.fr/fr/afrique/20261119-ebola-rdc-msf-forc%C3%A9e-d%C3%A9placer-activit%C3%A9s-h%C3%B4pital-suite-combats-sud-kivu",
-   "source": "RFI (FR)",
-   "published": "2026-11-19T09:03:12+00:00",
-   "found": "2026-11-19T09:10:36.667777+00:00",
-   "priority": "normal",
-   "tags": [
-    "affrontements",
-    "armee",
-    "combats",
-    "ebola",
-    "fardc"
-   ],
-   "title_tr": "KDC'de Ebola: MSF, Güney Kivu'daki çatışmalar nedeniyle bir hastanenin faaliyetlerini başka bir yere taşımak zorunda kaldı",
-   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde (DKC), Kongo ordusu (FARDC) ile eski Cumhurbaşkanı Joseph Kabila liderliğindeki ve Kigali tarafından desteklenen siyasi-askeri bir hareket olan Ulusu Yeniden Kurma Cephesi (FRN) arasında, ayın başından bu yana Kuzey Kivu eyaletine komşu olan Güney Kivu eyaletinin kuzeyinde çatışmalar yaşanmaktadır. Bu durum, önemli nüfus hareketlerine neden olmuştur."
   }
  ]
 }
