@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-04T09:07:18.142525+00:00",
+ "generated_at": "2026-12-04T18:16:04.972563+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 31
+   "count": 33
   },
   {
    "source": "Al Jazeera",
@@ -25,12 +25,12 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 26
+   "count": 24
   },
   {
    "source": "Reuters",
    "ok": true,
-   "count": 82
+   "count": 73
   },
   {
    "source": "AP",
@@ -44,6 +44,52 @@
   }
  ],
  "items": [
+  {
+   "id": "4f550903c614e633",
+   "title": "Ebola en RDC : la résistance communautaire envers la riposte reste forte à Beni",
+   "summary": "🇨🇩 En RDC, Ebola continue de faire des ravages, avec plus de 6 000 morts. Dans l'Est du pays, les équipes médicales peinent à contenir l'épidémie. Alors qu'un nouveau vaccin est actuellement à l'essai, la méfiance envers la riposte sanitaire complique la lutte.",
+   "link": "https://www.france24.com/fr/vid%C3%A9o/20261204-ebola-en-rdc-la-r%C3%A9sistance-communautaire-envers-la-riposte-reste-forte-%C3%A0-beni",
+   "source": "France 24 (FR)",
+   "published": "2026-12-04T17:53:58+00:00",
+   "found": "2026-12-04T18:15:56.219974+00:00",
+   "priority": "high",
+   "tags": [
+    "ebola",
+    "morts"
+   ],
+   "title_tr": "KDC'de Ebola: Toplumun müdahaleye karşı direnci Beni'de hâlâ güçlü",
+   "summary_tr": "🇨🇩 Demokratik Kongo Cumhuriyeti'nde Ebola, 6.000'den fazla ölümle yıkıma neden olmaya devam ediyor. Ülkenin doğusunda sağlık ekipleri salgını kontrol altına almakta zorlanıyor. Şu anda yeni bir aşı test edilirken, sağlık müdahalesine karşı duyulan güvensizlik mücadeleyi zorlaştırıyor."
+  },
+  {
+   "id": "f9677ea22e81e00e",
+   "title": "Congo’s rebel violence rages on a year after Trump said he ended it",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMDFpdkhxSXhIVTh2b1ZYNnJycllaUmd1M01FVUt3WHlIWXlkQmgwUTVzdnFfbXppZnFuLWtVTXdWRFVqV3UzVzViOUptcERXeWpRTlFQaGRVTVB0M0VfRFpfdG1sakJVZmxVU3Vpd2hGM2RwdnVhWHlrOXA5Z3Zjc2F1Q3IxUGFjUWNnMThjYUw1WUtTZXE1SktseDlORFFY?oc=5",
+   "source": "AP",
+   "published": "2026-12-04T15:35:00+00:00",
+   "found": "2026-12-04T18:15:57.560774+00:00",
+   "priority": "normal",
+   "tags": [
+    "rebel",
+    "violence"
+   ],
+   "title_tr": "Trump'ın sona erdirdiğini söylediği Kongo'daki isyancı şiddeti bir yıl sonra hâlâ sürüyor"
+  },
+  {
+   "id": "9abb1459938c6009",
+   "title": "Hakimi Ballon d'Or africain, drame migratoire au Sénégal, 6 000 morts d'Ebola en RD Congo : l'hebdo Afrique",
+   "summary": "",
+   "link": "https://www.france24.com/fr/afrique/20261204-hakimi-ballon-d-or-africain-drame-migratoire-s%C3%A9n%C3%A9gal-6-000-morts-ebola-rd-congo-l-hebdo-afrique",
+   "source": "France 24 (FR)",
+   "published": "2026-12-04T09:52:16+00:00",
+   "found": "2026-12-04T18:15:56.222362+00:00",
+   "priority": "high",
+   "tags": [
+    "ebola",
+    "morts"
+   ],
+   "title_tr": "Hakimi Afrika Altın Topu'nu kazandı, Senegal'de göç dramı, Demokratik Kongo Cumhuriyeti'nde Ebola'dan 6.000 kişi öldü: Afrika haftalık haberleri"
+  },
   {
    "id": "7f298fd967a8b9ac",
    "title": "Un an après sa ratification, où en est l'accord de paix entre le Rwanda et la RDC?",
@@ -1214,36 +1260,6 @@
    ],
    "title_tr": "Gine'nin Burkina Faso televizyon kanalına getirdiği yasak diplomatik gerilimi tırmandırdı",
    "summary_tr": "Altın madencileri ve Cumhurbaşkanı Mamadi Doumbouya'nın karikatürüyle ilgili diplomatik anlaşmazlık sürerken Konakri'nin Burkina Faso merkezli yayın kuruluşu RTB'yi yasaklamasının ardından Gine ile Burkina Faso arasındaki gerilim artıyor. Bu arada barış taahhütlerine rağmen Demokratik Kongo Cumhuriyeti'nin doğusunda Kongolu güçlerle Ruanda destekli FRN grubu arasında çatışmalar patlak veriyor. Son olarak Etiyopya'da bir girişimci, adet döneminde yaşanan yoksulluğu adet tabusunu kırarak ele alıyor."
-  },
-  {
-   "id": "2af8759a02dd219c",
-   "title": "La RDC fustige l'accord entre le Rwanda et cinq pays de l'UE pour un projet de centre de migrants",
-   "summary": "Cinq pays européens, l’Allemagne, l’Autriche, le Danemark, la Grèce et les Pays-Bas, veulent ouvrir au Rwanda, en 2027, un premier « hub de retour » destiné à des personnes dont la demande d’asile a été rejetée et qui ne peuvent pas être renvoyées dans leur pays d’origine. L’annonce a eu lieu à Vienne la semaine précédente. Un « partenariat » qui a suscité de nombreuses réactions et qui a notammen",
-   "link": "https://www.rfi.fr/fr/afrique/20261120-la-rdc-fustige-l-accord-entre-le-rwanda-et-cinq-pays-de-l-ue-pour-un-projet-de-centre-de-migrants",
-   "source": "RFI (FR)",
-   "published": "2026-11-20T13:07:32+00:00",
-   "found": "2026-11-20T17:34:18.348018+00:00",
-   "priority": "normal",
-   "tags": [
-    "guerre"
-   ],
-   "title_tr": "DRC, Ruanda ile beş AB ülkesi arasında göçmen merkezi projesi için yapılan anlaşmayı kınadı",
-   "summary_tr": "Beş Avrupa ülkesi - Almanya, Avusturya, Danimarka, Yunanistan ve Hollanda - 2027 yılında Ruanda'da, sığınma talepleri reddedilen ve kendi ülkelerine geri gönderilemeyen kişiler için ilk \"geri dönüş merkezini\" açmak istiyor. Duyuru geçen hafta Viyana'da yapıldı. Çok sayıda tepki uyandıran ve özellikle de... bir \"ortaklık\""
-  },
-  {
-   "id": "27184a8939086ba6",
-   "title": "Scientists are learning more about the rare Ebola virus in Congo outbreak",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSlFDZ0t2LWZfOElkUERrS0d5RVdaVERpejI2Q2lYdTNIY0RLSHVqQTM2UFJGVVlYNm9veHRzVHYxRmRyVjVCWlJhRnlXQTRpOF9MYVZ2d180X0tZM09sZnVUbzFJalZBbmVmRjJaUkJrbHpJUjI3Y0cwUl9zTlNuSnhsdHByUXNkOVRxV2RwaEkwYzVBeHJRMXdGY3VIdkJGdXZHOEVONmdWVmFOX2hQSkdFT2J1SjZaUXpsTnZ2UmlOUzdEOEhjOWFLX2U3UjBCb2ZjeA?oc=5",
-   "source": "Reuters",
-   "published": "2026-11-20T11:32:42+00:00",
-   "found": "2026-11-20T17:34:18.834711+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "outbreak"
-   ],
-   "title_tr": "Bilim insanları Kongo'daki salgında görülen nadir Ebola virüsü hakkında daha fazla bilgi ediniyor"
   }
  ]
 }
