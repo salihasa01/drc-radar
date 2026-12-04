@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-03T16:47:01.889194+00:00",
+ "generated_at": "2026-12-04T09:07:18.142525+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -25,12 +25,12 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 24
+   "count": 26
   },
   {
    "source": "Reuters",
    "ok": true,
-   "count": 96
+   "count": 82
   },
   {
    "source": "AP",
@@ -44,6 +44,38 @@
   }
  ],
  "items": [
+  {
+   "id": "7f298fd967a8b9ac",
+   "title": "Un an après sa ratification, où en est l'accord de paix entre le Rwanda et la RDC?",
+   "summary": "Près de six mois après la signature d'un accord de paix entre Kinshasa et Kigali sous la médiation des États-Unis, les présidents rwandais et congolais, Paul Kagame et Félix Tshisekedi, ratifiaient officiellement le texte, le 4 décembre 2025. Un an après exactement, où en est sa mise en oeuvre ?",
+   "link": "https://www.rfi.fr/fr/afrique/20261204-un-an-apr%C3%A8s-sa-ratification-o%C3%B9-en-est-l-accord-de-paix-entre-le-rwanda-et-la-rdc",
+   "source": "RFI (FR)",
+   "published": "2026-12-04T03:51:00+00:00",
+   "found": "2026-12-04T09:07:08.903107+00:00",
+   "priority": "normal",
+   "tags": [
+    "accord de paix"
+   ],
+   "title_tr": "Onaylanmasından bir yıl sonra, Ruanda ile Demokratik Kongo Cumhuriyeti arasındaki barış anlaşması ne durumda?",
+   "summary_tr": "Kinşasa ve Kigali arasında ABD'nin arabuluculuğunda bir barış anlaşmasının imzalanmasından yaklaşık altı ay sonra, Ruanda Cumhurbaşkanı Paul Kagame ve Kongo Cumhurbaşkanı Félix Tshisekedi, 4 Aralık 2023 tarihinde metni resmen onaylamışlardır. Tam bir yıl sonra, anlaşmanın uygulanması ne aşamada?"
+  },
+  {
+   "id": "3d4cd3c50fbda793",
+   "title": "RD Congo : appels au calme à Uvira face à l'avancée du groupe politico-militaire FRN",
+   "summary": "🇨🇩 Uvira sous la menace de l’avancée des rebelles dans l’Est de la RDC. Les combats se poursuivent entre l'armée congolaises et le groupe politico-militaire FRN de Joseph Kabila soutenu par le Rwanda, selon Kinshasa. Face à la progression des rebelles, les autorités tentent de rassurer la population.",
+   "link": "https://www.france24.com/fr/vid%C3%A9o/20261203-rd-congo-appels-au-calme-%C3%A0-uvira-face-%C3%A0-l-avanc%C3%A9e-du-groupe-politico-militaire-frn",
+   "source": "France 24 (FR)",
+   "published": "2026-12-03T17:21:23+00:00",
+   "found": "2026-12-04T09:07:08.671747+00:00",
+   "priority": "normal",
+   "tags": [
+    "armee",
+    "combats",
+    "rebelles"
+   ],
+   "title_tr": "Demokratik Kongo Cumhuriyeti: FRN siyasi-askeri grubunun ilerlemesi karşısında Uvira'da sakinlik çağrıları",
+   "summary_tr": "🇨🇩 Uvira, Demokratik Kongo Cumhuriyeti'nin doğusunda ilerleyen isyancıların tehdidi altında. Kinşasa'ya göre, Kongo ordusu ile Joseph Kabila'nın Ruanda destekli siyasi-askeri grubu FRN arasındaki çatışmalar devam ediyor. Asilerin ilerlemesi karşısında yetkililer halkı sakinleştirmeye çalışıyor."
+  },
   {
    "id": "5d61f5c026c7f346",
    "title": "New Ebola vaccine now being tested in DRC: Is it a silver bullet?",
@@ -1212,56 +1244,6 @@
     "outbreak"
    ],
    "title_tr": "Bilim insanları Kongo'daki salgında görülen nadir Ebola virüsü hakkında daha fazla bilgi ediniyor"
-  },
-  {
-   "id": "082d4325c90a902d",
-   "title": "Ebola en RDC: l'ONG NRC demande «une approche plus globale et inclusive» dans la riposte",
-   "summary": "Le 15 mai 2026, la 17e épidémie d'Ebola était déclarée en RDC. Six mois plus tard, celle-ci poursuit sa progression, le bilan dépassant les 5 500 morts. Malgré les coupes dans les aides publiques, la riposte a drainé d'énormes promesses de dons, avec en tête les États-Unis. Plus de 900 millions de dollars auraient ainsi été décaissés, selon Africa CDC. Mais des ONG assurent, elles, n'avoir reçu qu",
-   "link": "https://www.rfi.fr/fr/afrique/20261120-ebola-en-rdc-l-ong-nrc-demande-une-approche-plus-globale-et-inclusive-dans-la-riposte",
-   "source": "RFI (FR)",
-   "published": "2026-11-20T08:21:37+00:00",
-   "found": "2026-11-20T08:55:18.716120+00:00",
-   "priority": "high",
-   "tags": [
-    "ebola",
-    "morts"
-   ],
-   "title_tr": "Kongo Demokratik Cumhuriyeti'nde Ebola: NRC adlı STK, salgına karşı mücadelede \"daha kapsamlı ve kapsayıcı bir yaklaşım\" talep ediyor",
-   "summary_tr": "15 Mayıs 2026'da Demokratik Kongo Cumhuriyeti'nde 17. Ebola salgını ilan edildi. Altı ay sonra salgın yayılmaya devam ediyor ve ölü sayısı 5.500'ü aşıyor. Kamu yardımlarında yapılan kesintilere rağmen, salgına karşı verilen mücadele, başta ABD olmak üzere çok sayıda bağış taahhüdü aldı. Africa CDC'ye göre, bu şekilde 900 milyon dolardan fazla para harcanmış olduğu söyleniyor. Ancak STK'lar, yalnızca şu kadar bağış aldıklarını belirtiyorlar:"
-  },
-  {
-   "id": "123f4abc75481a57",
-   "title": "Est de la RDC: l'armée congolaise à l'offensive face à des alliés du groupe politico-militaire FRN",
-   "summary": "Dans l'est de la RDC, les affrontements violents se multiplient depuis le début de semaine dans le Sud-Kivu, plus précisément dans les hauts plateaux des territoires d’Uvira et Fizi. L'armée congolaise aidée par les combattants Wazalendo et l’armée burundaise mènent des offensives contre les combattants Twirwaneho, alliés au Front pour la refondation de la nation (FRN), mouvement politico-militair",
-   "link": "https://www.rfi.fr/fr/afrique/20261120-est-de-la-rdc-l-arm%C3%A9e-congolaise-%C3%A0-l-offensive-face-%C3%A0-des-alli%C3%A9s-du-groupe-politico-militaire-frn",
-   "source": "RFI (FR)",
-   "published": "2026-11-20T03:34:13+00:00",
-   "found": "2026-11-20T08:55:18.708520+00:00",
-   "priority": "high",
-   "tags": [
-    "affrontements",
-    "armee",
-    "offensive",
-    "twirwaneho",
-    "wazalendo"
-   ],
-   "title_tr": "Doğu Demokratik Kongo Cumhuriyeti: Kongo ordusu, FRN adlı siyasi-askeri grubun müttefiklerine karşı taarruza geçti",
-   "summary_tr": "Kongo Demokratik Cumhuriyeti'nin doğusunda, Güney Kivu'da, daha özelde Uvira ve Fizi bölgelerinin yüksek platolarında haftanın başından bu yana şiddetli çatışmalar artıyor. Wazalendo savaşçıları ve Burundi ordusunun desteğiyle Kongo ordusu, siyasi-askeri bir hareket olan Ulusu Yeniden Kurma Cephesi (FRN) ile ittifak hâlindeki Twirwaneho savaşçılarına karşı saldırılar düzenliyor."
-  },
-  {
-   "id": "91ca72513d1685f6",
-   "title": "US has 'unbalanced approach' on DR Congo deal, Rwanda's foreign minister says",
-   "summary": "In an interview with FRANCE 24, Rwandan Foreign Minister Olivier Nduhungirehe said the Trump administration had \"an unbalanced approach\" in implementing the DR Congo peace deal it brokered. He also said that the recent row over the Organisation Internationale de la Francophonie's top job was \"manufactured in Paris and Kinshasa\". Finally, he defended a deal for Rwanda to host failed asylum seekers ",
-   "link": "https://www.france24.com/en/tv-shows/t%C3%AAte-%C3%A0-t%C3%AAte/20261119-us-has-unbalanced-approach-on-dr-congo-deal-rwanda-s-foreign-minister-says",
-   "source": "France 24",
-   "published": "2026-11-19T17:07:09+00:00",
-   "found": "2026-11-19T18:31:02.655636+00:00",
-   "priority": "normal",
-   "tags": [
-    "peace deal"
-   ],
-   "title_tr": "Ruanda Dışişleri Bakanı, ABD'nin Demokratik Kongo Cumhuriyeti anlaşmasına \"dengesiz bir yaklaşım\" sergilediğini söyledi",
-   "summary_tr": "Ruanda Dışişleri Bakanı Olivier Nduhungirehe, FRANCE 24'e verdiği röportajda Trump yönetiminin aracılık ettiği Demokratik Kongo Cumhuriyeti barış anlaşmasını uygulamada \"dengesiz bir yaklaşım\" sergilediğini söyledi. Ayrıca, Uluslararası Frankofoni Örgütü'nün en üst düzey pozisyonuyla ilgili son tartışmanın \"Paris ve Kinşasa'da uydurulduğunu\" söyledi. Son olarak, Ruanda'nın reddedilen sığınmacılara ev sahipliği yapmasına ilişkin anlaşmayı savundu."
   }
  ]
 }
