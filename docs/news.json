@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-05T09:34:13.621012+00:00",
+ "generated_at": "2026-12-05T18:38:28.196378+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -30,7 +30,7 @@
   {
    "source": "Reuters",
    "ok": true,
-   "count": 73
+   "count": 71
   },
   {
    "source": "AP",
@@ -44,6 +44,22 @@
   }
  ],
  "items": [
+  {
+   "id": "f4901a336b750a3f",
+   "title": "Un an après l'accord de paix entre le Rwanda et la RDC, les combats se poursuivent dans l'Est",
+   "summary": "Un an après sa signature, où en est l'accord de paix entre le Rwanda et la RDC ? Le 4 décembre 2025, Félix Tshisekedi et Paul Kagame réaffirmaient à Washington, sous l'impulsion de Donald Trump, leur engagement à mettre fin au conflit dans l'est de la République démocratique du Congo. Mais douze mois plus tard, les combats se poursuivent dans l'est du pays. Alors, que reste-t-il de cet accord ?",
+   "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261205-un-an-apr%C3%A8s-l-accord-de-paix-entre-le-rwanda-et-la-rdc-les-combats-se-poursuivent-dans-l-est",
+   "source": "France 24 (FR)",
+   "published": "2026-12-05T18:32:33+00:00",
+   "found": "2026-12-05T18:38:22.528693+00:00",
+   "priority": "normal",
+   "tags": [
+    "accord de paix",
+    "combats"
+   ],
+   "title_tr": "Ruanda ile Demokratik Kongo Cumhuriyeti arasındaki barış anlaşmasından bir yıl sonra Doğu'da çatışmalar devam ediyor",
+   "summary_tr": "İmzalanmasından bir yıl sonra Ruanda ile Demokratik Kongo Cumhuriyeti arasındaki barış anlaşması nerede? 4 Aralık 2025'te Félix Tshisekedi ve Paul Kagame, Donald Trump'ın liderliğinde Washington'da Demokratik Kongo Cumhuriyeti'nin doğusundaki çatışmayı sona erdirme konusundaki kararlılıklarını yeniden teyit ettiler. Ancak on iki ay sonra ülkenin doğusunda çatışmalar devam ediyor. Peki bu anlaşmadan geriye ne kaldı?"
+  },
   {
    "id": "35ba367fbfe98b6f",
    "title": "RDC: l'opération de recensement pour établir des cartes d'identité commence à Kinshasa en décembre",
