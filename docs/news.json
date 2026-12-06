@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-06T08:34:15.222237+00:00",
+ "generated_at": "2026-12-06T17:40:41.376406+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -30,7 +30,7 @@
   {
    "source": "Reuters",
    "ok": true,
-   "count": 52
+   "count": 100
   },
   {
    "source": "AP",
@@ -44,6 +44,56 @@
   }
  ],
  "items": [
+  {
+   "id": "2798d93ff9a55c56",
+   "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb2g1endVVzh1aWNKeHYyUGpibnNNcXdWZkU5Y1BISFZTUHBQMGowOTIxbW8yemo2djAzVElTOFVucVNfNHR0SmVnbXdJRjc3Sy1iX2VqQXg0OGc1RTFCaUE1Y0EzWExRWEEtYUM4dWtqVjNQSkpaMENaSEdtMWhsSEwwTl9ycnVET3VCU1gtcTVPWmtqbzVQSEl3?oc=5",
+   "source": "AP",
+   "published": "2026-12-06T16:19:00+00:00",
+   "found": "2026-12-06T17:40:32.321485+00:00",
+   "priority": "high",
+   "tags": [
+    "attack",
+    "ebola",
+    "killed"
+   ],
+   "title_tr": "DSÖ başkanı, Ebola yardım malzemesi çalışanlarının Kongo'da silahlı saldırıda öldürüldüğünü söyledi"
+  },
+  {
+   "id": "bf050da0f1a1ff99",
+   "title": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola",
+   "summary": "WHO chief says two drivers transporting supplies for the Ebola outbreak were killed in armed attack.",
+   "link": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-06T12:49:19+00:00",
+   "found": "2026-12-06T17:40:30.547408+00:00",
+   "priority": "high",
+   "tags": [
+    "attack",
+    "ebola",
+    "killed",
+    "outbreak"
+   ],
+   "title_tr": "DSÖ, Demokratik Kongo Cumhuriyeti'ndeki şiddetin Ebola'yı kontrol altına almayı \"neredeyse imkansız\" hale getirdiği uyarısında bulundu",
+   "summary_tr": "DSÖ başkanı, Ebola salgını için malzeme taşıyan iki sürücünün silahlı saldırıda öldürüldüğünü söyledi."
+  },
+  {
+   "id": "f02598dc555c897d",
+   "title": "RDC: l'escalade de la violence rend «presque impossible» la lutte contre Ebola, dit l’OMS",
+   "summary": "L'Organisation mondiale de la santé (OMS) a averti, dimanche 6 décembre, que l'escalade de la violence en République démocratique du Congo rendait « presque impossible » la lutte contre l'épidémie d'Ebola qui fait rage dans le pays.",
+   "link": "https://www.rfi.fr/fr/afrique/20261206-rdc-l-escalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola-dit-l-oms",
+   "source": "RFI (FR)",
+   "published": "2026-12-06T12:06:06+00:00",
+   "found": "2026-12-06T17:40:31.036194+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "violence"
+   ],
+   "title_tr": "DSÖ: Demokratik Kongo Cumhuriyeti'nde şiddetin tırmanması Ebola ile mücadeleyi \"neredeyse imkânsız\" hale getiriyor",
+   "summary_tr": "Dünya Sağlık Örgütü (DSÖ), 6 Aralık Pazar günü yaptığı açıklamada, Demokratik Kongo Cumhuriyeti'nde şiddetin tırmanmasının ülkede hızla yayılan Ebola salgınıyla mücadeleyi \"neredeyse imkansız\" hale getirdiğini bildirdi."
+  },
   {
    "id": "8431d22f234420e8",
    "title": "RDC: le chef de l'État procède à une réorganisation du haut commandement des FARDC",
