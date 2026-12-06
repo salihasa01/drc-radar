@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-06T17:40:41.376406+00:00",
+ "generated_at": "2026-12-06T23:57:34.786628+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 23
+   "count": 26
   },
   {
    "source": "Reuters",
@@ -93,6 +93,20 @@
    ],
    "title_tr": "DSÖ: Demokratik Kongo Cumhuriyeti'nde şiddetin tırmanması Ebola ile mücadeleyi \"neredeyse imkânsız\" hale getiriyor",
    "summary_tr": "Dünya Sağlık Örgütü (DSÖ), 6 Aralık Pazar günü yaptığı açıklamada, Demokratik Kongo Cumhuriyeti'nde şiddetin tırmanmasının ülkede hızla yayılan Ebola salgınıyla mücadeleyi \"neredeyse imkansız\" hale getirdiğini bildirdi."
+  },
+  {
+   "id": "a295fa2278c54dfb",
+   "title": "WHO's Tedros says two workers killed carrying Congo relief supplies",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSlpzVWdPX1BRQms5VnVDdGVEbUU0U3JfSUhSR2VrdkxIdVoxZWw3eWFjREwtcldsOUp4azZrMFFKd0t3WVJCYTNJaS04TllHVm9kWUptZkRvaDREVHVxOWNRcDFfMjFtV0Fka1U3YXI3cEJfQVQ5NzFHN29XSnQ0Qm9BUlFYdFhka0pEMi1tQ1oxOERXeUExUXVFQUxKelp5cGMwdDFlYnp3UW9vZlhpNEltdmI5RXpOVmpBbHM2VEhXUzQ?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-06T11:52:26+00:00",
+   "found": "2026-12-06T23:57:31.192741+00:00",
+   "priority": "high",
+   "tags": [
+    "killed"
+   ],
+   "title_tr": "DSÖ'den Tedros, Kongo'ya yardım malzemesi taşıyan iki çalışanın öldürüldüğünü söyledi"
   },
   {
    "id": "8431d22f234420e8",
@@ -1326,22 +1340,6 @@
    ],
    "title_tr": "DSÖ başkanı, Ebola'nın vurduğu Demokratik Kongo Cumhuriyeti bölgesindeki şiddetli çatışmalar sırasında barış çağrısında bulundu",
    "summary_tr": "DSÖ, Demokratik Kongo Cumhuriyeti'ndeki (DKC) bir hastanenin yakınında yaşanan çatışmaların Ebola ile mücadele çalışmalarını aksattığını ve hastaları ile çalışanları \"ciddi bir riske\" maruz bıraktığını bildiriyor."
-  },
-  {
-   "id": "78518b7dcf59bec4",
-   "title": "WHO chief says fighting near Congo Ebola outbreak area disrupts response efforts",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVnZjcE50YXJiLWxXZE5OQldXSndtUVlUbnNJckNPY1lQM1ZpdlExMlNJX08zNFJQbnFYd3FKT3ZZbzBqY2s4a3c0RVg0M2dELVZrLUx5R0tobENIQWk2QUdNZG9YRl95STZFUlVOVTlVcThuRG90VndEZEZhaE5jbTRVYkN1SUxoYmlteUhlempZSVNGRjJNWjhZdXlSNzMtM1Q3VExpZmFqZHJKbVdjT3lpekdsb0dXQXg0NHdsUkZwdlNzQW9CaGVhblM2b0VHSWRZTGlFVUJBSnd3LXA2SXJoUlVmV1E?oc=5",
-   "source": "Reuters",
-   "published": "2026-11-22T20:17:43+00:00",
-   "found": "2026-11-23T02:16:57.027616+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "fighting",
-    "outbreak"
-   ],
-   "title_tr": "DSÖ başkanı, Kongo'daki Ebola salgını bölgesinin yakınında yaşanan çatışmaların müdahale çalışmalarını aksattığını söylüyor"
   }
  ]
 }
