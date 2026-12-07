@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-06T23:57:34.786628+00:00",
+ "generated_at": "2026-12-07T07:27:34.523419+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 26
+   "count": 24
   },
   {
    "source": "Reuters",
@@ -44,6 +44,21 @@
   }
  ],
  "items": [
+  {
+   "id": "cf95706154864eb6",
+   "title": "Traveller returning from DRC tested for possible Ebola in Australia",
+   "summary": "New South Wales health authorities say the person has 'non-specific symptoms of an infection' similar to those of Ebola.",
+   "link": "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-06T23:48:53+00:00",
+   "found": "2026-12-07T07:27:28.142330+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola"
+   ],
+   "title_tr": "KDC'den dönen bir yolcuya Avustralya'da olası Ebola testi yapıldı",
+   "summary_tr": "Yeni Güney Galler sağlık yetkilileri, söz konusu kişinin Ebola'dakilere benzer \"belirsiz enfeksiyon belirtileri\" gösterdiğini söylüyor."
+  },
   {
    "id": "2798d93ff9a55c56",
    "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
@@ -1324,22 +1339,6 @@
    ],
    "title_tr": "KDC: Cumhurbaşkanının UDPS partisinin geçici genel sekreteri, Uvira'da barışın yeniden sağlanması çağrısında bulundu",
    "summary_tr": "KDC'de, Cumhurbaşkanlığı partisi UDPS'nin geçici genel sekreteri Augustin Kabuya, 22 Kasım Pazar günü Güney Kivu eyaletinin Uvira kentindeydi. Augustin Kabuya, isyancıların geçen Ocak ayında şehri terk etmesinden bu yana ilk kez buraya geliyor. Uvira hâlâ Ruanda ve Burundi tarafından desteklenen Ulusun Yeniden Kuruluşu Cephesi'nin (FRN) tehdidi altında yaşarken,"
-  },
-  {
-   "id": "36634285571cad6e",
-   "title": "WHO chief calls for peace amid heavy fighting in Ebola-hit DR Congo region",
-   "summary": "Fighting near a DRC hospital disrupts Ebola efforts, putting patients and workers at 'grave risk', WHO warns.",
-   "link": "https://www.aljazeera.com/news/2026/11/23/who-chief-calls-for-peace-amid-heavy-fighting-in-ebola-hit-dr-congo-region?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-23T00:39:51+00:00",
-   "found": "2026-11-23T02:16:56.077937+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "fighting"
-   ],
-   "title_tr": "DSÖ başkanı, Ebola'nın vurduğu Demokratik Kongo Cumhuriyeti bölgesindeki şiddetli çatışmalar sırasında barış çağrısında bulundu",
-   "summary_tr": "DSÖ, Demokratik Kongo Cumhuriyeti'ndeki (DKC) bir hastanenin yakınında yaşanan çatışmaların Ebola ile mücadele çalışmalarını aksattığını ve hastaları ile çalışanları \"ciddi bir riske\" maruz bıraktığını bildiriyor."
   }
  ]
 }
