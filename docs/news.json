@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-07T07:27:34.523419+00:00",
+ "generated_at": "2026-12-07T20:58:03.402246+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 31
+   "count": 33
   },
   {
    "source": "Al Jazeera",
@@ -44,6 +44,52 @@
   }
  ],
  "items": [
+  {
+   "id": "a2fb5c7bdc9e84a8",
+   "title": "RDC: libération de 13 des 15 Français détenus à Kolwezi pour soupçons d’activités minières illicites",
+   "summary": "En République démocratique du Congo, 13 ressortissants français, tous d’anciens militaires, ont quitté Kinshasa pour Paris dimanche 6 décembre après avoir été arrêtés le 10 novembre à Kolwezi, dans le sud-est du pays, avec d’autres professionnels de la sécurité de plusieurs nationalités. Pendant plusieurs semaines, ils ont été interrogés par les renseignements militaires congolais. Mais deux Franç",
+   "link": "https://www.rfi.fr/fr/afrique/20261207-rdc-lib%C3%A9ration-de-13-des-15-fran%C3%A7ais-d%C3%A9tenus-%C3%A0-kolwezi-pour-soup%C3%A7ons-d-activit%C3%A9s-mini%C3%A8res-illicites",
+   "source": "RFI (FR)",
+   "published": "2026-12-07T18:57:02+00:00",
+   "found": "2026-12-07T20:57:48.956493+00:00",
+   "priority": "normal",
+   "tags": [
+    "militaires",
+    "securite"
+   ],
+   "title_tr": "Demokratik Kongo Cumhuriyeti: Kolwezi'de yasa dışı madencilik faaliyetlerinden şüphelenilerek gözaltına alınan 15 Fransız vatandaşından 13'ü serbest bırakıldı",
+   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde, hepsi eski asker olan 13 Fransız vatandaşı, 10 Kasım'da ülkenin güneydoğusundaki Kolwezi'de çeşitli uyruklardan diğer güvenlik uzmanlarıyla birlikte tutuklandıktan sonra 6 Aralık Pazar günü Kinşasa'dan Paris'e gitti. Birkaç hafta boyunca Kongo askeri istihbaratı tarafından sorgulandılar. Ancak iki Fransız vatandaşı"
+  },
+  {
+   "id": "f3b1c70dcff5bc32",
+   "title": "Government declares Nigeria Ebola-free after 42 days without infection",
+   "summary": "Nigeria recorded its only case of the virus, which continues to rage in DR Congo, in October.",
+   "link": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-07T16:22:49+00:00",
+   "found": "2026-12-07T20:57:48.356354+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola"
+   ],
+   "title_tr": "Hükümet, 42 gün boyunca enfeksiyon görülmemesi üzerine Nijerya'yı Ebola'dan arındırılmış ilan etti",
+   "summary_tr": "Nijerya, Demokratik Kongo Cumhuriyeti'nde (DKC) hâlâ şiddetle devam eden virüsün tek vakasını ekim ayında kaydetmişti."
+  },
+  {
+   "id": "8e1d940b60e4c529",
+   "title": "RDC: le Groupe de contact international pour les Grands Lacs condamne l'offensive du groupe FRN dans l’Est",
+   "summary": "En République démocratique du Congo (RDC), le Groupe de contact international pour la région des Grands Lacs hausse le ton face à la dégradation de la situation sécuritaire dans l'est de la RDC et particulièrement dans la province du Sud-Kivu. Dans une déclaration conjointe, publiée le 5 décembre, ses dix membres, parmi lesquels les États-Unis, la France, la Belgique, l’Allemagne ou encore l’Union",
+   "link": "https://www.rfi.fr/fr/afrique/20261207-rdc-le-groupe-de-contact-international-pour-les-grands-lacs-condamne-l-offensive-du-groupe-frn-dans-l-est",
+   "source": "RFI (FR)",
+   "published": "2026-12-07T12:47:35+00:00",
+   "found": "2026-12-07T20:57:48.962169+00:00",
+   "priority": "high",
+   "tags": [
+    "offensive"
+   ],
+   "title_tr": "DRC: Büyük Göller Bölgesi Uluslararası Temas Grubu, FRN grubunun Doğu'daki saldırısını kınadı",
+   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde (DKC), Büyük Göller Bölgesi Uluslararası Temas Grubu, DKC'nin doğusunda ve özellikle Güney Kivu eyaletinde güvenlik durumunun kötüleşmesi karşısında sesini yükseltiyor. 5 Aralık'ta yayımlanan ortak bir bildiride, aralarında ABD, Fransa, Belçika, Almanya ve Avrupa Birliği'nin de bulunduğu on üyesi"
+  },
   {
    "id": "cf95706154864eb6",
    "title": "Traveller returning from DRC tested for possible Ebola in Australia",
@@ -1277,68 +1323,6 @@
    ],
    "title_tr": "KDC: Bunia'nın kuzeyindeki güvenlik sorunları nedeniyle bir Ebola müdahale ekibi tahliye edildi",
    "summary_tr": "Demokratik Kongo Cumhuriyeti'nde (DKC), Dünya Sağlık Örgütü (DSÖ) Başkanı, \"ülkenin doğusundaki güvensizliğin Ebola salgınına karşı müdahaleyi engellediğini\" kınadı. Bu açıklamalar, ülkenin şu anda 11.300'den fazla vakaya ulaşan salgını kontrol altına almakta zorlandığı bir dönemde, Ituri'deki Bunia'nın kuzeyinde bir hastanenin çevresinde meydana gelen bir güvenlik olayının ertesi günü yapıldı."
-  },
-  {
-   "id": "217378ccdbefd514",
-   "title": "Que disent les images d'un avion Cessna militaire accidenté en RDC?",
-   "summary": "En RDC, l'armée a reconnu hier soir dans un communiqué la perte d'un avion-cargo. L'état-major impute la disparition de l'appareil aux mauvaises conditions météos. L'avion volait entre Béni au Nord-Kivu et Kalemie dans la province du Tanganyika. L'armée affirme qu'elle est en train de chercher l'appareil qui n'a pas encore été localisé. Ce communiqué est diffusé alors que depuis dimanche, sur les ",
-   "link": "https://www.rfi.fr/fr/afrique/20261123-que-disent-les-images-d-un-avion-cessna-militaire-accident%C3%A9-en-rdc",
-   "source": "RFI (FR)",
-   "published": "2026-11-23T18:13:19+00:00",
-   "found": "2026-11-23T22:50:26.479909+00:00",
-   "priority": "normal",
-   "tags": [
-    "armee"
-   ],
-   "title_tr": "Kongo Demokratik Cumhuriyeti'nde (KDC) düşen bir Cessna askeri uçağının görüntüleri ne anlatıyor?",
-   "summary_tr": "DKC'de ordu dün akşam yaptığı açıklamada bir kargo uçağının kaybolduğunu doğruladı. Genelkurmay, uçağın kaybolmasını kötü hava koşullarına bağlıyor. Uçak, Kuzey Kivu'daki Beni ile Tanganyika eyaletindeki Kalemie arasında uçuyordu. Ordu, henüz yeri tespit edilemeyen uçağı aradığını belirtiyor. Bu açıklama, pazar gününden bu yana"
-  },
-  {
-   "id": "ef9f53d4bfc551de",
-   "title": "RDC: la police disperse une manifestation de l'Église catholique à Lubumbashi",
-   "summary": "Dans le sud-est de la République démocratique du Congo (RDC), l'État montre ses biceps à l'Église catholique à Lubumbashi. Les forces de sécurité ont dispersé à coups de gaz lacrymogènes une manifestation d'évêques et de fidèles qui réclament l'exécution d’un jugement en faveur de l'Église dans le dossier de spoliation d'une partie de la concession du Grand séminaire interdiocésain Saint-Paul de L",
-   "link": "https://www.rfi.fr/fr/afrique/20261123-rdc-la-police-disperse-une-manifestation-de-l-%C3%A9glise-catholique-%C3%A0-lubumbashi",
-   "source": "RFI (FR)",
-   "published": "2026-11-23T14:39:52+00:00",
-   "found": "2026-11-23T22:50:26.476523+00:00",
-   "priority": "normal",
-   "tags": [
-    "police",
-    "securite"
-   ],
-   "title_tr": "DRC: Polis, Lubumbashi'deki Katolik Kilisesi gösterisini dağıttı",
-   "summary_tr": "Demokratik Kongo Cumhuriyeti'nin (DKC) güneydoğusunda, Devlet Lubumbashi'deki Katolik Kilisesi'ne gücünü gösteriyor. Güvenlik güçleri, Saint-Paul de Lubumbashi Büyük İnterdiyosyal Seminerinin arazisinin bir kısmının gasp edilmesi davasında Kilise lehine verilen bir kararın uygulanmasını talep eden piskoposların ve cemaatin düzenlediği gösteriyi göz yaşartıcı gazla dağıttı."
-  },
-  {
-   "id": "9379ce3c5171b48a",
-   "title": "The missing deaths of Congo’s Ebola outbreak",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HMnAzMW85TERRNmc4RHlMUy1kYzB4VmlLWVJZRG5ZSm1ZNWhUNmpSZmMzc25vcXRrUjJHdGYzTGpsMDBvb1RZcFNlMHNJd2kwS2JwUWVMekZtTVR3WVNtYnBhQ2pROWM?oc=5",
-   "source": "Reuters",
-   "published": "2026-11-23T09:24:09+00:00",
-   "found": "2026-11-23T22:50:27.014297+00:00",
-   "priority": "high",
-   "tags": [
-    "deaths",
-    "ebola",
-    "outbreak"
-   ],
-   "title_tr": "Kongo'daki Ebola salgınında kayıp ölümler"
-  },
-  {
-   "id": "54734068fa7cdbc2",
-   "title": "RDC: le secrétaire général par intérim du parti présidentiel UDPS appelle au retour de la paix à Uvira",
-   "summary": "En RDC, Augustin Kabuya, secrétaire général par intérim du parti présidentiel UDPS a séjourné dimanche 22 novembre à Uvira dans la province du Sud-Kivu. C’est la première fois qu’Augustin Kabuya se rend dans cette ville depuis que les rebelles s’en sont retirés en janvier dernier. Alors qu'Uvira vit toujours sous la menace du Front pour la refondation de la nation (FRN) soutenu par le Rwanda et di",
-   "link": "https://www.rfi.fr/fr/afrique/20261123-rdc-le-secr%C3%A9taire-g%C3%A9n%C3%A9ral-par-int%C3%A9rim-du-parti-pr%C3%A9sidentiel-udps-appelle-au-retour-de-la-paix-%C3%A0-uvira",
-   "source": "RFI (FR)",
-   "published": "2026-11-23T08:44:49+00:00",
-   "found": "2026-11-23T11:02:16.062076+00:00",
-   "priority": "normal",
-   "tags": [
-    "rebelles"
-   ],
-   "title_tr": "KDC: Cumhurbaşkanının UDPS partisinin geçici genel sekreteri, Uvira'da barışın yeniden sağlanması çağrısında bulundu",
-   "summary_tr": "KDC'de, Cumhurbaşkanlığı partisi UDPS'nin geçici genel sekreteri Augustin Kabuya, 22 Kasım Pazar günü Güney Kivu eyaletinin Uvira kentindeydi. Augustin Kabuya, isyancıların geçen Ocak ayında şehri terk etmesinden bu yana ilk kez buraya geliyor. Uvira hâlâ Ruanda ve Burundi tarafından desteklenen Ulusun Yeniden Kuruluşu Cephesi'nin (FRN) tehdidi altında yaşarken,"
   }
  ]
 }
