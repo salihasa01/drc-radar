@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-08T07:02:03.656486+00:00",
+ "generated_at": "2026-12-08T19:41:22.022896+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -34,8 +34,8 @@
   },
   {
    "source": "AP",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 100
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,82 @@
   }
  ],
  "items": [
+  {
+   "id": "594f0e3b226176b0",
+   "title": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
+   "summary": "Medical supplies halted for weeks in conflict zones, while fighting exacerbates displacement of healthcare workers.",
+   "link": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-08T16:53:12+00:00",
+   "found": "2026-12-08T19:41:10.377203+00:00",
+   "priority": "normal",
+   "tags": [
+    "clashes",
+    "ebola",
+    "fighting",
+    "outbreak"
+   ],
+   "title_tr": "DSÖ, devam eden çatışmalar nedeniyle Demokratik Kongo Cumhuriyeti'ndeki Ebola salgınının daha da kötüleşeceği uyarısında bulundu",
+   "summary_tr": "Çatışma bölgelerinde tıbbi malzemelerin temini haftalarca dururken, çatışmalar sağlık çalışanlarının yerinden edilmesini daha da kötüleştiriyor."
+  },
+  {
+   "id": "8f919b8411ea97fe",
+   "title": "EXCLUSIVE: US halts contributions to Ebola hazard bonuses, calls on DRC to do more",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORThFT0U1S01iUDdMTmszS25qVHBFZjZPNmplR21kbk9ObzBRQWFBc3VWcWtmOEFFX2FlLUdQUGtmUDZfeUgzUThWaENhRWp4VDVZSU9JejRuU0ZFTjFOMDZXRVh2ZV9JaGUzaEswZzljbG8td0JJOXY3ZnhwTEZpWlZyWGxfWTV1MWx4QjZ4X2I0Z2l3dUJfVzcwb24weHRNX1drSTNPdzl0dTBvRWNYWGRjQjh2SGg3SF84aXBDSWpxX3c4T3dubUROR3l0Zw?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-08T16:43:50+00:00",
+   "found": "2026-12-08T19:41:11.625584+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola"
+   ],
+   "title_tr": "ÖZEL HABER: ABD, Ebola tehlike ikramiyelerine katkılarını durdurdu, DRC'yi daha fazlasını yapmaya çağırdı"
+  },
+  {
+   "id": "eb2126154d0348a3",
+   "title": "WHO warns of Ebola flare-up in parts of eastern Congo after fighting",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRmZVRTVyVEtIVTFZVU0wSXREcnNlQjVZUFNyTWNfUUxiOFVmUkhad25vcTFJbVJtT0k4Z1cxSy1VcGgyMWdyQzIwV3lBb01MZXFtVlZCeGNhNGw4Q082NkZmUnkzV0tudk5TYTdURzJsZTNsS25CSEFXZlNPQnpCYkdWcEFQS3lhb21EZFA1UnBjUHgzc3lWYVFaSkFVazBhVHVlUk94ckpzY3ZBZUJqSlpCdlJTNzNkOXFRZFRaQnpuS09tNEFobThzTQ?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-08T13:10:09+00:00",
+   "found": "2026-12-08T19:41:11.624413+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "fighting"
+   ],
+   "title_tr": "DSÖ, çatışmaların ardından Kongo'nun doğu kesimlerinde Ebola'nın yeniden ortaya çıkabileceği konusunda uyarıyor"
+  },
+  {
+   "id": "5b2d41db8e25e5a9",
+   "title": "Moderna's Bundibugyo Ebola vaccine enters trial in DRC",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV0VacGg3Z2ZSYjVyS0p3VENEMUpwcGdmSVNSbDdrQkVlcHpLelpSYWhfbEs1UmhKNzdYQUg3b0dWN3E4NUo2WVFrUVVKZ1NzUUxBRVRfLUhqVDVxZ0dsZExidGtaMWZMamdpQ0IwUTNWMU9OWEloWEhZMlZBRDgycndKNXhOX0thZXRxRGR0bzBxVlYtTVVTZEJZOEw5Y0p3a0QwTXFGOFNpS3NQTjc5QVFjOXBmVFplSHFLdHl5dw?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-08T12:29:06+00:00",
+   "found": "2026-12-08T19:41:11.624680+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola"
+   ],
+   "title_tr": "Moderna'nın Bundibugyo Ebola aşısı Demokratik Kongo Cumhuriyeti'nde denemeye başlıyor"
+  },
+  {
+   "id": "17d234ccbc8e0871",
+   "title": "Congo schools conduct Ebola checks and awareness programs to keep children safe during outbreak",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN0VVZjg1NzNUXzlvX0xzX20yeHA1Uk85RExyV19HRGhSTGNCdHdaS1lnYkMxOGZLWTM4aTlId0FkaGhsQWdvWU1JYVZGZVRienZGcnFOUEhhQU12aWdFZzNpcERYMmlMMWYtbnhIOURJZncyTTZrRzB0WXpaVFFXTGNZdXFkeTVDVmxOT0U0QmZLVW5sTGdBUTAtQUZwUjkxRFF3TzJXYll1dGJBanBwcHpsNA?oc=5",
+   "source": "AP",
+   "published": "2026-12-08T09:07:00+00:00",
+   "found": "2026-12-08T19:41:12.566429+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "outbreak"
+   ],
+   "title_tr": "Kongo'daki okullar, salgın sırasında çocukları güvende tutmak için Ebola kontrolleri ve farkındalık programları yürütüyor"
+  },
   {
    "id": "311cf864c9240928",
    "title": "Ebola en RDC: malgré sa progression, l'épidémie maîtrisée dans certaines localités",
@@ -1262,51 +1338,6 @@
    ],
    "title_tr": "Demokratik Kongo Cumhuriyeti'nde isyancı grup, hükümet güçleriyle yaşanan şiddetli çatışmaların ardından geri çekildi",
    "summary_tr": "CRP, Uganda'nın aracılık ettiği hükümetle yapılan görüşmelerde verilen sözleri gerekçe göstererek Bunia'ya doğru ilerlemeyi durdurmuştur."
-  },
-  {
-   "id": "6c20825f61f35633",
-   "title": "DR Congo says military aircraft missing as rebels claim to shoot down plane",
-   "summary": "A South African fighter pilot and a Ugandan officer are reportedly among those aboard the downed plane.",
-   "link": "https://www.bbc.co.uk/news/articles/cwy7r5z8gg65o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "published": "2026-11-24T16:31:26+00:00",
-   "found": "2026-11-24T18:40:09.303366+00:00",
-   "priority": "normal",
-   "tags": [
-    "military",
-    "rebels"
-   ],
-   "title_tr": "Asiler uçağı düşürdüklerini iddia ederken Demokratik Kongo Cumhuriyeti askeri uçağın kayıp olduğunu söylüyor",
-   "summary_tr": "Düşürülen uçakta bulunanlar arasında bir Güney Afrikalı savaş pilotu ve bir Ugandalı subayın da olduğu bildiriliyor."
-  },
-  {
-   "id": "22310aa77cb640bf",
-   "title": "Ebola en RDC: «Le nombre de décès excédentaires était sept fois plus élevé que le nombre de décès officiels» mi-2026 à Bunia",
-   "summary": "En République démocratique du Congo, l'épidémie d'Ebola aurait fait beaucoup plus de victimes que ne le reconnaissent les chiffres officiels. C'est ce que révèle une enquête de l'agence de presse Reuters, fondée notamment sur l'analyse d'images satellites de plusieurs cimetières de l'Ituri, province de l'Est du pays où cette épidémie a commencé. Clément Bonnerot, l'un des auteurs de cette enquête,",
-   "link": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261124-ebola-en-rdc-le-nombre-de-d%C3%A9c%C3%A8s-exc%C3%A9dentaires-%C3%A9tait-sept-fois-plus-%C3%A9lev%C3%A9-que-le-nombre-de-d%C3%A9c%C3%A8s-officiels-mi-2026-%C3%A0-bunia",
-   "source": "RFI (FR)",
-   "published": "2026-11-24T15:12:52+00:00",
-   "found": "2026-11-24T18:40:09.981835+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola"
-   ],
-   "title_tr": "KDC'de Ebola: \"Fazla ölüm sayısı, 2026 yılının ortasında Bunia'da resmi ölüm sayısından yedi kat daha fazlaydı\"",
-   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde Ebola salgınının resmi rakamların gösterdiğinden çok daha fazla kurbana yol açtığı söyleniyor. Bu, özellikle salgının başladığı ülkenin doğusundaki Ituri eyaletinde bulunan birçok mezarlığın uydu görüntülerinin analizine dayanan bir Reuters haber ajansı araştırmasında ortaya konmuştur. Bu araştırmanın yazarlarından biri olan Clément Bonnerot,"
-  },
-  {
-   "id": "fdab7e08a4b23c0b",
-   "title": "Global vaccine group aims to buy 1.5 million doses of new Ebola Bundibugyo shot for Congo",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTi1aWEc4NWZDc1BNNzZNM3ZQbXh1ZlJYVXRsUEpRby1YWDJNZFBib0RMRjM4WWVnT3RFNUxqX2NZWDBjcHYzdHFaQ3ZOajd0MFlPMkdPQWtWbjRjQ0lMVzlUNmxvMk94dTQzbzhqN0FvTkJpcXZiOXZ1UlFCdUhKU2x3RTFtRnlpSlZaTi12Um5oS0t4V2V4eEFUNWFubmVHTWQ5RXpITDgtRUI2U0JfNWlNck8yOXZSVjNNam5PUHMwRC1ZVER0aFM2Zm95WllUdElxaVIwcnA3Q2RMbEtBRDhQYzU?oc=5",
-   "source": "Reuters",
-   "published": "2026-11-24T13:03:51+00:00",
-   "found": "2026-11-24T18:40:10.438766+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola"
-   ],
-   "title_tr": "Küresel aşı grubu, Kongo için 1,5 milyon doz yeni Ebola Bundibugyo aşısı satın almayı hedefliyor"
   }
  ]
 }
