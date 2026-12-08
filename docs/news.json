@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-07T20:58:03.402246+00:00",
+ "generated_at": "2026-12-08T07:02:03.656486+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "source": "Reuters",
@@ -34,8 +34,8 @@
   },
   {
    "source": "AP",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,21 @@
   }
  ],
  "items": [
+  {
+   "id": "311cf864c9240928",
+   "title": "Ebola en RDC: malgré sa progression, l'épidémie maîtrisée dans certaines localités",
+   "summary": "En République démocratique du Congo, l’épidémie d’Ebola Bundibugyo continue de se propager. Mais dans certaines zones de santé, celle-ci semble pourtant sous contrôle, selon les derniers chiffres officiels. Le ministère de la Santé affirme que 18 zones de santé (sur les 69 touchées par l’épidémie) n’ont enregistré aucun nouveau cas depuis 42 jours, ce qui signifie que l’épidémie y est maitrisée.",
+   "link": "https://www.rfi.fr/fr/afrique/20261208-ebola-en-rdc-malgr%C3%A9-sa-progression-l-%C3%A9pid%C3%A9mie-ma%C3%AEtris%C3%A9e-dans-certaines-localit%C3%A9s",
+   "source": "RFI (FR)",
+   "published": "2026-12-08T00:42:07+00:00",
+   "found": "2026-12-08T07:01:58.822584+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola"
+   ],
+   "title_tr": "Kongo Demokratik Cumhuriyeti'nde Ebola: Yayılmasına rağmen salgın bazı bölgelerde kontrol altına alındı",
+   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde Bundibugyo Ebola salgını yayılmaya devam ediyor. Ancak son resmi rakamlara göre, bazı sağlık bölgelerinde salgın kontrol altına alınmış gibi görünüyor. Sağlık Bakanlığı, (salgından etkilenen 69 sağlık bölgesinden) 18'inde 42 gündür yeni vaka kaydedilmediğini, yani salgının bu bölgelerde kontrol altına alındığını belirtiyor."
+  },
   {
    "id": "a2fb5c7bdc9e84a8",
    "title": "RDC: libération de 13 des 15 Français détenus à Kolwezi pour soupçons d’activités minières illicites",
@@ -1292,37 +1307,6 @@
     "ebola"
    ],
    "title_tr": "Küresel aşı grubu, Kongo için 1,5 milyon doz yeni Ebola Bundibugyo aşısı satın almayı hedefliyor"
-  },
-  {
-   "id": "1fbaa96efc8328c7",
-   "title": "RDC: pourquoi les tensions s'accentuent entre l'Église catholique et le pouvoir",
-   "summary": "En République démocratique du Congo (RDC), deux incidents ont opposé, en l'espace de deux jours, les forces de l'ordre aux responsables de l'Église catholique. Dimanche 22 novembre à Kinshasa, le cardinal Fridolin Ambongo a été contraint de délocaliser une messe. Le lendemain, à Lubumbashi, la police a dispersé une manifestation de l'Église. Deux événements qui interviennent dans un contexte de re",
-   "link": "https://www.rfi.fr/fr/afrique/20261124-rdc-pourquoi-les-tensions-s-accentuent-entre-l-%C3%A9glise-catholique-et-le-pouvoir",
-   "source": "RFI (FR)",
-   "published": "2026-11-24T03:30:20+00:00",
-   "found": "2026-11-24T06:47:09.597700+00:00",
-   "priority": "normal",
-   "tags": [
-    "police"
-   ],
-   "title_tr": "Demokratik Kongo Cumhuriyeti: Katolik Kilisesi ile iktidar arasındaki gerilim neden artıyor?",
-   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde (DKC) iki gün içinde meydana gelen iki olayda, güvenlik güçleri ile Katolik Kilisesi yetkilileri karşı karşıya geldi. 22 Kasım Pazar günü Kinşasa'da Kardinal Fridolin Ambongo bir ayini başka bir yere taşımak zorunda kaldı. Ertesi gün Lubumbashi'de polis, Kilise'nin düzenlediği bir gösteriyi dağıttı. Bu iki olay, ... bağlamında gerçekleşiyor."
-  },
-  {
-   "id": "51e2bfb4c98dad04",
-   "title": "RDC: une équipe de riposte à Ebola évacuée en raison de l’insécurité au nord de Bunia",
-   "summary": "En République démocratique du Congo (RDC), le chef de l’Organisation mondiale de la santé (OMS) dénonce « l’insécurité dans l’est du pays qui freine la riposte à l’épidémie d’Ebola », des propos qui interviennent au lendemain d’un incident sécuritaire autour d’un hôpital, au nord de Bunia, dans l’Ituri, alors que le pays peine à enrayer l’épidémie dont le bilan est désormais de plus de 11 300 cas ",
-   "link": "https://www.rfi.fr/fr/afrique/20261123-rdc-une-%C3%A9quipe-de-riposte-%C3%A0-ebola-%C3%A9vacu%C3%A9e-en-raison-de-l-ins%C3%A9curit%C3%A9-au-nord-de-bunia",
-   "source": "RFI (FR)",
-   "published": "2026-11-23T21:23:41+00:00",
-   "found": "2026-11-23T22:50:26.482198+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "insecurite"
-   ],
-   "title_tr": "KDC: Bunia'nın kuzeyindeki güvenlik sorunları nedeniyle bir Ebola müdahale ekibi tahliye edildi",
-   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde (DKC), Dünya Sağlık Örgütü (DSÖ) Başkanı, \"ülkenin doğusundaki güvensizliğin Ebola salgınına karşı müdahaleyi engellediğini\" kınadı. Bu açıklamalar, ülkenin şu anda 11.300'den fazla vakaya ulaşan salgını kontrol altına almakta zorlandığı bir dönemde, Ituri'deki Bunia'nın kuzeyinde bir hastanenin çevresinde meydana gelen bir güvenlik olayının ertesi günü yapıldı."
   }
  ]
 }
