@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-08T19:41:22.022896+00:00",
+ "generated_at": "2026-12-09T04:34:25.100408+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -44,6 +44,22 @@
   }
  ],
  "items": [
+  {
+   "id": "72eb4eca8a2fbcbc",
+   "title": "La RDC défend l'avancement du processus de neutralisation des FDLR",
+   "summary": "Un an après la signature de l’accord de Washington entre Kinshasa et Kigali, la RDC affirme accélérer le processus de neutralisation des FDLR, ces rebelles hutus rwandais dont certains sont accusés d’avoir participé au génocide de 1994 au Rwanda.",
+   "link": "https://www.rfi.fr/fr/afrique/20261209-la-rdc-d%C3%A9fend-l-avancement-du-processus-de-neutralisation-des-fdlr",
+   "source": "RFI (FR)",
+   "published": "2026-12-09T03:38:50+00:00",
+   "found": "2026-12-09T04:34:19.000025+00:00",
+   "priority": "normal",
+   "tags": [
+    "fdlr",
+    "rebelles"
+   ],
+   "title_tr": "KDC, FDLR'nin etkisiz hâle getirilmesi sürecinin ilerlemesini savunmaktadır",
+   "summary_tr": "Kinşasa ile Kigali arasında Washington Anlaşması'nın imzalanmasından bir yıl sonra Demokratik Kongo Cumhuriyeti, bazıları 1994'te Ruanda'da yaşanan soykırıma karıştığı iddiasıyla suçlanan Ruandalı Hutu isyancıları olan FDLR'nin etkisiz hale getirilmesi sürecini hızlandırdığını belirtiyor."
+  },
   {
    "id": "594f0e3b226176b0",
    "title": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
@@ -1289,55 +1305,6 @@
     "ebola"
    ],
    "title_tr": "Ebola cenaze ekipleri, Kongo'nun doğusunda ölümlerin hızına yetişmekte zorlanıyor"
-  },
-  {
-   "id": "9bd3fae4021d23df",
-   "title": "RDC: le gouvernement s'explique auprès du Vatican après les incidents visant l'Église catholique",
-   "summary": "En République démocratique du Congo (RDC), le gouvernement clarifie auprès du Vatican les incidents survenus dimanche à Kinshasa et lundi à Lubumbashi, qui ont ravivé les tensions entre le pouvoir et l'Église catholique. Le vice-Premier ministre chargé de l'Intérieur et de la Sécurité, Jacquemain Shabani, a été reçu mardi 24 novembre par le nonce apostolique à Kinshasa. Il regrette ces incidents, ",
-   "link": "https://www.rfi.fr/fr/afrique/20261125-rdc-le-gouvernement-s-explique-aupr%C3%A8s-du-vatican-apr%C3%A8s-les-incidents-visant-l-%C3%A9glise-catholique",
-   "source": "RFI (FR)",
-   "published": "2026-11-25T03:10:26+00:00",
-   "found": "2026-11-25T12:17:52.793321+00:00",
-   "priority": "normal",
-   "tags": [
-    "securite"
-   ],
-   "title_tr": "KDC: Hükûmet, Katolik Kilisesi'ni hedef alan olayların ardından Vatikan'a açıklama yaptı",
-   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde (DKC) hükümet, Pazar günü Kinşasa'da ve Pazartesi günü Lubumbashi'de meydana gelen ve iktidar ile Katolik Kilisesi arasındaki gerilimi yeniden alevlendiren olayları Vatikan'a açıklıyor. İçişleri ve Güvenlikten sorumlu Başbakan Yardımcısı Jacquemain Shabani, 24 Kasım Salı günü Kinşasa'da Papalık Elçisi tarafından kabul edildi. Bu olaylardan duyduğu üzüntüyü dile getirdi."
-  },
-  {
-   "id": "a6bcfc6b3dfcf82e",
-   "title": "RDC: la reprise des combats en Ituri fait craindre une nouvelle propagation d'Ebola",
-   "summary": "En République démocratique du Congo (RDC), la situation sécuritaire s’est fortement dégradée ces derniers jours dans la province de l’Ituri. Depuis une semaine, des affrontements au nord de Bunia opposent l’armée congolaise à la Convention pour la révolution populaire (CRP), le groupe armé de l’ancien chef de guerre Thomas Lubanga, condamné pour crimes de guerre par la Cour pénale internationale (",
-   "link": "https://www.rfi.fr/fr/afrique/20261125-rdc-la-reprise-des-combats-en-ituri-fait-craindre-une-nouvelle-propagation-d-ebola",
-   "source": "RFI (FR)",
-   "published": "2026-11-25T03:05:32+00:00",
-   "found": "2026-11-25T12:17:52.804904+00:00",
-   "priority": "normal",
-   "tags": [
-    "affrontements",
-    "armee",
-    "combats",
-    "ebola"
-   ],
-   "title_tr": "Kongo Demokratik Cumhuriyeti: Ituri'de çatışmaların yeniden başlaması, Ebola'nın yeniden yayılacağı korkusuna yol açıyor",
-   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde (DKC) son günlerde Ituri eyaletindeki güvenlik durumu ciddi şekilde kötüleşmiştir. Bir haftadır Bunia'nın kuzeyinde, Kongo ordusu ile eski savaş ağası Thomas Lubanga'nın silahlı grubu olan Halk Devrimi Konvansiyonu (CRP) arasında çatışmalar yaşanmaktadır. Thomas Lubanga, Uluslararası Ceza Mahkemesi tarafından savaş suçlarından mahkûm edilmiştir ("
-  },
-  {
-   "id": "ffd99e93193af240",
-   "title": "Rebel group retreats in DR Congo after heavy clashes with government forces",
-   "summary": "CRP halts advance towards Bunia, citing commitments made during Ugandan-mediated talks with government.",
-   "link": "https://www.aljazeera.com/news/2026/11/24/rebel-group-retreats-in-dr-congo-after-heavy-clashes-with-government-forces?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-24T23:39:13+00:00",
-   "found": "2026-11-25T02:56:20.870195+00:00",
-   "priority": "normal",
-   "tags": [
-    "clashes",
-    "rebel"
-   ],
-   "title_tr": "Demokratik Kongo Cumhuriyeti'nde isyancı grup, hükümet güçleriyle yaşanan şiddetli çatışmaların ardından geri çekildi",
-   "summary_tr": "CRP, Uganda'nın aracılık ettiği hükümetle yapılan görüşmelerde verilen sözleri gerekçe göstererek Bunia'ya doğru ilerlemeyi durdurmuştur."
   }
  ]
 }
