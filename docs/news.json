@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-09T04:34:25.100408+00:00",
+ "generated_at": "2026-12-09T18:42:20.826793+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 33
+   "count": 39
   },
   {
    "source": "Al Jazeera",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "source": "Reuters",
@@ -34,8 +34,8 @@
   },
   {
    "source": "AP",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,52 @@
   }
  ],
  "items": [
+  {
+   "id": "f09a36473612702a",
+   "title": "La lutte contre l’épidémie d’Ebola se poursuit en RD Congo",
+   "summary": "Les précisions de notre correspondante sur place Aurélie Bazzara-Kibangula.",
+   "link": "https://www.france24.com/fr/vid%C3%A9o/20261209-la-lutte-contre-l-%C3%A9pid%C3%A9mie-d-ebola-se-poursuit-en-rd-congo",
+   "source": "France 24 (FR)",
+   "published": "2026-12-09T13:40:36+00:00",
+   "found": "2026-12-09T18:42:08.338033+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola"
+   ],
+   "title_tr": "Demokratik Kongo Cumhuriyeti'nde Ebola salgınıyla mücadele devam ediyor",
+   "summary_tr": "Bölgedeki muhabirimiz Aurélie Bazzara-Kibangula'dan ayrıntılar."
+  },
+  {
+   "id": "22f270d7dd568786",
+   "title": "En RDC, un troisième candidat vaccin contre Ebola entre en phase de test en Ituri",
+   "summary": "En République démocratique du Congo, un troisième vaccin contre Ebola est désormais testé dans le cadre de l'essai clinique Tumaini. Les premiers participants ont reçu, ce lundi 7 décembre, le candidat vaccin développé par le laboratoire américain Moderna, à Bunia, dans la province de l'Ituri.",
+   "link": "https://www.rfi.fr/fr/afrique/20261209-en-rdc-un-troisi%C3%A8me-candidat-vaccin-contre-ebola-entre-en-phase-de-test-en-ituri",
+   "source": "RFI (FR)",
+   "published": "2026-12-09T13:32:56+00:00",
+   "found": "2026-12-09T18:42:08.530875+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola"
+   ],
+   "title_tr": "DRC'de üçüncü bir Ebola aşısı adayı Ituri'de test aşamasına giriyor",
+   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde, Tumaini klinik denemesi kapsamında artık üçüncü bir Ebola aşısı test edilmektedir. İlk katılımcılar, 7 Aralık Pazartesi günü, Ituri eyaletinin Bunia kentinde, Amerikan Moderna laboratuvarı tarafından geliştirilen aşı adayını aldılar."
+  },
+  {
+   "id": "d8a24a631a48a221",
+   "title": "Ebola en RDC : plus d'un mois sans nouveaux cas dans quatre provinces",
+   "summary": "🇨🇩 En RDC, quatre provinces n’ont enregistré aucun nouveau cas d'Ebola depuis plus de 40 jours. Un signe encourageant pour les autorités sanitaires. Mais à l’Est, les violences armées continuent d'entraver la riposte sanitaire.",
+   "link": "https://www.france24.com/fr/vid%C3%A9o/20261209-ebola-en-rdc-plus-d-un-mois-sans-nouveaux-cas-dans-quatre-provinces",
+   "source": "France 24 (FR)",
+   "published": "2026-12-09T11:52:52+00:00",
+   "found": "2026-12-09T18:42:08.340462+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "violences"
+   ],
+   "title_tr": "KDC'de Ebola: Dört ilde bir aydan uzun süredir yeni vaka yok",
+   "summary_tr": "🇨🇩 Demokratik Kongo Cumhuriyeti'nde dört eyalette 40 günden uzun bir süredir yeni bir Ebola vakası kaydedilmemiştir. Bu, sağlık yetkilileri için umut verici bir işaret. Ancak doğuda silahlı şiddet olayları sağlık müdahalesini engellemeye devam ediyor."
+  },
   {
    "id": "72eb4eca8a2fbcbc",
    "title": "La RDC défend l'avancement du processus de neutralisation des FDLR",
@@ -91,6 +137,21 @@
     "ebola"
    ],
    "title_tr": "ÖZEL HABER: ABD, Ebola tehlike ikramiyelerine katkılarını durdurdu, DRC'yi daha fazlasını yapmaya çağırdı"
+  },
+  {
+   "id": "748ee45012fcc5b0",
+   "title": "UNICEF seeks Ebola vaccine supplies as outbreak in Congo worsens",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbG9fZWhHQzV6d1VRS010eUVwdERRbVI4QnR0R2pmY1JMSHdTNENVU1lzVTRtdGxKdV9DdTVyMW03ajNPRGpMVDEtVDJGWUdCaDFsLS1hY3Qxa2VYSjJUdm4tSzRiMkM3TGphQmxpSkdmbkw2clNhQU9yMUJqSVladFd5QUtvZWVGVDdPNGxhZzJjcUVvLXJyVWVGeWZ3Wng0UmhMQmo4d0VmM1k2cjN1THg3aUxTV3pYU0lBb19PM2t6OGxmSXJHVkFB?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-08T16:30:14+00:00",
+   "found": "2026-12-09T18:42:09.120480+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "outbreak"
+   ],
+   "title_tr": "UNICEF, Kongo'daki salgının kötüleşmesi üzerine Ebola aşısı tedariki arayışında"
   },
   {
    "id": "eb2126154d0348a3",
@@ -1241,70 +1302,6 @@
     "ebola"
    ],
    "title_tr": "Aileler, Ebola'nın vurduğu Kongo şehrinde akrabalarının cesetlerini bulamadıklarını söylüyor"
-  },
-  {
-   "id": "3567eb9ece419eca",
-   "title": "UN peacekeepers evacuate Ebola response workers trapped by fighting in eastern Congo",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWTZXWDF3TWQxMnpmcmY3djFMVzVoYXRZa2xic21XLWR3SnZFZ19uLXJJelJwR1lVQVh6WV9UVkFlRThndkF3UlFOUVNyRzVoUV9KOEw2UTZYR0NWc0xBeUFlQlZKQmMtd2YySXJVd0E1cXpDLVRLN2RVSzhINDZsYzBqX2Vxd3NBRWotQlE0dHpGd1pWdk1zb2Z0cE5CUXRuMnNaZWpYWVlpOThKT3dvOEQ4R0JmaVp2TmJPVlVxNHNlZw?oc=5",
-   "source": "Reuters",
-   "published": "2026-11-25T18:25:43+00:00",
-   "found": "2026-11-26T22:49:59.930002+00:00",
-   "priority": "high",
-   "tags": [
-    "ebola",
-    "fighting",
-    "peacekeepers"
-   ],
-   "title_tr": "BM barış güçleri, Doğu Kongo'daki çatışmalar nedeniyle mahsur kalan Ebola müdahale görevlilerini tahliye etti"
-  },
-  {
-   "id": "8503a99a77d85b10",
-   "title": "Families say they cannot locate dead relatives in Congo Ebola outbreak",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QRFNLX0FnQ0NoOGI5V0xRRm5pNVQ5NnVsMzBrWmpPVlVBRjh2R3B5U09fNlR5Mm5aa2VIUVdnQnJRd3FQNjF1STk5RHhVTjV5VGZzS3R1Mkh4dXdMYmh6R2FFaWloeEhoUXdMWVVNR2s4RndmY3M4?oc=5",
-   "source": "Reuters",
-   "published": "2026-11-25T17:14:34+00:00",
-   "found": "2026-11-26T22:49:59.929867+00:00",
-   "priority": "high",
-   "tags": [
-    "dead",
-    "ebola",
-    "outbreak"
-   ],
-   "title_tr": "Aileler, Kongo'daki Ebola salgınında ölen akrabalarını bulamadıklarını söylüyor"
-  },
-  {
-   "id": "d6a556c7a1a7bf2e",
-   "title": "Ebola : soigner en zone de guerre",
-   "summary": "C'est la difficile mission des humanitaires déployés dans l'est de la République Démocratique du Congo. Des médecins ont du se réfugier pendant 3 jours dans un hôpital de l'Ituri pour échapper à de violents combats. Une situation que connait bien les équipes de Médecins sans frontières déployées depuis 30 ans dans cette région. Stephanie Hoffmann de MSF est notre invitée.",
-   "link": "https://www.france24.com/fr/%C3%A9missions/le-rendez-vous-afrique/20261125-ebola-soigner-en-zone-de-guerre",
-   "source": "France 24 (FR)",
-   "published": "2026-11-25T16:37:32+00:00",
-   "found": "2026-11-25T21:55:06.803678+00:00",
-   "priority": "normal",
-   "tags": [
-    "combats",
-    "ebola",
-    "guerre"
-   ],
-   "title_tr": "Ebola: Savaş bölgesinde tedavi",
-   "summary_tr": "Bu, Demokratik Kongo Cumhuriyeti'nin doğusunda görev yapan insani yardım görevlilerinin zorlu görevidir. Doktorlar, şiddetli çatışmalardan kaçmak için 3 gün boyunca Ituri'deki bir hastaneye sığınmak zorunda kaldı. Bu bölgede 30 yıldır görev yapan Sınır Tanımayan Doktorlar ekiplerinin çok iyi bildiği bir durum. Konuğumuz Sınır Tanımayan Doktorlar'dan Stephanie Hoffmann."
-  },
-  {
-   "id": "e2ff27f3bb211546",
-   "title": "Ebola burial teams struggle to keep pace with deaths in eastern Congo",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaFN5SDVOVU9CQWVZUXN2ZUlnZ3Z4WkRxV040YmRRaVJxakRzSEMwODdJSDdqQzV2eHYyLUswOWpLY1U2TWQ0UC0wNUliRkhEZlA4ZGo3M3VxaUJlNDB5SHBEREtWajNRejdlem5teDcteWRJamJwSDNWMnVxNDJNbDZaQjhiVC1nWXlUQy1KTUZ0M1dYYWgxTGc1YXNvU3lXN2ItdDExb09XZzJCdjBjQU5WT2Z1TUhHTFBXODVHNUNiTS02cmc?oc=5",
-   "source": "AP",
-   "published": "2026-11-25T06:05:00+00:00",
-   "found": "2026-11-25T12:17:53.650628+00:00",
-   "priority": "high",
-   "tags": [
-    "deaths",
-    "ebola"
-   ],
-   "title_tr": "Ebola cenaze ekipleri, Kongo'nun doğusunda ölümlerin hızına yetişmekte zorlanıyor"
   }
  ]
 }
