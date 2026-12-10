@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-09T18:42:20.826793+00:00",
+ "generated_at": "2026-12-10T08:05:07.590814+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "source": "Al Jazeera",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "source": "Reuters",
@@ -34,8 +34,8 @@
   },
   {
    "source": "AP",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 100
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,99 @@
   }
  ],
  "items": [
+  {
+   "id": "c95f856718852514",
+   "title": "L'ONU s'inquiète de la nouvelle dynamique politique à l'œuvre dans l'est de la RDC",
+   "summary": "Le Conseil de sécurité de l'ONU s’est réuni mercredi pour passer en revue la situation en République démocratique du Congo alors que le mandat de la Monusco doit être renouvelé avant le 20 décembre. Le chef de la mission onusienne, James Swan, a décrit des lignes de front fragiles, en particulier dans le Sud-Kivu, et une épidémie d'Ebola qui pourrait dépasser celle de l'Afrique de l'Ouest en 2013-",
+   "link": "https://www.rfi.fr/fr/afrique/20261210-l-onu-s-inqui%C3%A8te-de-la-nouvelle-dynamique-politique-%C3%A0-l-%C5%93uvre-dans-l-est-de-la-rdc",
+   "source": "RFI (FR)",
+   "published": "2026-12-10T05:12:15+00:00",
+   "found": "2026-12-10T08:04:49.345830+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "monusco",
+    "securite"
+   ],
+   "title_tr": "BM, Demokratik Kongo Cumhuriyeti'nin doğusunda yaşanan yeni siyasi dinamiklerden endişe duyuyor",
+   "summary_tr": "BM Güvenlik Konseyi, MONUSCO'nun görev süresinin 20 Aralık'tan önce yenilenmesi gerektiği bir dönemde, Demokratik Kongo Cumhuriyeti'ndeki durumu gözden geçirmek üzere Çarşamba günü toplandı. BM misyonunun başkanı James Swan, özellikle Güney Kivu'da kırılgan cephe hatları olduğunu ve Ebola salgınının 2013-2016 yıllarında Batı Afrika'da görülen salgını aşabileceğini belirtti."
+  },
+  {
+   "id": "075af7b0ff86b704",
+   "title": "RDC: Washington suspend le versement des primes de risque versées aux agents de santé mobilisés contre Ebola",
+   "summary": "En République démocratique du Congo, les États-Unis suspendent le financement des primes de risque versées aux agents de santé employés par l'État et mobilisés contre Ebola. Washington reproche aux autorités congolaises de ne pas rémunérer régulièrement leurs propres personnels. Une décision qui pourrait fragiliser davantage la riposte, déjà marquée par des retards de paiement et des mouvements de",
+   "link": "https://www.rfi.fr/fr/afrique/20261210-rdc-washington-suspend-le-versement-des-primes-de-risque-vers%C3%A9es-aux-agents-de-sant%C3%A9-mobilis%C3%A9s-contre-ebola",
+   "source": "RFI (FR)",
+   "published": "2026-12-10T04:59:21+00:00",
+   "found": "2026-12-10T08:04:49.347658+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola"
+   ],
+   "title_tr": "Kongo Demokratik Cumhuriyeti: Washington, Ebola ile mücadelede görevlendirilen sağlık çalışanlarına ödenen risk primlerinin ödemesini askıya aldı",
+   "summary_tr": "Amerika Birleşik Devletleri, Demokratik Kongo Cumhuriyeti'nde devlet tarafından istihdam edilen ve Ebola ile mücadele için görevlendirilen sağlık çalışanlarına ödenen risk primlerinin finansmanını askıya alıyor. Washington, Kongo makamlarını kendi personelini düzenli olarak ödememekle suçluyor. Bu karar, zaten ödeme gecikmeleri ve grevlerle malul olan müdahaleyi daha da zayıflatabilir."
+  },
+  {
+   "id": "0cb0c72125d96725",
+   "title": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
+   "summary": "Violence in eastern DR Congo is impacting efforts to contain the country's deadliest Ebola outbreak on record.",
+   "link": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-10T04:07:08+00:00",
+   "found": "2026-12-10T08:04:48.848453+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "outbreak",
+    "violence"
+   ],
+   "title_tr": "DSÖ, Demokratik Kongo Cumhuriyeti'ndeki Ebola salgınını kontrol altına almak için altı aylık ateşkes çağrısında bulundu",
+   "summary_tr": "Doğu Demokratik Kongo Cumhuriyeti'ndeki (DKC) şiddet olayları, ülkenin kayıtlardaki en ölümcül Ebola salgınını kontrol altına alma çabalarını etkiliyor."
+  },
+  {
+   "id": "97ee2dcbe1d1ec10",
+   "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
+   "summary": "Bridal fashion show on wheels seeks to showcase local talent amid years of conflict in eastern Congo.",
+   "link": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "published": "2026-12-10T00:28:17+00:00",
+   "found": "2026-12-10T08:04:48.711949+00:00",
+   "priority": "normal",
+   "tags": [
+    "war"
+   ],
+   "title_tr": "\"Artık Dubai'den elbise yok\" - Goma, Demokratik Kongo Cumhuriyeti'ndeki savaşın ortasında cazibeyi buluyor",
+   "summary_tr": "Doğu Kongo'da yıllardır süren çatışmaların ortasında, tekerlekler üzerinde düzenlenen gelinlik defilesi yerel yetenekleri sergilemeyi amaçlıyor."
+  },
+  {
+   "id": "a1b7513a0df935f6",
+   "title": "Who are the foreign military contractors operating in eastern DRC?",
+   "summary": "UN experts have documented the involvement of foreign contractors in military operations alongside Congolese forces.",
+   "link": "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-10T00:06:18+00:00",
+   "found": "2026-12-10T08:04:48.851861+00:00",
+   "priority": "normal",
+   "tags": [
+    "military"
+   ],
+   "title_tr": "Doğu Demokratik Kongo Cumhuriyeti'nde faaliyet gösteren yabancı askeri yükleniciler kimlerdir?",
+   "summary_tr": "BM uzmanları, yabancı yüklenicilerin Kongo kuvvetleriyle birlikte askeri operasyonlara katıldığını belgelemiştir."
+  },
+  {
+   "id": "a0f4c44f1fbf9e44",
+   "title": "UN health chief urges UN to demand a truce to tackle Ebola epidemic in Congo",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb0hkcGRIX19pRWV0eFljOWdCcFFVRWNmR0VxNE1laDFiTWlBdDdhbEUzQldhdG1CNEUzUHZuaTlFWGJaa3JmRVliVUh4V0wzZDU1b0MyMms4R3RFLVVMVU5hRmlLTzZnR0VxMEgzQVZTLV9QRXc3em5OaGRBQVkwSm50dm02eDEyQVZXLWJOdlNFYUdqR2lyQXBpaGE?oc=5",
+   "source": "AP",
+   "published": "2026-12-09T20:23:00+00:00",
+   "found": "2026-12-10T08:04:50.352994+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola"
+   ],
+   "title_tr": "BM Sağlık Başkanı, BM'yi Kongo'daki Ebola salgınıyla mücadele etmek için ateşkes talep etmeye çağırdı"
+  },
   {
    "id": "f09a36473612702a",
    "title": "La lutte contre l’épidémie d’Ebola se poursuit en RD Congo",
@@ -211,6 +304,20 @@
    ],
    "title_tr": "Kongo Demokratik Cumhuriyeti'nde Ebola: Yayılmasına rağmen salgın bazı bölgelerde kontrol altına alındı",
    "summary_tr": "Demokratik Kongo Cumhuriyeti'nde Bundibugyo Ebola salgını yayılmaya devam ediyor. Ancak son resmi rakamlara göre, bazı sağlık bölgelerinde salgın kontrol altına alınmış gibi görünüyor. Sağlık Bakanlığı, (salgından etkilenen 69 sağlık bölgesinden) 18'inde 42 gündür yeni vaka kaydedilmediğini, yani salgının bu bölgelerde kontrol altına alındığını belirtiyor."
+  },
+  {
+   "id": "bc716cdafb697056",
+   "title": "Australia rules out Ebola in traveller returning from Congo",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRVNlbGY2NEhFWTBhT1VwYnFGUG9TNjhkeTJNTnRyeTNrYUxxTkJ3NzVDa0lmcTZLWGRwUzl2b1pXUGo2NHJPUzU0d0tWOVNOaXJITmFId2FvNjBGcjgwZWVmWENIb0QzUF96clVQVzN5QVF0V0JRc3pQUl9UN3FJaFRxazlGRlhFNEFrRzMyNmxULUJfclVPQnEtZDM3bGJwNWJvLS1ia2toY1V1SDNMbjVPWGlrYkROSDRsakJ6Y1M?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-07T23:42:45+00:00",
+   "found": "2026-12-10T08:04:49.806230+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola"
+   ],
+   "title_tr": "Avustralya, Kongo'dan dönen bir yolcuda Ebola olmadığını açıkladı"
   },
   {
    "id": "a2fb5c7bdc9e84a8",
@@ -1178,130 +1285,6 @@
     "violence"
    ],
    "title_tr": "Kongo'daki Ebola salgını 12.000 vakaya ulaşırken şiddet olayları bazı yardım görevlilerinin tahliye edilmesine neden oldu"
-  },
-  {
-   "id": "ac8c749c46024b5b",
-   "title": "DR Congo demands answers over Ugandan general's threats",
-   "summary": "Gen Kainerugaba threatened a rebel takeover of a mineral-rich area in DR Congo in controversial X posts.",
-   "link": "https://www.bbc.co.uk/news/articles/cwz0k90rgpm8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "published": "2026-11-26T07:24:39+00:00",
-   "found": "2026-11-26T13:43:04.681633+00:00",
-   "priority": "normal",
-   "tags": [
-    "rebel"
-   ],
-   "title_tr": "DR Kongo, Ugandalı generalin tehditleriyle ilgili cevaplar talep ediyor",
-   "summary_tr": "General Kainerugaba, tartışmalı X paylaşımlarında isyancıların Demokratik Kongo Cumhuriyeti'ndeki maden bakımından zengin bir bölgeyi ele geçirmesiyle tehdit etti."
-  },
-  {
-   "id": "0ea12c83c42fbfa9",
-   "title": "Congo's Ebola cases exceed 12,000 as responders struggle to contain outbreak",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUkt4SEJRQUV2dDAxRi1DbDRsOXlhVWhfNVZvRTRzbDhTYzN0R1JiN0tUbFVpMGF1LTlweUtaRTVySVphaDVRdTBJNmZhdzRMVUt0cTc0c0FPOTJuc3RMYTEyOTJZM3B0bnBJdm9PRGtIMk9LUHk4dXhrRnV0OE1zSDRtRTNlWXFOanJlQnNYbHBERUNfdDhMc2c0SGFFX1JnSnNIWWNvTjQwSUpRWVdlTE1DOElDVXhKRTROUUhOM0lxbVozZ01PN1F3eDZldXQ3dUtNVXhlMA?oc=5",
-   "source": "Reuters",
-   "published": "2026-11-26T05:29:00+00:00",
-   "found": "2026-11-26T13:43:05.803629+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "outbreak"
-   ],
-   "title_tr": "Müdahale ekipleri salgını kontrol altına almakta zorlanırken Kongo'daki Ebola vakaları 12.000'i aştı"
-  },
-  {
-   "id": "12cb6ff5fa86c78a",
-   "title": "RDC: le chef de l'armée ougandaise menace d'intervenir dans le pays, Kinshasa réclame des explications",
-   "summary": "En République démocratique du Congo (RDC), nouvelle tension diplomatique entre Kinshasa et Kampala. Le gouvernement congolais a convoqué le représentant de l’ambassade d’Ouganda après une série de déclarations du chef de l’armée ougandaise, Muhoozi Kainerugaba. Sur le réseau social X, le général a menacé de faire avancer ses troupes sur le territoire congolais et affiché son soutien à une progress",
-   "link": "https://www.rfi.fr/fr/afrique/20261126-rdc-le-chef-de-l-arm%C3%A9e-ougandaise-menace-d-intervenir-dans-le-pays-kinshasa-r%C3%A9clame-des-explications",
-   "source": "RFI (FR)",
-   "published": "2026-11-26T03:20:45+00:00",
-   "found": "2026-11-26T03:57:52.658293+00:00",
-   "priority": "normal",
-   "tags": [
-    "armee"
-   ],
-   "title_tr": "Kongo Demokratik Cumhuriyeti: Uganda ordusu komutanı ülkeye müdahale etmekle tehdit ediyor, Kinşasa açıklama talep ediyor",
-   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde (DKC), Kinşasa ile Kampala arasında yeni bir diplomatik gerilim yaşanıyor. Kongo hükümeti, Uganda ordusu komutanı Muhoozi Kainerugaba'nın bir dizi açıklamasının ardından Uganda Büyükelçiliği temsilcisini çağırdı. General, X sosyal medya platformunda askerlerini Kongo topraklarına ilerletmekle tehdit etti ve bir ilerlemeye desteğini açıkladı."
-  },
-  {
-   "id": "8c552cbc22ed8bde",
-   "title": "Mali : le JNIM lance un ultimatum aux habitants de Tonka",
-   "summary": "Dans cette édition, direction le Mali, où le JNIM donne jusqu’à vendredi aux habitants de Tonka, dans la région de Tombouctou, pour quitter la ville avant la mise en place d’un blocus. Pourquoi cet ultimatum et quelles conséquences pour la population ? En RDC, la reprise des combats en Ituri entre l’armée congolaise et les rebelles de la CRP complique la riposte face à l’épidémie d’Ebola, faisant ",
-   "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261126-mali-le-jnim-lance-un-ultimatum-aux-habitants-de-tonka",
-   "source": "France 24 (FR)",
-   "published": "2026-11-26T00:03:50+00:00",
-   "found": "2026-11-26T03:57:52.389287+00:00",
-   "priority": "normal",
-   "tags": [
-    "armee",
-    "combats",
-    "ebola",
-    "rebelles"
-   ],
-   "title_tr": "Mali: JNIM, Tonka sakinlerine ültimatom verdi",
-   "summary_tr": "Bu sayıda Mali'ye gidiyoruz. JNIM, Timbuktu bölgesindeki Tonka sakinlerine abluka uygulanmadan önce şehri terk etmeleri için cuma gününe kadar süre veriyor. Bu ültimatom neden verildi ve halk için ne gibi sonuçları olacak? Kongo Demokratik Cumhuriyeti'nde (KDC), Kongo ordusu ile CRP isyancıları arasında Ituri'de çatışmaların yeniden başlaması, Ebola salgınına karşı müdahaleyi zorlaştırıyor ve"
-  },
-  {
-   "id": "5635a7748e027764",
-   "title": "Cape Town court shuts down Ramaphosa's Farmgate scandal",
-   "summary": "In tonight's edition, South Africa's president sidesteps an impeachment bid by the opposition. Also, we hear from some of the Malagasy women fighting for an overhaul of reproductive rights in their country. And in eastern Democratic Republic of Congo, the CRP rebel group halts its advance after coming within dozens of kilometers of the northeastern city of Bunia.",
-   "link": "https://www.france24.com/en/cape-town-court-shuts-down-ramaphosa-s-farmgate-scandal",
-   "source": "France 24",
-   "published": "2026-11-25T21:41:01+00:00",
-   "found": "2026-11-25T21:55:06.690492+00:00",
-   "priority": "normal",
-   "tags": [
-    "fighting",
-    "rebel"
-   ],
-   "title_tr": "Cape Town mahkemesi Ramaphosa'nın Farmgate skandalını kapattı",
-   "summary_tr": "Bu akşamki bölümde Güney Afrika Cumhurbaşkanı, muhalefetin azil girişiminden kurtuluyor. Ayrıca, ülkelerindeki üreme haklarının kapsamlı bir şekilde yeniden düzenlenmesi için mücadele eden Madagaskarlı kadınlardan bazılarını dinliyoruz. Ayrıca Demokratik Kongo Cumhuriyeti'nin doğusunda CRP isyancı grubu, kuzeydoğudaki Bunia şehrine onlarca kilometre yaklaştıktan sonra ilerlemesini durduruyor."
-  },
-  {
-   "id": "45721ddfd33f67e3",
-   "title": "Ebola en RDC : la méfiance des populations entrave la riposte dans l'Est du pays",
-   "summary": "🇨🇩 En RDC, la méfiance des populations complique la lutte contre Ebola, qui sévit depuis six mois. Dans l’Est du pays, les humanitaires font face à des agressions et à des résistances, notamment lors des enterrements.",
-   "link": "https://www.france24.com/fr/vid%C3%A9o/20261125-ebola-en-rdc-la-m%C3%A9fiance-des-populations-entrave-la-riposte-dans-l-est-du-pays",
-   "source": "France 24 (FR)",
-   "published": "2026-11-25T21:21:01+00:00",
-   "found": "2026-11-25T21:55:06.801077+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola"
-   ],
-   "title_tr": "KDC'de Ebola: Halkın güvensizliği, ülkenin doğusundaki müdahaleyi engelliyor",
-   "summary_tr": "🇨🇩 Demokratik Kongo Cumhuriyeti'nde (DKC), halkın güvensizliği, altı aydır devam eden Ebola ile mücadeleyi zorlaştırıyor. Ülkenin doğusunda, insani yardım görevlileri özellikle cenazelerde saldırılara ve direnişlere maruz kalmaktadır."
-  },
-  {
-   "id": "ccbc5b082783d5af",
-   "title": "Fighting in eastern Congo forces Ebola workers to evacuate, threatening outbreak response",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRDFtT0M3ampBX21sZVc4a0VHSDhwMjcwdm16S2ltOE1SUnBEN29UbmhFQVg2d0U0cmVLTVdrU3k5TS15eWNsUGZKekFqYWFUdGlkTlpWTG93ZHlEUE5CRkJYV2ZfU3lQcUpYcEpiT2g2MXN1OHJWSzhPNWdsX2hwbHJPQVlvQm41UFBNZE5ES1N1d1FMZEkybDJ0ZVp0cHRpSWVibA?oc=5",
-   "source": "AP",
-   "published": "2026-11-25T19:29:00+00:00",
-   "found": "2026-11-25T21:55:08.941704+00:00",
-   "priority": "high",
-   "tags": [
-    "ebola",
-    "fighting",
-    "outbreak"
-   ],
-   "title_tr": "Doğu Kongo'daki çatışmalar Ebola çalışanlarını tahliyeye zorluyor, salgına müdahaleyi tehdit ediyor"
-  },
-  {
-   "id": "247ef6286204e79f",
-   "title": "Families say they cannot locate bodies of relatives in Ebola-hit Congo city",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSW5OelBkejVqZDRFN0lDSzdXb0ZFQ2N4ZVVjbnZVcTc5dlNDNExJQkNRQzhXQzYzcDI4cFQyQjEtMEhpY0R1YmhmTHV6YktKaDB5RXFrTF9PaGwtUE84aEJuejVtTU9JQkRRVVZWWGdUQS1QVVk3RlJIZUMyUHdMbjZHNDFQTVpSTWNrQVl4NTdnSldSaEVYS2dlRkhGYUR0VEhPeE92YTY3dWxxdXItVjJTR2l6RHVtQk9IU3VwU1lyOUZBS05NRm1vd2tTSFRBbGZ2el9qbXg?oc=5",
-   "source": "Reuters",
-   "published": "2026-11-25T19:26:22+00:00",
-   "found": "2026-11-26T03:57:53.369840+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola"
-   ],
-   "title_tr": "Aileler, Ebola'nın vurduğu Kongo şehrinde akrabalarının cesetlerini bulamadıklarını söylüyor"
   }
  ]
 }
