@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-10T08:05:07.590814+00:00",
+ "generated_at": "2026-12-11T01:49:53.994648+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 40
+   "count": 43
   },
   {
    "source": "Al Jazeera",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 23
+   "count": 25
   },
   {
    "source": "Reuters",
@@ -44,6 +44,37 @@
   }
  ],
  "items": [
+  {
+   "id": "6c0beda14dce6e57",
+   "title": "Kabila's rebels ask Burundi to stay out of DR Congo conflict",
+   "summary": "Burundian troops are currently deployed in DR Congo under a bilateral security agreement and are fighting FRN forces.",
+   "link": "https://www.bbc.co.uk/news/articles/cm9w92pgq2d7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "published": "2026-12-10T14:45:00+00:00",
+   "found": "2026-12-11T01:49:45.516416+00:00",
+   "priority": "normal",
+   "tags": [
+    "fighting",
+    "rebels",
+    "security",
+    "troops"
+   ]
+  },
+  {
+   "id": "6daf13517fc4280f",
+   "title": "À l'ONU, les États-Unis haussent le ton contre la RDC et le Rwanda",
+   "summary": "Washington a exigé mercredi 9 septembre devant le Conseil de sécurité des Nations unies le retrait immédiat des forces rwandaises du territoire congolais, tout en demandant aux autorités congolaises de mettre fin aux frappes de drones et aux violations du cessez-le-feu. Les Américains menacent également de nouvelles sanctions contre ceux qui entravent le processus de paix.",
+   "link": "https://www.rfi.fr/fr/afrique/20261210-%C3%A0-l-onu-les-%C3%A9tats-unis-haussent-le-ton-contre-la-rdc-et-le-rwanda",
+   "source": "RFI (FR)",
+   "published": "2026-12-10T14:44:35+00:00",
+   "found": "2026-12-11T01:49:46.115172+00:00",
+   "priority": "normal",
+   "tags": [
+    "cessez-le-feu",
+    "sanctions",
+    "securite"
+   ]
+  },
   {
    "id": "c95f856718852514",
    "title": "L'ONU s'inquiète de la nouvelle dynamique politique à l'œuvre dans l'est de la RDC",
@@ -1236,55 +1267,6 @@
    ],
    "title_tr": "DRC: Vital Kamerhe, doğudaki savaşla ilgili açıklamaları nedeniyle partisinin üst düzey üyeleri tarafından eleştirildi",
    "summary_tr": "Demokratik Kongo Cumhuriyeti'nde (DKC) Vital Kamerhe'nin partisi kargaşa içinde. Kongo Ulusal Birliği'nin (UNC) birçok üst düzey yöneticisi, geçen hafta sonu genel başkanlarının yaptığı açıklamaları reddeden bir bildiri imzaladı. Kamerhe, ülkenin doğusunda savaşın devam etmesinin uygun olup olmadığını sorgulamıştı."
-  },
-  {
-   "id": "2e2287678a061089",
-   "title": "ACROSS AFRICA: Tunisian Photographer's Family Focus",
-   "summary": "Stories from the continent with Georja Calvin-Smith. This week, health workers struggling to keep pace with DR Congo's Ebola outbreak say they feel abandoned and unsupported. Also, the World Cup was about more than winning... for some fans, at least. Tunisia's performance may not have been all that its supporters had hoped, but sports photographer Hosni Manoubi is far from negative about a family ",
-   "link": "https://www.france24.com/en/across-africa-tunisian-photographer-s-family-focus-1",
-   "source": "France 24",
-   "published": "2026-11-26T16:19:12+00:00",
-   "found": "2026-11-26T22:49:59.146653+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "outbreak"
-   ],
-   "title_tr": "AFRİKA GENELİNDE: Tunuslu Fotoğrafçının Aile Odaklı Çalışması",
-   "summary_tr": "Georja Calvin-Smith ile kıtadan haberler. Bu hafta, Demokratik Kongo Cumhuriyeti'ndeki Ebola salgınına ayak uydurmakta zorlanan sağlık çalışanları kendilerini terk edilmiş ve desteksiz hissettiklerini söylüyor. Ayrıca, Dünya Kupası kazanmaktan daha fazlasını ifade ediyordu... En azından bazı taraftarlar için. Tunus'un performansı taraftarlarının umduğu gibi olmamış olabilir ancak spor fotoğrafçısı Hosni Manoubi, bir aile hakkında olumsuz düşünmekten çok uzak."
-  },
-  {
-   "id": "1a24b626a776e80f",
-   "title": "RD Congo : le personnel médical contre Ebola menacé par les combats",
-   "summary": "En République démocratique du Congo, les tensions sécuritaires et diplomatiques se sont accrues dans la province de l'Ituri, dans l'Est du pays. La reprise des combats entre l'armée congolaise et les hommes du CRP fait craindre une propagation de l’épidémie d’Ebola. Le dernier bilan de l'organisation mondiale de la santé fait état de 5 575 décès. Les explications d'Aurélie Bazzara-Kibangula, corre",
-   "link": "https://www.france24.com/fr/vid%C3%A9o/20261126-rd-congo-le-personnel-m%C3%A9dical-contre-ebola-menac%C3%A9e-par-les-combats",
-   "source": "France 24 (FR)",
-   "published": "2026-11-26T11:17:01+00:00",
-   "found": "2026-11-26T13:43:05.056470+00:00",
-   "priority": "normal",
-   "tags": [
-    "armee",
-    "combats",
-    "ebola"
-   ],
-   "title_tr": "Demokratik Kongo Cumhuriyeti: Ebola ile mücadele eden sağlık personeli çatışmalar nedeniyle tehdit altında",
-   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde, ülkenin doğusundaki Ituri eyaletinde güvenlik ve diplomatik gerilimler arttı. Kongo ordusu ile CRP üyeleri arasındaki çatışmaların yeniden başlaması, Ebola salgınının yayılmasına dair endişelere yol açmaktadır. Dünya Sağlık Örgütü'nün son raporunda 5.575 ölüm olduğu belirtiliyor. Aurélie Bazzara-Kibangula'nın açıklamaları, muhabir"
-  },
-  {
-   "id": "e57662d687ca260d",
-   "title": "Ebola outbreak in Congo reaches 12,000 cases as violence forces some responders to evacuate",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOODk5TW1rbDA5Ml84Vzh3OWVzdW12UkFLbXJzQlZSbG9rNTQxZGl1bjBPQ1FsNURnQ21MU3FFX1RqZFVDdzJrSXR5YkRTTndHcERGWUpyaklFeWxlQ2l4aXhKT1ctM1cwMDdtOHg5RHQ3ZmhqVTIyWFVHUWdHSG40WExZWkJSM1lZNndDSFBlbEdNNnM?oc=5",
-   "source": "AP",
-   "published": "2026-11-26T09:22:00+00:00",
-   "found": "2026-11-26T13:43:06.239958+00:00",
-   "priority": "high",
-   "tags": [
-    "ebola",
-    "outbreak",
-    "violence"
-   ],
-   "title_tr": "Kongo'daki Ebola salgını 12.000 vakaya ulaşırken şiddet olayları bazı yardım görevlilerinin tahliye edilmesine neden oldu"
   }
  ]
 }
