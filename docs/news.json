@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-11T01:49:53.994648+00:00",
+ "generated_at": "2026-12-11T17:41:59.552910+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 43
+   "count": 42
   },
   {
    "source": "Al Jazeera",
@@ -14,18 +14,18 @@
   },
   {
    "source": "France 24",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "count": 0
   },
   {
    "source": "France 24 (FR)",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "count": 0
   },
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "source": "Reuters",
@@ -35,7 +35,7 @@
   {
    "source": "AP",
    "ok": true,
-   "count": 100
+   "count": 97
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,100 @@
   }
  ],
  "items": [
+  {
+   "id": "ced0d7b8c4aaf671",
+   "title": "Gavi pledges $50 million more for Ebola in Congo as it reverses vaccine funding cuts",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWmNGQnlDaHRDUlN1ck04Mm5MUGNsbndIdmlIeVZ1NGRWa25jODlDcnZUemx0algzT214YjZ1V0stcVg0U2hsOGpFcEl1MDVmX2pJNkJkZ3k5SUxCUzdVRGswVm45V1kwNWhIUDc1NzZ2eDZOSXRucW44MEhVVG5wajJKMk5sakVhU21rcnhaTmhxWmdQRmlmcW5WQmxWWmVoWGdiVGRUR2NFU3E0RndLTTI3ZDIzaktiRWU3S1d4Y1EtRVVzcFU5VlJUaXRrNDFGeXBrSE52aEc5dFdQc0E?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-11T15:33:36+00:00",
+   "found": "2026-12-11T17:41:38.784317+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola"
+   ],
+   "title_tr": "Gavi, aşı finansmanındaki kesintileri geri alırken Kongo'daki Ebola için 50 milyon dolar daha taahhüt etti"
+  },
+  {
+   "id": "e311211d02565833",
+   "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
+   "summary": "Escalating violence and lack of vaccine for Bundibugyo strain are hampering efforts to control the spread.",
+   "link": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-11T15:02:33+00:00",
+   "found": "2026-12-11T17:41:37.769831+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "insecurity",
+    "violence"
+   ],
+   "title_tr": "Güvenliksizliğin etkilenen bölgeleri kasıp kavurduğu Demokratik Kongo Cumhuriyeti'nde Ebola vakaları 13.000'i aştı",
+   "summary_tr": "Artan şiddet ve Bundibugyo suşuna yönelik aşı eksikliği, hastalığın yayılmasını kontrol etme çabalarını engellemektedir."
+  },
+  {
+   "id": "0fafed6ecf7ad1ad",
+   "title": "Ebola outbreak in Congo tops 13,000 confirmed cases",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWY0YzVUWnZDUTlrM3R2QVAyZU8xaUp0c0ZqYWNkWUVhT24wSE1RQlJncHJwaEtRSEVpMUZFRmU4NXBLa1VKOVktY0dHWFNhVjZjYTZ3X3IxQnd5VWI2YTE4UkhkcjFEaHhMa0xiMDBYQ0RyTTRrbFFaRWo0bk5aOTFMTWFHbld1QUdTVWFsdFZjcURINUE?oc=5",
+   "source": "AP",
+   "published": "2026-12-11T12:46:00+00:00",
+   "found": "2026-12-11T17:41:39.482955+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "outbreak"
+   ],
+   "title_tr": "Kongo'daki Ebola salgınında doğrulanmış vaka sayısı 13 bini aştı"
+  },
+  {
+   "id": "ae4d3fceea763a59",
+   "title": "Le FRN annonce avoir été reçu par le président burundais Évariste Ndayishimiye",
+   "summary": "Le FRN - Front pour la refondation de la nation, mouvement politico-militaire soutenu par Kigali – a rendu public une rencontre avec le président burundais. Une délégation du mouvement qui a succédé à l’AFC/M23 en octobre dernier a été reçue lundi à Gitega par Évariste Ndayishimiye, principal allié militaire de Tshisekedi dans la guerre dans l'Est de la RDC. L’annonce a été faite ce mercredi dans ",
+   "link": "https://www.rfi.fr/fr/afrique/20261211-le-frn-annonce-avoir-%C3%A9t%C3%A9-re%C3%A7u-par-le-pr%C3%A9sident-burundais-%C3%A9variste-ndayishimiye",
+   "source": "RFI (FR)",
+   "published": "2026-12-11T02:54:43+00:00",
+   "found": "2026-12-11T17:41:38.362929+00:00",
+   "priority": "normal",
+   "tags": [
+    "afc/m23",
+    "guerre"
+   ],
+   "title_tr": "FRN, Burundi Cumhurbaşkanı Évariste Ndayishimiye tarafından kabul edildiğini duyurdu",
+   "summary_tr": "Kigali tarafından desteklenen siyasi-askerî hareket olan FRN - Ulusu Yeniden Kurma Cephesi, Burundi Cumhurbaşkanı ile yaptığı bir görüşmeyi kamuoyuna duyurdu. Geçtiğimiz Ekim ayında AFC/M23'ün yerini alan hareketin bir heyeti, Pazartesi günü Gitega'da Tshisekedi'nin Demokratik Kongo Cumhuriyeti'nin doğusundaki savaşta başlıca askeri müttefiki olan Évariste Ndayishimiye tarafından kabul edildi. Açıklama bu çarşamba günü yapıldı."
+  },
+  {
+   "id": "b44ccf979e621a7b",
+   "title": "Les autorités rwandaises sceptiques sur le démantèlement des FDLR en RDC",
+   "summary": "Le Conseil de sécurité de l'ONU s’est réuni dans la nuit de mercredi à jeudi et a notamment passé en revue la situation en République démocratique du Congo. Une réunion durant laquelle Washington a notamment demandé au Rwanda de retirer « sans condition » ses troupes du territoire congolais, ainsi qu’à la RDC de respecter le cessez-le-feu et de mettre fin aux frappes de drones. La question des FDL",
+   "link": "https://www.rfi.fr/fr/afrique/20261211-les-autorit%C3%A9s-rwandaises-sceptiques-sur-le-d%C3%A9mant%C3%A8lement-des-fdlr-en-rdc",
+   "source": "RFI (FR)",
+   "published": "2026-12-11T02:53:34+00:00",
+   "found": "2026-12-11T17:41:38.372779+00:00",
+   "priority": "normal",
+   "tags": [
+    "cessez-le-feu",
+    "fdlr",
+    "securite"
+   ],
+   "title_tr": "Ruanda makamları, FDLR'nin Demokratik Kongo Cumhuriyeti'ndeki (DKC) dağıtılması konusunda şüpheci",
+   "summary_tr": "BM Güvenlik Konseyi çarşambayı perşembeye bağlayan gece toplanarak özellikle Demokratik Kongo Cumhuriyeti'ndeki durumu ele aldı. Bu toplantıda Washington, Ruanda'dan askerlerini Kongo topraklarından \"koşulsuz\" çekmesini, Demokratik Kongo Cumhuriyeti'nden ise ateşkesi ihlal etmemesini ve insansız hava aracı saldırılarına son vermesini istedi. FDL sorunu"
+  },
+  {
+   "id": "bc04106962878ca0",
+   "title": "Congo's Ebola cases exceed 13,000 as insecurity hampers the response",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ0FMSFBROFBTRUllWkpSRXNKdzNlLXhLQlA1OW0yYmVJMTRFLUtUVjFTelV2TUc4ZWlZT3ktLVowVWVZcWd3ZHItOENQT2wxX0hjTS10WW9ydnZlSWZZZUNERWY5QTFTODhwbTV1cll0dkxZYkFpWHg3akt5dGpPNTBVWGpHMDNuNXlZMGxBSHZfNzFORWUxZlp1NVQwWkk4ODdnNFB1ZVM0NlUzVnBPYjl1QTVpREtFUmRGMndzNlBmWWkzMTV0dTJWRQ?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-10T23:53:35+00:00",
+   "found": "2026-12-11T17:41:38.777633+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "insecurity"
+   ],
+   "title_tr": "Güvenlik sorunu müdahaleyi engellerken Kongo'daki Ebola vakaları 13.000'i aştı"
+  },
   {
    "id": "6c0beda14dce6e57",
    "title": "Kabila's rebels ask Burundi to stay out of DR Congo conflict",
@@ -58,7 +152,9 @@
     "rebels",
     "security",
     "troops"
-   ]
+   ],
+   "title_tr": "Kabila'nın isyancıları Burundi'den Demokratik Kongo Cumhuriyeti çatışmasına karışmamasını istedi",
+   "summary_tr": "Burundi askerleri şu anda ikili bir güvenlik anlaşması kapsamında Demokratik Kongo Cumhuriyeti'nde konuşlu olup FRN kuvvetleriyle çatışmaktadır."
   },
   {
    "id": "6daf13517fc4280f",
@@ -73,7 +169,9 @@
     "cessez-le-feu",
     "sanctions",
     "securite"
-   ]
+   ],
+   "title_tr": "Birleşmiş Milletler'de ABD, Demokratik Kongo Cumhuriyeti ve Ruanda'ya karşı sesini yükseltiyor",
+   "summary_tr": "Washington, 9 Eylül Çarşamba günü Birleşmiş Milletler Güvenlik Konseyi'nde Ruanda kuvvetlerinin Kongo topraklarından derhâl çekilmesini talep ederken, Kongo makamlarından da drone saldırılarına ve ateşkes ihlallerine son vermelerini istedi. Amerikalılar ayrıca barış sürecini engelleyenlere karşı yeni yaptırımlar uygulamakla tehdit ediyor."
   },
   {
    "id": "c95f856718852514",
@@ -1220,53 +1318,6 @@
    ],
    "title_tr": "Ordu komutanının tehdidinin tartışma yaratmasının ardından Uganda, Demokratik Kongo Cumhuriyeti'ndeki kasabadan askerlerini çekiyor",
    "summary_tr": "Uganda ordusu cuma günü yaptığı açıklamada, Demokratik Kongo Cumhuriyeti'nin doğusunda, Kuzey Kivu eyaletinde yer alan Lubero kasabasından çekilmeyi planladığını bildirdi. Bu açıklama, Uganda ordusu komutanı ve Cumhurbaşkanı Yoweri Museveni'nin oğlu Muhoozi Kainerugaba'nın Kuzey Kivu'da bulunan bir başka kasaba olan Walikale'yi ele geçirmekle tehdit etmesinin ardından gelmiş ve iki komşu ülke arasında diplomatik bir gerilime yol açmıştı."
-  },
-  {
-   "id": "35a53c340bcf6577",
-   "title": "RD Congo : le ton monte entre Kinshasa et l'armée ougandaise, déployée dans l'Est",
-   "summary": "L'armée ougandaise a déclaré vendredi qu'elle prévoyait de se retirer de la ville de Lubero, dans l'est de la République démocratique du Congo, et a accusé des milices proches de Kinshasa de multiplier les exactions dans la région.",
-   "link": "https://www.france24.com/fr/afrique/20261127-rd-congo-ton-monte-entre-kinshasa-arm%C3%A9e-ougandaise-d%C3%A9ploy%C3%A9e-est-lubero-nord-kivu",
-   "source": "France 24 (FR)",
-   "published": "2026-11-27T17:34:49+00:00",
-   "found": "2026-11-27T23:15:00.870573+00:00",
-   "priority": "normal",
-   "tags": [
-    "armee"
-   ],
-   "title_tr": "Demokratik Kongo Cumhuriyeti: Kinşasa ile doğuda konuşlandırılan Uganda ordusu arasındaki gerilim artıyor",
-   "summary_tr": "Uganda ordusu Cuma günü, Demokratik Kongo Cumhuriyeti'nin doğusundaki Lubero kentinden çekilmeyi planladığını açıkladı ve Kinşasa'ya yakın milisleri bölgedeki zulümleri artırmakla suçladı."
-  },
-  {
-   "id": "9c744befbf70e004",
-   "title": "Uganda to withdraw troops from DR Congo town amid diplomatic row",
-   "summary": "The Ugandan army is helping the Congolese military fight an Islamist militant group in the east of the country.",
-   "link": "https://www.bbc.co.uk/news/articles/cq4gnj2ldkyzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "published": "2026-11-27T10:39:31+00:00",
-   "found": "2026-11-27T14:43:24.882744+00:00",
-   "priority": "normal",
-   "tags": [
-    "army",
-    "military",
-    "troops"
-   ],
-   "title_tr": "Uganda, diplomatik krizin ortasında askerlerini Demokratik Kongo Cumhuriyeti'ndeki bir kentten çekiyor",
-   "summary_tr": "Uganda ordusu, Kongo ordusunun ülkenin doğusundaki İslamcı militan grupla mücadelesine yardım ediyor."
-  },
-  {
-   "id": "1540ef54881b6e0c",
-   "title": "RDC: Vital Kamerhe contesté par des cadres de son parti après ses propos sur la guerre dans l'Est",
-   "summary": "En République démocratique du Congo (RDC), le parti de Vital Kamerhe est dans la tourmente. Plusieurs hauts cadres de l’Union pour la nation congolaise (UNC) ont signé un communiqué pour désavouer les propos tenus par leur président le week-end dernier. Ce dernier s’était interrogé sur l’opportunité de la poursuite de la guerre dans l’est du pays.",
-   "link": "https://www.rfi.fr/fr/afrique/20261127-rdc-vital-kamerhe-contest%C3%A9-par-des-cadres-de-son-parti-apr%C3%A8s-ses-propos-sur-la-guerre-dans-l-est",
-   "source": "RFI (FR)",
-   "published": "2026-11-27T09:56:42+00:00",
-   "found": "2026-11-27T14:43:25.814154+00:00",
-   "priority": "normal",
-   "tags": [
-    "guerre"
-   ],
-   "title_tr": "DRC: Vital Kamerhe, doğudaki savaşla ilgili açıklamaları nedeniyle partisinin üst düzey üyeleri tarafından eleştirildi",
-   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde (DKC) Vital Kamerhe'nin partisi kargaşa içinde. Kongo Ulusal Birliği'nin (UNC) birçok üst düzey yöneticisi, geçen hafta sonu genel başkanlarının yaptığı açıklamaları reddeden bir bildiri imzaladı. Kamerhe, ülkenin doğusunda savaşın devam etmesinin uygun olup olmadığını sorgulamıştı."
   }
  ]
 }
