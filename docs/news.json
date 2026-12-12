@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-11T17:41:59.552910+00:00",
+ "generated_at": "2026-12-12T09:12:13.735412+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 42
+   "count": 43
   },
   {
    "source": "Al Jazeera",
@@ -14,18 +14,18 @@
   },
   {
    "source": "France 24",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 30
   },
   {
    "source": "France 24 (FR)",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 30
   },
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 26
+   "count": 23
   },
   {
    "source": "Reuters",
@@ -35,7 +35,7 @@
   {
    "source": "AP",
    "ok": true,
-   "count": 97
+   "count": 78
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,38 @@
   }
  ],
  "items": [
+  {
+   "id": "45e1858718c1a72f",
+   "title": "Épidémie d'Ebola en RDC: faire face à la méfiance des communautés locales",
+   "summary": "Epidémie d’Ebola en RDC : le nombre de cas dépasse désormais les 13 000 dont plus de 6 495 décès. En début de semaine, l'Organisation mondiale de la santé (OMS) a averti que l'escalade de la violence rendait « presque impossible » la lutte contre l'épidémie. L’OMS a répertorié 119 attaques contre des équipes de santé depuis le début de l’année. Attaques des groupes armés, mais également incidents ",
+   "link": "https://www.rfi.fr/fr/afrique/20261212-%C3%A9pid%C3%A9mie-d-ebola-en-rdc-faire-face-%C3%A0-la-m%C3%A9fiance-des-communaut%C3%A9s-locales",
+   "source": "RFI (FR)",
+   "published": "2026-12-12T07:07:37+00:00",
+   "found": "2026-12-12T09:12:02.212717+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "violence"
+   ],
+   "title_tr": "Kongo Demokratik Cumhuriyeti'ndeki Ebola salgını: Yerel toplulukların güvensizliğiyle başa çıkmak",
+   "summary_tr": "KDC'deki Ebola salgını: Vaka sayısı artık 13.000'i aştı ve 6.495'ten fazla ölüm gerçekleşti. Hafta başında Dünya Sağlık Örgütü (DSÖ), şiddetin tırmanmasının salgınla mücadeleyi \"neredeyse imkansız\" hale getirdiği uyarısında bulundu. DSÖ, yılın başından bu yana sağlık ekiplerine yönelik 119 saldırı kaydetti. Silahlı grupların saldırıları, ancak aynı zamanda"
+  },
+  {
+   "id": "d0048c0db05bfc39",
+   "title": "Est de la RDC: les combats récents ont déplacé 150 000 personnes, selon Ocha",
+   "summary": "Dans l’est de la République démocratique du Congo, la situation humanitaire continue de se dégrader dans la plaine de la Ruzizi, au Sud-Kivu. Au moins 156 000 personnes, soit plus de 26 000 ménages, ont été déplacées depuis le 20 novembre en raison de l’intensification des affrontements armés. Dans un rapport publié ce 10 décembre, le Bureau de la coordination des affaires humanitaires des Nations",
+   "link": "https://www.rfi.fr/fr/afrique/20261212-est-de-la-rdc-les-combats-r%C3%A9cents-ont-d%C3%A9plac%C3%A9-150-000-personnes-selon-ocha",
+   "source": "RFI (FR)",
+   "published": "2026-12-12T04:09:03+00:00",
+   "found": "2026-12-12T09:12:02.216649+00:00",
+   "priority": "normal",
+   "tags": [
+    "affrontements",
+    "combats"
+   ],
+   "title_tr": "OCHA'ya göre Doğu Demokratik Kongo Cumhuriyeti'nde (DCC) son çatışmalar 150.000 kişiyi yerinden etti",
+   "summary_tr": "Demokratik Kongo Cumhuriyeti'nin doğusunda, Güney Kivu'daki Ruzizi Ovası'nda insani durum kötüleşmeye devam ediyor. Silahlı çatışmaların yoğunlaşması nedeniyle 20 Kasım'dan bu yana en az 156.000 kişi, yani 26.000'den fazla hane halkı yerinden edilmiştir. Bugün, 10 Aralık'ta yayımlanan bir raporda, Birleşmiş Milletler İnsani İşler Koordinasyon Ofisi"
+  },
   {
    "id": "ced0d7b8c4aaf671",
    "title": "Gavi pledges $50 million more for Ebola in Congo as it reverses vaccine funding cuts",
@@ -74,6 +106,22 @@
    ],
    "title_tr": "Güvenliksizliğin etkilenen bölgeleri kasıp kavurduğu Demokratik Kongo Cumhuriyeti'nde Ebola vakaları 13.000'i aştı",
    "summary_tr": "Artan şiddet ve Bundibugyo suşuna yönelik aşı eksikliği, hastalığın yayılmasını kontrol etme çabalarını engellemektedir."
+  },
+  {
+   "id": "0eea465967c1ab60",
+   "title": "Ebola : l’espoir des candidats-vaccins en RDC",
+   "summary": "En République démocratique du Congo, alors que l'épidémie d'Ebola ne montre pas de signes de ralentissement, l’OMS lance un appel au cessez-le-feu de six mois dans le sud du pays pour permettre aux équipes sanitaires de s'organiser. Cette demande intervient alors qu'un espoir se dessine au sujet de la vaccination.",
+   "link": "https://www.france24.com/fr/vid%C3%A9o/20261211-ebola-l-espoir-des-candidats-vaccins-en-rdc",
+   "source": "France 24 (FR)",
+   "published": "2026-12-11T14:19:30+00:00",
+   "found": "2026-12-12T09:12:01.983981+00:00",
+   "priority": "normal",
+   "tags": [
+    "cessez-le-feu",
+    "ebola"
+   ],
+   "title_tr": "Ebola: Demokratik Kongo Cumhuriyeti'nde (DKC) aşı adaylarına dair umutlar",
+   "summary_tr": "Ebola salgınının yavaşlama belirtisi göstermediği Demokratik Kongo Cumhuriyeti'nde DSÖ, sağlık ekiplerinin organize olabilmesi için ülkenin güneyinde altı aylık bir ateşkes çağrısında bulunuyor. Bu talep, aşılama konusunda bir umut belirirken geliyor."
   },
   {
    "id": "0fafed6ecf7ad1ad",
@@ -1254,70 +1302,6 @@
    ],
    "title_tr": "Kongo'daki en ölümcül Ebola salgınının ardındaki mükemmel fırtına",
    "summary_tr": "Savaş ve başarısız bir sağlık sistemi ölümcül bir virüsle çarpıştığında hastalar ve sağlık çalışanları ağır bir bedel ödüyor."
-  },
-  {
-   "id": "a1309e69db04dcb3",
-   "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
-   "summary": "The trial targets the less common Bundibugyo strain behind the Ebola outbreak in neighbouring DRC.",
-   "link": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-28T07:22:17+00:00",
-   "found": "2026-11-28T13:55:10.434542+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "outbreak"
-   ],
-   "title_tr": "Uganda, Afrika'da ilk kez mRNA Ebola aşısı denemesine başlıyor",
-   "summary_tr": "Deneme, komşu Demokratik Kongo Cumhuriyeti'ndeki (DKC) Ebola salgınının arkasındaki daha az yaygın Bundibugyo suşunu hedef alıyor."
-  },
-  {
-   "id": "f47deb9c47023d2f",
-   "title": "RDC: l'armée ougandaise annonce son retrait dans l'Est, Kinshasa et Kampala tentent d'apaiser les tensions",
-   "summary": "Les relations entre Kinshasa et Kampala traversent une nouvelle zone de turbulences. L’armée ougandaise annonce le prochain retrait de ses troupes de Lubero, dans l’est de la République démocratique du Congo (RDC), tout en accusant des milices alliées au pouvoir congolais de massacrer des civils. Une annonce qui intervient après les déclarations controversées du chef d’état-major ougandais, Muhooz",
-   "link": "https://www.rfi.fr/fr/afrique/20261128-rdc-l-arm%C3%A9e-ougandaise-annonce-son-retrait-dans-l-est-kinshasa-et-kampala-tentent-d-apaiser-les-tensions",
-   "source": "RFI (FR)",
-   "published": "2026-11-28T03:36:11+00:00",
-   "found": "2026-11-28T04:52:45.157908+00:00",
-   "priority": "normal",
-   "tags": [
-    "armee"
-   ],
-   "title_tr": "KDC: Uganda ordusu doğudan çekildiğini duyurdu, Kinşasa ve Kampala gerilimi yatıştırmaya çalışıyor",
-   "summary_tr": "Kinşasa ile Kampala arasındaki ilişkiler yeni bir türbülans döneminden geçiyor. Uganda ordusu, Kongo Demokratik Cumhuriyeti'nin (KDC) doğusundaki Lubero'dan askerlerini yakın zamanda çekeceğini duyururken, Kongo hükümetiyle ittifak hâlindeki milisleri sivilleri katletmekle suçluyor. Bu açıklama, Uganda Genelkurmay Başkanı Muhoozi'nin tartışmalı açıklamalarının ardından geldi."
-  },
-  {
-   "id": "0bfabeb7d86ee3e3",
-   "title": "Uganda to withdraw troops from DR Congo",
-   "summary": "First, Uganda is heading for the exit in eastern DR Congo. Kampala has announced the withdrawal of its troops from a key town in North Kivu, as relations with Kinshasa deteriorate following provocative comments from Uganda's army chief. Then, pregnant women are struggling to cope with extreme heat, while health experts warn of growing risks for unborn babies, from dehydration to premature births. ",
-   "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261127-uganda-to-withdraw-troops-from-dr-congo",
-   "source": "France 24",
-   "published": "2026-11-27T21:44:29+00:00",
-   "found": "2026-11-27T23:15:00.784521+00:00",
-   "priority": "normal",
-   "tags": [
-    "army",
-    "troops",
-    "violence"
-   ],
-   "title_tr": "Uganda, askerlerini Demokratik Kongo Cumhuriyeti'nden çekecek",
-   "summary_tr": "İlk olarak, Uganda Doğu Demokratik Kongo Cumhuriyeti'nden çekilmek üzere. Kampala, Uganda ordusu komutanının kışkırtıcı açıklamaları sonrasında Kinşasa ile ilişkilerin bozulması üzerine askerlerini Kuzey Kivu'daki önemli bir kentten çekme kararı aldığını duyurdu. Öte yandan hamile kadınlar aşırı sıcaklarla başa çıkmakta zorlanırken sağlık uzmanları dehidrasyondan erken doğumlara kadar doğmamış bebekler için artan risklere karşı uyarıyor."
-  },
-  {
-   "id": "b79f0bbf66fceebb",
-   "title": "Uganda to withdraw troops from DR Congo town after army chief's threat sparks row",
-   "summary": "Uganda's army on Friday said it planned to withdraw from the eastern DR Congo town of Lubero in North Kivu. The announcement came days after Ugandan army chief Muhoozi Kainerugaba – son of President Yoweri Museveni – threatened to take control of Walikale, another North Kivu town, sparking a diplomatic spat between the two neighbouring nations.",
-   "link": "https://www.france24.com/en/africa/20261127-uganda-withdraw-troops-dr-congo-town-after-army-chief-threat-row",
-   "source": "France 24",
-   "published": "2026-11-27T17:56:28+00:00",
-   "found": "2026-11-27T23:15:00.785574+00:00",
-   "priority": "normal",
-   "tags": [
-    "army",
-    "troops"
-   ],
-   "title_tr": "Ordu komutanının tehdidinin tartışma yaratmasının ardından Uganda, Demokratik Kongo Cumhuriyeti'ndeki kasabadan askerlerini çekiyor",
-   "summary_tr": "Uganda ordusu cuma günü yaptığı açıklamada, Demokratik Kongo Cumhuriyeti'nin doğusunda, Kuzey Kivu eyaletinde yer alan Lubero kasabasından çekilmeyi planladığını bildirdi. Bu açıklama, Uganda ordusu komutanı ve Cumhurbaşkanı Yoweri Museveni'nin oğlu Muhoozi Kainerugaba'nın Kuzey Kivu'da bulunan bir başka kasaba olan Walikale'yi ele geçirmekle tehdit etmesinin ardından gelmiş ve iki komşu ülke arasında diplomatik bir gerilime yol açmıştı."
   }
  ]
 }
