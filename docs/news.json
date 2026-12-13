@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-13T01:24:56.349459+00:00",
+ "generated_at": "2026-12-13T14:49:12.968268+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -35,7 +35,7 @@
   {
    "source": "AP",
    "ok": true,
-   "count": 59
+   "count": 53
   },
   {
    "source": "Africa Intelligence",
@@ -1270,21 +1270,6 @@
    ],
    "title_tr": "Demokratik Kongo Cumhuriyeti'ndeki en kötü salgında Ebola ölümleri 6 bini aştı",
    "summary_tr": "Silahlı çatışmalar ve sağlık hizmetlerindeki eksiklikler, araştırmacılar aşı geliştirmek için yarışırken kontrol altına alma çabalarını engelliyor."
-  },
-  {
-   "id": "60367be24ad90ec4",
-   "title": "Ebola deaths in Congo exceed 6,000, government data show",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaW9LWmRkbXU0N0xYX1JuWkVYVjhpTkliblIwSmZYa0pLWEU3S2w0ektOQlFqVW03bWgyTkxZV1JVeVFLQWhHZ0xTakt0aHRUV1VPY0FhNzFIMm1JLW1hVDhfUTlEOVdwMFIycUpLdEhPLVhoRTBIUEJROXFjWFNjY3pDYlFBbVNiVnV6OERzMTJadjlwR09Vd29pN0lwNWQ3dmF6eWdVcHR4LUxvM0Y1QkhCRHllMnFWSmRHbXZBR2UzQQ?oc=5",
-   "source": "Reuters",
-   "published": "2026-11-29T12:25:57+00:00",
-   "found": "2026-11-29T19:58:36.946850+00:00",
-   "priority": "high",
-   "tags": [
-    "deaths",
-    "ebola"
-   ],
-   "title_tr": "Hükümet verileri, Kongo'da Ebola ölümlerinin 6 bini aştığını gösteriyor"
   }
  ]
 }
