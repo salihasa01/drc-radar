@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-13T14:49:12.968268+00:00",
+ "generated_at": "2026-12-14T05:27:13.439492+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 31
+   "count": 33
   },
   {
    "source": "Al Jazeera",
@@ -35,7 +35,7 @@
   {
    "source": "AP",
    "ok": true,
-   "count": 53
+   "count": 19
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,20 @@
   }
  ],
  "items": [
+  {
+   "id": "2bbd827bc997728a",
+   "title": "Armed clashes disrupt MSF operations at Congo displacement camp",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZlFnLVhwQmR5QmlTNWRqWGdvbXVWMTlpeWozTmRudVlKOW91SzNPQ1AxWWM2MTY0cVFxMlNqRGRNb0VqVGFJUGNoT29OeVA5ZTlfRGpZSkVVLW40ZTBCa1BfcE9aNGxyMHdwUlFtNE9FUkZiYk45Sk9ReDh1SHFSU2E1VTMxcnYzS2JhU2Q0V0tGTkRTUDFpNzI1SzNDUi1ncDJmX3ZaeUxFYURFLUE?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-13T17:05:30+00:00",
+   "found": "2026-12-14T05:27:10.734094+00:00",
+   "priority": "normal",
+   "tags": [
+    "clashes"
+   ],
+   "title_tr": "Silahlı çatışmalar, MSF'in Kongo'daki yerinden edilmiş kişiler kampındaki faaliyetlerini aksatıyor"
+  },
   {
    "id": "45e1858718c1a72f",
    "title": "Épidémie d'Ebola en RDC: faire face à la méfiance des communautés locales",
@@ -1170,106 +1184,6 @@
     "outbreak"
    ],
    "title_tr": "Kongo'daki Ebola salgınında ölü sayısı 6 bini aşarken sağlık kliniğine saldırı düzenlendi"
-  },
-  {
-   "id": "a079552b6e7025ac",
-   "title": "Ouganda: le chef de l’armée et fils du président Museveni désapprouve les efforts d’apaisement avec la RDC",
-   "summary": "Muhoozi Kainerugaba, fils du président Yoweri Museveni, potentiel successeur de son père et chef de l'armée, a publiquement désavoué son ministre des Affaires étrangères, après une tentative d’apaisement avec Kinshasa. À l’origine de cette nouvelle passe d’armes : les déclarations provocatrices du général sur la RDC, entre annonce du retrait des troupes ougandaises de Lubero, soutien affiché à la ",
-   "link": "https://www.rfi.fr/fr/afrique/20261130-ouganda-le-chef-de-l-arm%C3%A9e-et-fils-du-pr%C3%A9sident-museveni-d%C3%A9sapprouve-les-efforts-d-apaisement-avec-la-rdc",
-   "source": "RFI (FR)",
-   "published": "2026-11-30T04:11:40+00:00",
-   "found": "2026-11-30T11:08:25.057063+00:00",
-   "priority": "normal",
-   "tags": [
-    "armee",
-    "wazalendo"
-   ],
-   "title_tr": "Uganda: Ordu komutanı ve Cumhurbaşkanı Museveni'nin oğlu, Demokratik Kongo Cumhuriyeti ile barışma çabalarını onaylamıyor",
-   "summary_tr": "Başkan Yoweri Museveni'nin oğlu, babasının potansiyel halefi ve ordu komutanı Muhoozi Kainerugaba, Kinşasa ile gerilimi azaltma girişiminin ardından Dışişleri Bakanını alenen reddetti. Bu yeni söz düellosunun kaynağı, generalin Demokratik Kongo Cumhuriyeti (DRC) hakkındaki kışkırtıcı açıklamalarıdır. Bu açıklamalar, Uganda birliklerinin Lubero'dan çekileceğinin duyurulması ile"
-  },
-  {
-   "id": "86701f5a6a27bdb9",
-   "title": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
-   "summary": "Ebola has killed 6,025 people in the Democratic Republic of Congo since its worst outbreak began just over six months ago, according to official figures showed on Sunday, out of 12,254 recorded cases. Health and humanitarian sources said the actual toll could be higher because conflict has hampered patient tracking.",
-   "link": "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
-   "source": "France 24",
-   "published": "2026-11-30T03:51:47+00:00",
-   "found": "2026-11-30T11:08:24.814384+00:00",
-   "priority": "high",
-   "tags": [
-    "ebola",
-    "killed",
-    "outbreak"
-   ],
-   "title_tr": "Ebola'dan ölenlerin sayısı, Demokratik Kongo Cumhuriyeti'nde (DKC) şimdiye kadarki en kötü salgında 6 bini aştı",
-   "summary_tr": "Pazar günü açıklanan resmi rakamlara göre, altı ay kadar önce başlayan en kötü salgınından bu yana Ebola Demokratik Kongo Cumhuriyeti'nde 12.254 kayıtlı vaka arasından 6.025 kişinin ölümüne neden oldu. Sağlık ve insani yardım kaynakları, çatışmaların hastaların takibini engellediği için gerçek sayının daha yüksek olabileceğini söyledi."
-  },
-  {
-   "id": "47faa52e63d7bbae",
-   "title": "Épidémie d'Ebola : la barre des 6 000 morts franchie en RD Congo",
-   "summary": "L’épidémie d’Ebola a fait plus de 6 000 morts sur les plus de 12 000 cas recensés depuis mi-mai, selon le dernier bilan des autorités congolaises, dimanche. Pour l'endiguer, des essais de deux vaccins expérimentaux doivent commencer lundi dans l'est de la RD Congo, a annoncé l'OMS.",
-   "link": "https://www.france24.com/fr/afrique/20261129-ebola-epidemie-virus-rd-congo-barre-6000-morts-franchie",
-   "source": "France 24 (FR)",
-   "published": "2026-11-29T23:37:40+00:00",
-   "found": "2026-11-30T01:53:24.341539+00:00",
-   "priority": "high",
-   "tags": [
-    "ebola",
-    "morts"
-   ],
-   "title_tr": "Ebola salgını: Demokratik Kongo Cumhuriyeti'nde 6.000 ölüm sınırını aştı",
-   "summary_tr": "Pazar günü Kongo makamlarının açıkladığı son rakamlara göre, Ebola salgını mayıs ayının ortasından bu yana tespit edilen 12.000'den fazla vakada 6.000'den fazla kişinin ölümüne neden oldu. DSÖ, salgını kontrol altına almak için Pazartesi günü Demokratik Kongo Cumhuriyeti'nin doğusunda iki deneysel aşının testlerine başlanacağını duyurdu."
-  },
-  {
-   "id": "a4ebcc035eac4a9e",
-   "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
-   "summary": "What does it mean for the country trying to control its rapidly spreading Ebola outbreak?",
-   "link": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-29T19:34:45+00:00",
-   "found": "2026-11-29T19:58:35.653168+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "m23",
-    "outbreak",
-    "violence"
-   ],
-   "title_tr": "Yeniden markalaşan M23 grubu, Demokratik Kongo Cumhuriyeti'nde yeni bir şiddet dalgası başlattı",
-   "summary_tr": "Bu, hızla yayılan Ebola salgınını kontrol etmeye çalışan ülke için ne anlama geliyor?"
-  },
-  {
-   "id": "1a4253b5c8ac0989",
-   "title": "RDC: l'épidémie d'Ebola franchit le seuil des 6000 morts",
-   "summary": "En RDC, l'épidémie d'Ebola vient de franchir un cap tragique : plus de 6 000 morts. C'est le dernier bilan du gouvernement congolais, publié samedi 28 novembre. Une épidémie d'une rapidité inédite, qui touche huit provinces et que la riposte peine toujours à contenir.",
-   "link": "https://www.rfi.fr/fr/afrique/20261129-rdc-l-%C3%A9pid%C3%A9mie-d-ebola-franchit-le-seuil-des-6000-morts",
-   "source": "RFI (FR)",
-   "published": "2026-11-29T18:20:57+00:00",
-   "found": "2026-11-29T19:58:36.334299+00:00",
-   "priority": "high",
-   "tags": [
-    "ebola",
-    "morts"
-   ],
-   "title_tr": "Demokratik Kongo Cumhuriyeti: Ebola salgını 6000 ölüm eşiğini aştı",
-   "summary_tr": "Kongo Demokratik Cumhuriyeti'nde (KDC) Ebola salgını trajik bir eşiği aştı: 6.000'den fazla ölüm. Bu, Kongo hükümetinin 28 Kasım Cumartesi günü yayımladığı son rapordaki rakam. Sekiz ili etkileyen ve müdahale ekiplerinin hâlâ kontrol altına almakta zorlandığı, benzeri görülmemiş bir hızla yayılan bir salgın."
-  },
-  {
-   "id": "9e8af9e526acba5b",
-   "title": "Ebola deaths surpass 6,000 in DR Congo’s worst outbreak",
-   "summary": "Armed conflict and gaps in healthcare hamper containment efforts as researchers race to develop vaccines.",
-   "link": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-11-29T15:13:09+00:00",
-   "found": "2026-11-29T19:58:35.660071+00:00",
-   "priority": "high",
-   "tags": [
-    "deaths",
-    "ebola",
-    "outbreak"
-   ],
-   "title_tr": "Demokratik Kongo Cumhuriyeti'ndeki en kötü salgında Ebola ölümleri 6 bini aştı",
-   "summary_tr": "Silahlı çatışmalar ve sağlık hizmetlerindeki eksiklikler, araştırmacılar aşı geliştirmek için yarışırken kontrol altına alma çabalarını engelliyor."
   }
  ]
 }
