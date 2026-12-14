@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-14T05:27:13.439492+00:00",
+ "generated_at": "2026-12-14T23:12:10.249964+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "source": "Al Jazeera",
@@ -35,7 +35,7 @@
   {
    "source": "AP",
    "ok": true,
-   "count": 19
+   "count": 100
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,84 @@
   }
  ],
  "items": [
+  {
+   "id": "8e6aa28f220dc2b6",
+   "title": "EU sanctions top Rwandan mining CEO over DRC mineral trafficking",
+   "summary": "In tonight's edition, the head of Rwanda's mines board is hit by EU sanctions ​over the trade in minerals trafficked from rebel-occupied areas of DRC. Also, UNESCO and Google have put out what they call the first toolkit to help creators use AI responsibly. And the Kivu Fashion Week took place this weekend, combining messages of peace with awareness-raising efforts regarding the fight against Ebol",
+   "link": "https://www.france24.com/en/eu-sanctions-top-rwandan-mining-ceo-over-drc-mineral-trafficking",
+   "source": "France 24",
+   "published": "2026-12-14T21:19:27+00:00",
+   "found": "2026-12-14T23:11:55.430752+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "rebel",
+    "sanctions"
+   ],
+   "title_tr": "AB, Demokratik Kongo Cumhuriyeti'ndeki (DKC) maden kaçakçılığı nedeniyle Ruandalı bir maden şirketinin CEO'suna yaptırım uyguladı",
+   "summary_tr": "Bu akşamki bölümde, Ruanda Maden Kurulu Başkanı, Demokratik Kongo Cumhuriyeti'nin (DRC) isyancıların kontrolündeki bölgelerinden kaçak yollarla getirilen minerallerin ticaretine ilişkin AB yaptırımlarına maruz kaldı. Ayrıca UNESCO ve Google, içerik üreticilerinin yapay zekâyı sorumlu bir şekilde kullanmalarına yardımcı olmak için ilk araç setini yayımladıklarını açıkladı. Ayrıca bu hafta sonu düzenlenen Kivu Moda Haftası'nda barış mesajları ile Ebola ile mücadeleye ilişkin farkındalık yaratma çalışmaları bir araya getirildi."
+  },
+  {
+   "id": "9ba97dd48ac4fbe5",
+   "title": "Several killed as five-storey building collapses in DR Congo",
+   "summary": "Over a dozen people have reportedly been killed after a five-storey building collapsed in Bukavu, eastern DR Congo.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/several-killed-as-five-storey-building-collapses-in-dr-congo?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-14T15:42:48+00:00",
+   "found": "2026-12-14T23:11:55.314613+00:00",
+   "priority": "high",
+   "tags": [
+    "killed"
+   ],
+   "title_tr": "Demokratik Kongo Cumhuriyeti'nde 5 katlı bina çöktü, çok sayıda kişi hayatını kaybetti",
+   "summary_tr": "Doğu Demokratik Kongo Cumhuriyeti'nin (DRC) Bukavu kentinde beş katlı bir binanın çökmesi sonucu 12'den fazla kişinin öldüğü bildirildi."
+  },
+  {
+   "id": "b062817f64c93703",
+   "title": "RDC: à Bukavu, l'effondrement d'un immeuble fait plusieurs morts",
+   "summary": "Un immeuble de plusieurs étages s’est effondré dimanche 13 décembre dans la ville de Bukavu au Sud-Kivu faisant plusieurs morts, des blessés et des disparus. Après plusieurs heures de recherches, huit corps sans vie ont été retrouvés dans la soirée, selon la Croix-Rouge, douze selon des sources proches des autorités de fait, le FRN, qui occupent la ville depuis bientôt deux ans. Les recherches se ",
+   "link": "https://www.rfi.fr/fr/afrique/20261214-rdc-%C3%A0-bukavu-l-effondrement-d-un-immeuble-fait-plusieurs-morts",
+   "source": "RFI (FR)",
+   "published": "2026-12-14T13:35:14+00:00",
+   "found": "2026-12-14T23:11:56.378478+00:00",
+   "priority": "high",
+   "tags": [
+    "morts"
+   ],
+   "title_tr": "KDC: Bukavu'da bir binanın çökmesi sonucu çok sayıda kişi hayatını kaybetti",
+   "summary_tr": "13 Aralık Pazar günü Güney Kivu'nun Bukavu kentinde çok katlı bir bina çöktü; olayda çok sayıda kişi hayatını kaybetti, yaralandı ve kayboldu. Kızılay'a göre, saatlerce süren arama çalışmalarının ardından akşam saatlerinde sekiz cansız beden bulunurken, şehri yaklaşık iki yıldır işgal eden fiili otorite FRN'ye yakın kaynaklara göre bu sayı on ikidir. Arama çalışmaları devam etmektedir."
+  },
+  {
+   "id": "34d1f444e5f62d0a",
+   "title": "Kivu Fashion Week brings calls for peace and Ebola awareness to the runway in eastern Congo",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNFI2ckw4WlA1bFpXRldBcWJqVU53NVBYazlkaDJ0Q2oyRVBHaXNNdUFvNTRHWmxYMUFST0tjX1pEdkpIU2NlNTVoSm9LV05NenM3UWVWWUxHTXBnSkp5MkU5T1g1SG40ZnZEbG81MWdnS2FsVHY5cC15WkhwNnlqdVJpeDFDR05hVFk0ekpBN0kxajQ?oc=5",
+   "source": "AP",
+   "published": "2026-12-14T10:54:00+00:00",
+   "found": "2026-12-14T23:11:57.408060+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola"
+   ],
+   "title_tr": "Kivu Moda Haftası, Doğu Kongo'daki podyuma barış çağrılarını ve Ebola farkındalığını taşıyor"
+  },
+  {
+   "id": "956f2026c70e9dc4",
+   "title": "Rwanda: un nouveau groupe de FDLR rapatrié depuis la RDC",
+   "summary": "Des combattants des Forces démocratiques de libération du Rwanda (FDLR) ont été rapatriés au Rwanda par la Monusco depuis la République démocratique du Congo. La démobilisation de ce groupe armé, dont les combattants sont installés depuis près de 32 ans dans l’est de la RDC, est un enjeu de sécurité majeur pour Kigali.",
+   "link": "https://www.rfi.fr/fr/afrique/20261214-rwanda-un-nouveau-groupe-de-fdlr-rapatri%C3%A9-depuis-la-rdc",
+   "source": "RFI (FR)",
+   "published": "2026-12-14T08:13:56+00:00",
+   "found": "2026-12-14T23:11:56.382134+00:00",
+   "priority": "normal",
+   "tags": [
+    "fdlr",
+    "monusco",
+    "securite"
+   ],
+   "title_tr": "Ruanda: Demokratik Kongo Cumhuriyeti'nden geri gönderilen yeni bir FDLR grubu",
+   "summary_tr": "Ruanda Demokratik Kurtuluş Güçleri (FDLR) savaşçıları, MONUSCO tarafından Demokratik Kongo Cumhuriyeti'nden Ruanda'ya geri gönderildi. Savaşçıları yaklaşık 32 yıldır Demokratik Kongo Cumhuriyeti'nin doğusunda bulunan bu silahlı grubun terhis edilmesi, Kigali için önemli bir güvenlik meselesidir."
+  },
   {
    "id": "2bbd827bc997728a",
    "title": "Armed clashes disrupt MSF operations at Congo displacement camp",
@@ -1027,163 +1105,6 @@
    ],
    "title_tr": "Kabila liderliğindeki isyancıların Demokratik Kongo Cumhuriyeti'nde ilerlemesiyle binlerce kişi Burundi'ye kaçıyor",
    "summary_tr": "Bu, eski Devlet Başkanı Joseph Kabila'nın yeni isyancı ittifakının lideri olarak atanmasından bu yana kaydedilen en önemli ilerleme."
-  },
-  {
-   "id": "a3584a3b763b0550",
-   "title": "Ebola deaths in DR Congo top 6,000",
-   "summary": "In tonight's edition, Ebola has killed more than 6,000 people in the DRC since the country's worst-ever outbreak was declared just over six months ago. Also, it’s been a deadly week for Niger’s military, with dozens of soldiers having been killed in extremist attacks across the country. And Gambians will be heading to the polls this weekend to elect their next president.",
-   "link": "https://www.france24.com/en/ebola-deaths-in-dr-congo-top-6-000",
-   "source": "France 24",
-   "published": "2026-11-30T21:25:48+00:00",
-   "found": "2026-12-01T00:15:32.782753+00:00",
-   "priority": "high",
-   "tags": [
-    "deaths",
-    "ebola",
-    "killed",
-    "military"
-   ],
-   "title_tr": "Demokratik Kongo Cumhuriyeti'nde Ebola ölümleri 6 bini aştı",
-   "summary_tr": "Bu akşamki bölümde: Ülkenin şimdiye kadarki en kötü salgınının yaklaşık altı ay önce ilan edilmesinden bu yana Ebola, Demokratik Kongo Cumhuriyeti'nde 6.000'den fazla kişinin ölümüne neden oldu. Ayrıca, Nijer ordusu için ölümcül bir hafta oldu. Ülke genelinde yaşanan aşırılık yanlısı saldırılarda onlarca asker hayatını kaybetti. Ayrıca Gambiyalılar bu hafta sonu bir sonraki cumhurbaşkanlarını seçmek için sandık başına gidecek."
-  },
-  {
-   "id": "946d30756bbd269f",
-   "title": "Est de la RDC: situation tendue à Uvira après une avancée du FRN",
-   "summary": "Situation tendue lundi 30 novembre à Uvira dans l’est de la RDC après une avancée du FRN, le nouveau groupe armé de l'ancien président Joseph Kabila. Après plusieurs jours de combats, le FRN est entré dimanche soir dans la localité de Luvungi, à environ 65 km au nord d’Uvira, provoquant un déplacement de population et un mouvement de panique, y compris à Uvira. Pour rappel, il y a un an le groupe ",
-   "link": "https://www.rfi.fr/fr/afrique/20261130-est-de-la-rdc-situation-tendue-%C3%A0-uvira-apr%C3%A8s-une-avanc%C3%A9e-du-frn",
-   "source": "RFI (FR)",
-   "published": "2026-11-30T20:35:19+00:00",
-   "found": "2026-12-01T00:15:33.261502+00:00",
-   "priority": "normal",
-   "tags": [
-    "afc/m23",
-    "combats"
-   ],
-   "title_tr": "KDC'nin doğusu: FRN'nin ilerlemesinin ardından Uvira'da gergin durum",
-   "summary_tr": "Eski Cumhurbaşkanı Joseph Kabila'nın yeni silahlı grubu FRN'nin ilerlemesinin ardından 30 Kasım Pazartesi günü Demokratik Kongo Cumhuriyeti'nin doğusundaki Uvira'da gergin bir durum yaşandı. Birkaç gün süren çatışmaların ardından FRN, Pazar akşamı Uvira'nın yaklaşık 65 km kuzeyindeki Luvungi kasabasına girerek Uvira da dâhil olmak üzere nüfusun yerinden edilmesine ve panik hareketine neden oldu. Hatırlatmak gerekirse, bir yıl önce grup"
-  },
-  {
-   "id": "8bd574bdfd8036dd",
-   "title": "Rebels advance toward key city in eastern Congo, sending residents fleeing",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVDcwMnRPZUZwakxRMW1NRVdOTF9DTTRXZGRVRG8xYmdCbzF3S3NlSmdKYTRXQlVVZmFKekZPWER2a2JXQWRfWVh6SXhQbkt0Z0tyYVdtajdDaTcyMGF1TXhpbVdMMGJSblZQa0E4TUNUa0hydDloR05TWEp3X0JfTVFHVGhzSERFTlFld3ViYTBUQUJsX1NtcWdQYw?oc=5",
-   "source": "AP",
-   "published": "2026-11-30T20:27:00+00:00",
-   "found": "2026-12-01T00:15:34.455872+00:00",
-   "priority": "normal",
-   "tags": [
-    "rebels"
-   ],
-   "title_tr": "İsyancılar Kongo'nun doğusundaki kilit şehre doğru ilerliyor, sakinler kaçıyor"
-  },
-  {
-   "id": "20304d16ef919b5e",
-   "title": "Rebels take key town in eastern Congo in renewed push against army",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVm9yM21uYU5TZ2JMTHJSZmFMSWZId1AybWdLcVFDaXhyTmJzdnpZZ2owX3NCLVRtdFo4bDR1TUFndHV1eEc0ZHVya3BPem9FMnoxYjV6ZnJ1cWxzcGNUSjhzSlA4MHk4R0lvWnZUcXMtU2k1dS0wdFh2aGhJZG5IejZXZzktdlp0ZlBObGxabmdUZm1PMUU1UkNPLVhxRWZjbUdzQVIyRlU5Ry1Fc0E?oc=5",
-   "source": "Reuters",
-   "published": "2026-11-30T19:16:21+00:00",
-   "found": "2026-12-01T00:15:33.794098+00:00",
-   "priority": "normal",
-   "tags": [
-    "army",
-    "rebels"
-   ],
-   "title_tr": "İsyancılar, orduya karşı yeniden başlattıkları saldırıda Kongo'nun doğusundaki önemli bir kasabayı ele geçirdi"
-  },
-  {
-   "id": "f759d505b2d77a3b",
-   "title": "Renewed fighting forces residents to flee in eastern Congo",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wSWVmVW05WWR5ODFraUEtNkZzZGVtSmdpTHNoVFhvZmU1NUVrWC14TnlZeWFNelZmRG5IS2s1cURVckVxOTA2UHZKUGw0bU5mTUI0blFMdzlGZ1JMenYzRFk4YXh0SFU?oc=5",
-   "source": "Reuters",
-   "published": "2026-11-30T18:56:22+00:00",
-   "found": "2026-12-01T00:15:33.807011+00:00",
-   "priority": "normal",
-   "tags": [
-    "fighting"
-   ],
-   "title_tr": "Yeniden başlayan çatışmalar, Kongo'nun doğusundaki sakinleri kaçmaya zorluyor"
-  },
-  {
-   "id": "58785cd5ecb1813c",
-   "title": "UN peacekeepers patrol eastern Congo following surge in violence and Ebola outbreak",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYngwMHlUeHY0ajNuNGlIa3RQX1hjazlqQVBYMVRKVWl4NXc2ZVZ1ZnhNNUZNS2RJM1B6WkFlRXVZRG9lMkJ4MmV1VG5JSzg5SUlVMFRlT0FKTHk3eE1adi00dFVMS055RURENU85QVk1TEZHM2VuSnNaSThKbktpeW81ekZxc0dfcmF4cWNQR0VwX204NHFzaG04ak9KRk5Pb1BvRzFQNnhOUnZXb2dPTnN5YjJQckI5Y0ZUNGljN2RyV0tYemFtMnQ5LXp1Z2pIZHVybHdPVG0?oc=5",
-   "source": "AP",
-   "published": "2026-11-30T14:33:00+00:00",
-   "found": "2026-12-01T16:28:03.272597+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "outbreak",
-    "peacekeepers",
-    "violence"
-   ],
-   "title_tr": "BM barış güçleri, şiddet olaylarındaki artış ve Ebola salgınının ardından Doğu Kongo'da devriye geziyor"
-  },
-  {
-   "id": "dbf13964f2fc8dbe",
-   "title": "Ebola: les certitudes des scientifiques sur une maladie qui n'a pas révélé tous ses secrets",
-   "summary": "L'épidémie d'Ebola a fait plus de 6 000 morts sur plus de 12 000 cas confirmés en République démocratique du Congo (RDC), un peu plus de six mois après sa déclaration mi-mai, mais le bilan réel de cette épidémie, la 17e et la plus meurtrière dans l'histoire du pays, pourrait être bien supérieur. D’une épidémie à l’autre, cette maladie infectieuse découverte il y a 50 ans et hautement mortelle se m",
-   "link": "https://www.rfi.fr/fr/afrique/20261130-ebola-les-certitudes-des-scientifiques-sur-une-maladie-qui-n-a-pas-r%C3%A9v%C3%A9l%C3%A9-tous-ses-secrets",
-   "source": "RFI (FR)",
-   "published": "2026-11-30T08:29:28+00:00",
-   "found": "2026-11-30T11:08:25.050496+00:00",
-   "priority": "high",
-   "tags": [
-    "ebola",
-    "morts"
-   ],
-   "title_tr": "Ebola: Bilim insanlarının, tüm sırlarını henüz açıklamamış bir hastalık hakkındaki kesin bilgileri",
-   "summary_tr": "Ebola salgını, Mayıs ayının ortasında ilan edilmesinden yaklaşık altı ay sonra Demokratik Kongo Cumhuriyeti'nde (DKC) 12.000'den fazla doğrulanmış vaka arasında 6.000'den fazla kişinin ölümüne neden oldu, ancak ülkenin tarihinde 17. ve en ölümcül olan bu salgının gerçek bilançosu çok daha yüksek olabilir. 50 yıl önce keşfedilen ve ölümcüllük oranı yüksek olan bu bulaşıcı hastalık, salgından salgına geçiş yaparak yayılıyor."
-  },
-  {
-   "id": "588b4a57eeea0a3d",
-   "title": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVXFkWjdUY1ZzTW1kcWh6MFFndTBiR0w5WWFWbm9IVFctcVFXQnVJQVB2Tmxaa0RxWjdFVXllMW1HLS1iVG1KbnNmWXBEcm1yeVhYX01zemJIa2xhWGhoN3laQjAxcmxIM1hMUGFoRG1VZ0hVYlVOenM2TmY4dkN4TzZMUUR3RGdSa3FvbzA5REZONnNqYjdtbXRheDRNdV84VlNmYkFkd1ozWjg?oc=5",
-   "source": "AP",
-   "published": "2026-11-30T07:47:00+00:00",
-   "found": "2026-11-30T11:08:26.086030+00:00",
-   "priority": "high",
-   "tags": [
-    "deaths",
-    "ebola",
-    "outbreak"
-   ],
-   "title_tr": "Kongo'daki Ebola salgınında ölü sayısı 6 bine ulaşırken sağlık çalışanları saldırılara maruz kalıyor"
-  },
-  {
-   "id": "4e62080915407fa1",
-   "title": "The psychologists helping Congo's Ebola patients survive isolation",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUWNEUWZVYWJwUVpLbWZLMUEyZERNTmplUlJMaTRCeUFTOFZNVmFlRklpdDFTYl9POXA1SmMxb3pfUjdRTzhNQ2NYU0poUUlGUGk1OFlqUW8wREl3dmVyV1FWVWxab2lvWlZCYVpOLXN1M0V5U3hLMExfTnJQMWk5d1JfQVo2SEMxSEY4MXRkY2lzeVBqaGl6anlHV1k3eXplODNZbEtCVVJjd1NMNnhmWjBSVnBTOHVEQk1WcnViVjdMVDhIekZFZFNua3RSUQ?oc=5",
-   "source": "Reuters",
-   "published": "2026-11-30T07:03:00+00:00",
-   "found": "2026-11-30T11:08:25.506579+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola"
-   ],
-   "title_tr": "Kongo'daki Ebola hastalarının izolasyondan sağ çıkmasına yardımcı olan psikologlar"
-  },
-  {
-   "id": "a389d3f364e3af6f",
-   "title": "Health clinic attacked as deaths top 6,000 in Congo’s Ebola outbreak",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZVlkS19vdV9jb2h3MmFQRl9lallYTjEydEc0ZmUwWkc2S1BwdTJpclFDNUNXWjlXUk05cGRkNTRCUVNYY2p4TjZWOFVDYXZvdE14cjhFbS1wOFFvMHB2NGQ4MjNweW1zeFpxRngzMFVKZHFWeGlTX3FtcWNYWDRoTndZX0ZfZElvUWFlbi1ySmUyMVBaSlJyY3hhUjREckNWYUpkc05GOHZZVXh4cGljeXh5NXVpc0ZXZWdFYXpfNnpaUQ?oc=5",
-   "source": "AP",
-   "published": "2026-11-30T06:23:00+00:00",
-   "found": "2026-11-30T11:08:26.099309+00:00",
-   "priority": "high",
-   "tags": [
-    "attacked",
-    "deaths",
-    "ebola",
-    "outbreak"
-   ],
-   "title_tr": "Kongo'daki Ebola salgınında ölü sayısı 6 bini aşarken sağlık kliniğine saldırı düzenlendi"
   }
  ]
 }
