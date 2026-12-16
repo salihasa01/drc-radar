@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-15T16:56:25.764471+00:00",
+ "generated_at": "2026-12-16T07:53:29.590104+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "source": "Al Jazeera",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "source": "Reuters",
@@ -35,7 +35,7 @@
   {
    "source": "AP",
    "ok": true,
-   "count": 80
+   "count": 29
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,21 @@
   }
  ],
  "items": [
+  {
+   "id": "b0405b424b0df1d4",
+   "title": "Fatality rate in Congo's Ebola outbreak reaches 50%",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORlpyeld2UGFHbU9WQ1ZnXzU3TW1vRGR5UU1HQmFzMjRZSGtHcVpUR0ZUcEt3dDdnYzF3LUFHWUpOYTVzaWtaRXBsaENhUVFjZkhvSmo2dXpQLWxaRlNlalNnTDF6NEYyOWEzRHhONXo0NjdUMmY5UXBGV0FJclhXZ3UwUEVjU2F6OTFEYU1nbG5xamVCcWwzSjBKaDhpZkZsN202a2gwZkFJWkx1aFpvbUZUdTRYS1JLWUE?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-15T17:06:55+00:00",
+   "found": "2026-12-16T07:53:26.255135+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "outbreak"
+   ],
+   "title_tr": "Kongo'daki Ebola salgınında ölüm oranı %50'ye ulaştı"
+  },
   {
    "id": "01d7012716837ba2",
    "title": "RD Congo : les grands défis du pays au cœur du discours annuel de Tshisekedi",
@@ -1066,57 +1081,6 @@
     "offensive"
    ],
    "title_tr": "Gündem: Joseph Kabila saldırıya geçiyor"
-  },
-  {
-   "id": "fd213d6e46ea9b31",
-   "title": "«Les rebelles n’ont pas reculé»: des combats signalés au nord d'Uvira, à l'est de la RDC",
-   "summary": "En République démocratique du Congo, la situation était encore tendue mardi 1er décembre à Uvira, dans l’est du pays. Après la prise dimanche soir de la localité de Luvungi - a environ 60 km au nord d’Uvira - par le FRN, anciennement AFC-M23, groupe armé dirigé par l'ancien président Joseph Kabila, des combats se poursuivaient entre forces congolaises et le groupe armé au nord d’Uvira dans la plai",
-   "link": "https://www.rfi.fr/fr/afrique/20261202-les-rebelles-n-ont-pas-recul%C3%A9-des-combats-signal%C3%A9s-au-nord-d-uvira-%C3%A0-l-est-de-la-rdc",
-   "source": "RFI (FR)",
-   "published": "2026-12-02T01:53:34+00:00",
-   "found": "2026-12-02T14:03:20.394408+00:00",
-   "priority": "normal",
-   "tags": [
-    "combats",
-    "m23",
-    "rebelles"
-   ],
-   "title_tr": "\"İsyancılar geri çekilmedi\": Demokratik Kongo Cumhuriyeti'nin doğusundaki Uvira'nın kuzeyinde çatışmalar bildirildi",
-   "summary_tr": "Demokratik Kongo Cumhuriyeti'nin doğusundaki Uvira'da 1 Aralık Salı günü durum hâlâ gergindi. Pazar akşamı Uvira'nın yaklaşık 60 km kuzeyindeki Luvungi kasabasının eski Devlet Başkanı Joseph Kabila liderliğindeki silahlı grup FRN (eski adıyla AFC-M23) tarafından ele geçirilmesinin ardından, Kongo kuvvetleri ile silahlı grup arasında Uvira'nın kuzeyindeki ovada çatışmalar devam etti."
-  },
-  {
-   "id": "5b02610b21b549de",
-   "title": "Ghana banks hit by cyberattacks",
-   "summary": "In tonight's edition: Ghana says it has identified hackers behind cyberattacks that disrupted banking services and restricted withdrawals. Also, testing has started for the first vaccine developed specifically for the Bundibugyo strain of Ebola in DR Congo. And in the east of the country, the FRN rebel group, formerly known as the M23, has launched a new offensive in the province of South Kivu.",
-   "link": "https://www.france24.com/en/ghana-banks-hit-by-cyber-attacks",
-   "source": "France 24",
-   "published": "2026-12-01T21:28:49+00:00",
-   "found": "2026-12-02T14:03:20.027043+00:00",
-   "priority": "high",
-   "tags": [
-    "ebola",
-    "m23",
-    "offensive",
-    "rebel"
-   ],
-   "title_tr": "Gana bankaları siber saldırılara uğradı",
-   "summary_tr": "Bu akşamki bölümde: Gana, bankacılık hizmetlerini aksatan ve para çekme işlemlerini kısıtlayan siber saldırıların arkasındaki bilgisayar korsanlarını tespit ettiğini açıkladı. Ayrıca Demokratik Kongo Cumhuriyeti'nde Ebola'nın Bundibugyo türüne özel olarak geliştirilen ilk aşının testlerine başlandı. Ülkenin doğusunda ise eskiden M23 olarak bilinen FRN isyancı grubu, Güney Kivu eyaletinde yeni bir saldırı başlattı."
-  },
-  {
-   "id": "6269dfdd1bd79364",
-   "title": "Rebel leader Kabila accuses Congo of attacks on rebels following clashes",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObnpfSzhPSE9iWUd0NGFKX1MyTUpfUjBUWDFUVWk0M0wwRzBxWFIyTUdVSmFweWZhVklHT2Z6c1hGQTF5WnBNWDVGWWowTGxPeWhaUlFYZmpGZm55aWJxNGYyUEhTbnlZbWExOXlRTWs4N2FVdDJ4dlFadVRENXlfX0Z6alNaTEZhTXpsMG54TmRXTE9BRVZqSA?oc=5",
-   "source": "AP",
-   "published": "2026-12-01T18:47:00+00:00",
-   "found": "2026-12-02T14:03:21.689533+00:00",
-   "priority": "normal",
-   "tags": [
-    "clashes",
-    "rebel",
-    "rebels"
-   ],
-   "title_tr": "İsyancı lider Kabila, çatışmaların ardından Kongo'yu isyancılara yönelik saldırılarla suçluyor"
   }
  ]
 }
