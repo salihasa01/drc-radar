@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-16T07:53:29.590104+00:00",
+ "generated_at": "2026-12-16T18:40:20.978865+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "source": "Reuters",
@@ -44,6 +44,37 @@
   }
  ],
  "items": [
+  {
+   "id": "08584bd7da54ed26",
+   "title": "Ebola en RDC : la mode comme outil de sensibilisation",
+   "summary": "🇨🇩 À Goma, la Kivu Fashion Week célèbre la mode sous le signe de la paix et du patrimoine. Pour sa 5e édition, l'événement met aussi en lumière la sensibilisation à la lutte contre Ebola.",
+   "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-ebola-en-rdc-la-mode-comme-outil-de-sensibilisation",
+   "source": "France 24 (FR)",
+   "published": "2026-12-16T17:19:54+00:00",
+   "found": "2026-12-16T18:40:11.954349+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola"
+   ],
+   "title_tr": "KDC'de Ebola: Farkındalık yaratma aracı olarak moda",
+   "summary_tr": "🇨🇩 Goma'da Kivu Moda Haftası, barış ve kültürel miras temasıyla modayı kutluyor. Etkinliğin 5. baskısında, Ebola ile mücadeleye yönelik farkındalık da vurgulanıyor."
+  },
+  {
+   "id": "0a71385aff8ada4e",
+   "title": "Conflit dans l'est de la RDC: l'UE renouvelle ses sanctions contre les Wazalendo",
+   "summary": "Lors du renouvellement de son régime de sanctions à l'égard des responsables ou des soutiens du conflit dans l'est de la RDC, vendredi 11 décembre, Bruxelles a notamment détaillé les raisons pour lesquelles elle visait le député national et responsable politique des Wazalendo au Sud-Kivu, Justin Bitakwira.",
+   "link": "https://www.rfi.fr/fr/afrique/20261216-conflit-dans-l-est-de-la-rdc-l-ue-renouvelle-ses-sanctions-contre-les-wazalendo",
+   "source": "RFI (FR)",
+   "published": "2026-12-16T14:43:34+00:00",
+   "found": "2026-12-16T18:40:12.214637+00:00",
+   "priority": "normal",
+   "tags": [
+    "sanctions",
+    "wazalendo"
+   ],
+   "title_tr": "KDC'nin doğusundaki çatışma: AB, Wazalendo'ya yönelik yaptırımlarını yeniledi",
+   "summary_tr": "Brüksel, 11 Aralık Cuma günü Demokratik Kongo Cumhuriyeti'nin (DKC) doğusundaki çatışmadan sorumlu olan veya çatışmayı destekleyen kişilere yönelik yaptırım rejimini yenilerken, özellikle Güney Kivu'daki Wazalendo'nun ulusal milletvekili ve siyasi sorumlusu Justin Bitakwira'yı hedef alma nedenlerini ayrıntılı olarak açıkladı."
+  },
   {
    "id": "b0405b424b0df1d4",
    "title": "Fatality rate in Congo's Ebola outbreak reaches 50%",
@@ -1022,65 +1053,6 @@
    ],
    "title_tr": "DRC: Mambasa bölgesinde yeni ADF saldırıları",
    "summary_tr": "Demokratik Kongo Cumhuriyeti'nde cihatçı grup ADF bir kez daha Ituri eyaletindeki bir yerleşime saldırdı. Burası Mambasa topraklarında bulunan Makumo köyü. Son haftalarda saldırıların arttığı bir bölge. Sivil toplum rakamlarına göre bu kez 11 kişi öldü, çok sayıda ev yakıldı."
-  },
-  {
-   "id": "03f34d696ff3df67",
-   "title": "RD Congo : le groupe politico-militaire FRN se rapproche d'Uvira",
-   "summary": "Dans l'Est de la RDC, les affrontements se poursuivent entre le FRN de l'ancien président Joseph Kabila, soutenu par le Rwanda et l'armée congolaise et ses alliés. Le FRN est entré dans la localité de Luvungi à environ 65 kilomètres au nord d’Uvira, provoquant un déplacement de population.",
-   "link": "https://www.france24.com/fr/vid%C3%A9o/20261202-rd-congo-le-groupe-politico-militaire-frn-se-rapproche-d-uvira",
-   "source": "France 24 (FR)",
-   "published": "2026-12-02T12:01:36+00:00",
-   "found": "2026-12-02T14:03:20.136726+00:00",
-   "priority": "normal",
-   "tags": [
-    "affrontements",
-    "armee"
-   ],
-   "title_tr": "Demokratik Kongo Cumhuriyeti: FRN siyasi-askeri grubu Uvira'ya yaklaşıyor",
-   "summary_tr": "DRC'nin doğusunda, Ruanda tarafından desteklenen eski Cumhurbaşkanı Joseph Kabila'nın FRN'si ile Kongo ordusu ve müttefikleri arasındaki çatışmalar devam ediyor. FRN, Uvira'nın yaklaşık 65 kilometre kuzeyindeki Luvungi kasabasına girerek nüfusun yerinden edilmesine neden oldu."
-  },
-  {
-   "id": "557e6a8ae48bc67a",
-   "title": "Meet the Congolese coders using AI to save school records from war",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xRG5mdHFNcHVRMUtTZUQ3N0d4M0FoLXhGV3VCbWxQSkRIbFdDY1BCS2dqN3VlVV9xNTBxdHpFYlM4UGtHNmE1d2lpVWtzNGZMcmxtR3l3OG9HTU9TWTNoOF9LX1EyUQ?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-02T11:56:50+00:00",
-   "found": "2026-12-02T14:03:20.869342+00:00",
-   "priority": "normal",
-   "tags": [
-    "war"
-   ],
-   "title_tr": "Okul kayıtlarını savaştan kurtarmak için yapay zekâ kullanan Kongolu kodlayıcılarla tanışın"
-  },
-  {
-   "id": "78e2c0a80027961c",
-   "title": "Aid cuts, neglected infrastructure worsened Congo Ebola outbreak, Oxfam says",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSzh1ejdrX1FsdG1xaEFYRjgzaC1kN2RsMS1DV0lsRXA4bC1DSmxNUUlVZVJjc0pkc0hIZW9hMy1DQ2pmMV9oTlBHZjY1bk95Q3hWcUlXSWticWFWM2pQNkM2M3ZjTEExaC1WNHAwT1RPZ0NKbkdONC1aRmZoa0VzWWt1cE05NHdNWVhySGl6Y2hhMUc4QmdibFZRV2M3Nkh5QklzQ0kzcTRJUXMtTXpuQzNpR1VKZ1k0TlBVT3Q2Vy1wbW15U0pYLUZaOVJIbGFFZmEzQURuTW8xbmpBSTF3?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-02T10:15:01+00:00",
-   "found": "2026-12-02T14:03:20.856020+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "outbreak"
-   ],
-   "title_tr": "Oxfam'a göre yardım kesintileri ve ihmal edilen altyapı Kongo'daki Ebola salgınını daha da kötüleştirdi"
-  },
-  {
-   "id": "e32dc8e754e1f9c8",
-   "title": "À la Une: Joseph Kabila à l’offensive",
-   "summary": "",
-   "link": "https://www.rfi.fr/fr/podcasts/revue-de-presse-afrique/20261202-%C3%A0-la-une-joseph-kabila-%C3%A0-l-offensive",
-   "source": "RFI (FR)",
-   "published": "2026-12-02T08:00:16+00:00",
-   "found": "2026-12-02T14:03:20.388557+00:00",
-   "priority": "high",
-   "tags": [
-    "offensive"
-   ],
-   "title_tr": "Gündem: Joseph Kabila saldırıya geçiyor"
   }
  ]
 }
