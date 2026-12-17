@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-17T06:54:22.806223+00:00",
+ "generated_at": "2026-12-17T13:59:37.775808+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -14,28 +14,28 @@
   },
   {
    "source": "France 24",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 30
   },
   {
    "source": "France 24 (FR)",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 30
   },
   {
    "source": "RFI (FR)",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 23
   },
   {
    "source": "Reuters",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 100
   },
   {
    "source": "AP",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 19
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,66 @@
   }
  ],
  "items": [
+  {
+   "id": "b0cb4e11c36dcde3",
+   "title": "RDC: les menaces du chef de l’armée ougandaise illustrent «un nouveau narratif autour de populations ougandophones»",
+   "summary": "« En Ituri, la protection des locuteurs d’ougandais est désormais la priorité n°1. J’ai donné l’ordre d’étendre notre territoire », a lancé le 16 décembre le chef de l’armée ougandaise et fils du président, au sujet de cette province de l’est de la RDC. Fin novembre, Muhoozi Kainerugaba avait menacé de faire avancer ses troupes sur le territoire congolais, provoquant des tensions diplomatiques ent",
+   "link": "https://www.rfi.fr/fr/afrique/20261217-rdc-les-menaces-du-chef-de-l-arm%C3%A9e-ougandaise-illustrent-un-nouveau-narratif-autour-de-populations-ougandophones",
+   "source": "RFI (FR)",
+   "published": "2026-12-17T12:42:12+00:00",
+   "found": "2026-12-17T13:59:24.140254+00:00",
+   "priority": "normal",
+   "tags": [
+    "armee"
+   ],
+   "title_tr": "Kongo Demokratik Cumhuriyeti: Uganda ordusu komutanının tehditleri, \"Uganda dilini konuşan halklara yönelik yeni bir söylemi\" ortaya koyuyor",
+   "summary_tr": "\"İturi'de artık Uganda dilini konuşanların korunması 1 numaralı önceliktir. 16 Aralık'ta Uganda ordusunun komutanı ve cumhurbaşkanının oğlu, Demokratik Kongo Cumhuriyeti'nin doğusundaki bu eyaletle ilgili olarak \"Topraklarımızı genişletme emri verdim\" dedi. Kasım ayı sonunda Muhoozi Kainerugaba, birliklerini Kongo topraklarına ilerletmekle tehdit etmiş ve bu da diplomatik gerilimlere yol açmıştı."
+  },
+  {
+   "id": "86240e258e123a87",
+   "title": "Why have Belgian police raided property linked to DRC President Tshisekedi?",
+   "summary": "A group of NGOs has filed a complaint in Brussels over alleged misappropriation ‌of ⁠mining revenues and resources.",
+   "link": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-17T12:25:37+00:00",
+   "found": "2026-12-17T13:59:23.318764+00:00",
+   "priority": "normal",
+   "tags": [
+    "police"
+   ],
+   "title_tr": "Belçika polisi neden DRC Devlet Başkanı Tshisekedi ile bağlantılı mülklere baskın düzenledi?",
+   "summary_tr": "Bir grup STK, madencilik gelirlerinin ve kaynaklarının zimmete geçirildiği iddiasıyla Brüksel'de şikâyette bulundu."
+  },
+  {
+   "id": "494941a43854c390",
+   "title": "To fight Ebola, pressure Rwanda, Uganda to end Congo war, Nobel laureate Mukwege says",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMTI5YW5rS01rRWI0X044ZUowd29kZEVjakx5bURQV282c05ZbWFlWDFPZUpidXdycURVUmJoYlAzMlNKb0tUeTRsZHdCRHlBRDBuN1JZdVVOYnNfZjRTcGhIR3FSQm00VERMOHA2cm1Zb3NnNmhmVHB4S05Wck9GMkptMk96SUUzWjRtZm5yUmZBRW13TkMxUVlELVg5c2gtRTY1REpvbmR2cFYyTjFwU3BuSU5pZjlXZWhjT1h5dnB6X2c2alFUUGwwcGJsZHYzbjhlcXZwbzRoTU5ZWE82Z1dB?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-17T12:00:00+00:00",
+   "found": "2026-12-17T13:59:24.671999+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "war"
+   ],
+   "title_tr": "Nobel ödüllü Mukwege, Ebola ile mücadele için Ruanda ve Uganda'ya Kongo savaşını sona erdirmeleri yönünde baskı yapılması gerektiğini söylüyor"
+  },
+  {
+   "id": "3d27786b39b44dad",
+   "title": "RDC: l'insalubrité et les maladies infectieuses, autres fléaux des zones de conflit",
+   "summary": "Combien de vies les conflits armés coûtent-ils indirectement, en favorisant des maladies pourtant évitables ? Dans une série de publications consacrées aux conflits et aux maladies infectieuses, les revues du groupe The Lancet examinent les conséquences sanitaires de la guerre. La République démocratique du Congo figure parmi les pays étudiés. Les chercheurs montrent comment les conflits exposent ",
+   "link": "https://www.rfi.fr/fr/afrique/20261217-rdc-l-insalubrit%C3%A9-et-les-maladies-infectieuses-autres-fl%C3%A9aux-des-zones-de-conflit",
+   "source": "RFI (FR)",
+   "published": "2026-12-17T06:34:43+00:00",
+   "found": "2026-12-17T13:59:24.156487+00:00",
+   "priority": "normal",
+   "tags": [
+    "guerre"
+   ],
+   "title_tr": "DRC: Çatışma bölgelerindeki diğer belalar olan sağlıksız koşullar ve bulaşıcı hastalıklar",
+   "summary_tr": "Silahlı çatışmalar, önlenebilir hastalıklara zemin hazırlayarak dolaylı olarak kaç kişiye mal oluyor? The Lancet grubu dergileri, çatışmalara ve bulaşıcı hastalıklara odaklanan bir dizi yayında savaşın sağlık üzerindeki etkilerini inceliyor. Demokratik Kongo Cumhuriyeti, incelenen ülkeler arasında yer almaktadır. Araştırmacılar, çatışmaların nasıl risk oluşturduğunu ortaya koyuyor."
+  },
   {
    "id": "08584bd7da54ed26",
    "title": "Ebola en RDC : la mode comme outil de sensibilisation",
@@ -1005,38 +1065,6 @@
    ],
    "title_tr": "Yeni Ebola aşısı şu anda Kongo Demokratik Cumhuriyeti'nde test ediliyor: Sihirli bir çözüm mü?",
    "summary_tr": "Uluslararası sağlık savunuculuk grupları, devam eden salgının ortasında aşının insan denemelerinde hızla ilerlemesini memnuniyetle karşılıyor."
-  },
-  {
-   "id": "ec446d200238ef18",
-   "title": "RDC: le ministre de l’Intérieur rencontre le cardinal Ambongo suite à une messe empêchée et une manifestation dispersée",
-   "summary": "En République démocratique du Congo (RDC), le ministre de l’Intérieur et vice-Premier ministre, Jacquemain Shabani a rencontré le cardinal Ambongo le 2 décembre 2026. Au cœur de cette entrevue, les récents incidents qui ont impliqué des forces de sécurité et les religieux : à Kinshasa, le 22 novembre, lors de la célébration de la messe du Christ-Roi au stade Tata Raphaël et le 23 novembre avec l’i",
-   "link": "https://www.rfi.fr/fr/afrique/20261203-rdc-le-ministre-de-l-int%C3%A9rieur-rencontre-le-cardinal-ambongo-suite-%C3%A0-une-messe-emp%C3%AAch%C3%A9e-et-une-manifestation-dispers%C3%A9e",
-   "source": "RFI (FR)",
-   "published": "2026-12-03T13:34:43+00:00",
-   "found": "2026-12-03T16:46:45.215341+00:00",
-   "priority": "normal",
-   "tags": [
-    "securite"
-   ],
-   "title_tr": "Demokratik Kongo Cumhuriyeti: İçişleri Bakanı, engellenen kitle ve dağıtılan gösterinin ardından Kardinal Ambongo ile görüştü",
-   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde (DRC), İçişleri Bakanı ve Başbakan Yardımcısı Jacquemain Shabani, 2 Aralık 2026'da Kardinal Ambongo ile bir araya geldi. Bu röportajın merkezinde, güvenlik güçlerinin ve dindar kişilerin dahil olduğu son olaylar yer alıyor: 22 Kasım'da Kinşasa'da, Tata Raphaël stadyumunda Kral İsa ayini kutlamaları sırasında ve 23 Kasım'da i."
-  },
-  {
-   "id": "e7717e726b555d89",
-   "title": "RD Congo : avancée du FRN dans l'est, appels au calme à Uvira",
-   "summary": "À l'est de la République Démocratique du Congo, les combats se poursuivent entre le nouveau groupe politico-militaire (FRN) de l'ancien président Joseph Kabila, soutenu par le Rwanda, et l’armée congolaise et ses alliés. Les autorités tentent de rassurer la population d’Uvira, alors que les rebelles se rapprochent de la ville. La correspondance d'Aurélie Bazzara Kibangula.",
-   "link": "https://www.france24.com/fr/vid%C3%A9o/20261203-rd-congo-avanc%C3%A9e-du-frn-dans-l-est-appels-au-calme-%C3%A0-uvira",
-   "source": "France 24 (FR)",
-   "published": "2026-12-03T10:14:15+00:00",
-   "found": "2026-12-03T16:46:45.124465+00:00",
-   "priority": "normal",
-   "tags": [
-    "armee",
-    "combats",
-    "rebelles"
-   ],
-   "title_tr": "DR Kongo: FRN doğuda ilerliyor, Uvira'da sükunet çağrısı yapıyor",
-   "summary_tr": "Demokratik Kongo Cumhuriyeti'nin doğusunda, eski Devlet Başkanı Joseph Kabila'nın Ruanda tarafından desteklenen yeni siyasi-askeri grubu (FRN) ile Kongo ordusu ve müttefikleri arasında çatışmalar sürüyor. İsyancılar kasabaya yaklaşırken yetkililer Uvira halkını rahatlatmaya çalışıyor. Aurélie Bazzara Kibangula'nın yazışmaları."
   }
  ]
 }
