@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-17T13:59:37.775808+00:00",
+ "generated_at": "2026-12-17T18:55:58.674146+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "source": "Al Jazeera",
@@ -35,7 +35,7 @@
   {
    "source": "AP",
    "ok": true,
-   "count": 19
+   "count": 23
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,20 @@
   }
  ],
  "items": [
+  {
+   "id": "93eb22321c49cda5",
+   "title": "RD Congo : les combats dans la Ruzizi perturbent les marchés d’Uvira",
+   "summary": "🇨🇩 À Uvira, en République démocratique du Congo, les prix de certains produits alimentaires s’envolent sur les marchés. Les affrontements dans la plaine voisine de la Ruzizi perturbent les approvisionnements. L’inflation pèse sur les habitants.",
+   "link": "https://www.france24.com/fr/vid%C3%A9o/20261217-rd-congo-les-combats-dans-la-ruzizi-perturbent-les-march%C3%A9s-d-uvira",
+   "source": "France 24 (FR)",
+   "published": "2026-12-17T14:51:00+00:00",
+   "found": "2026-12-17T18:55:54.280573+00:00",
+   "priority": "normal",
+   "tags": [
+    "affrontements",
+    "combats"
+   ]
+  },
   {
    "id": "b0cb4e11c36dcde3",
    "title": "RDC: les menaces du chef de l’armée ougandaise illustrent «un nouveau narratif autour de populations ougandophones»",
@@ -1032,39 +1046,6 @@
    ],
    "title_tr": "Onaylanmasından bir yıl sonra, Ruanda ile Demokratik Kongo Cumhuriyeti arasındaki barış anlaşması ne durumda?",
    "summary_tr": "Kinşasa ve Kigali arasında ABD'nin arabuluculuğunda bir barış anlaşmasının imzalanmasından yaklaşık altı ay sonra, Ruanda Cumhurbaşkanı Paul Kagame ve Kongo Cumhurbaşkanı Félix Tshisekedi, 4 Aralık 2023 tarihinde metni resmen onaylamışlardır. Tam bir yıl sonra, anlaşmanın uygulanması ne aşamada?"
-  },
-  {
-   "id": "3d4cd3c50fbda793",
-   "title": "RD Congo : appels au calme à Uvira face à l'avancée du groupe politico-militaire FRN",
-   "summary": "🇨🇩 Uvira sous la menace de l’avancée des rebelles dans l’Est de la RDC. Les combats se poursuivent entre l'armée congolaises et le groupe politico-militaire FRN de Joseph Kabila soutenu par le Rwanda, selon Kinshasa. Face à la progression des rebelles, les autorités tentent de rassurer la population.",
-   "link": "https://www.france24.com/fr/vid%C3%A9o/20261203-rd-congo-appels-au-calme-%C3%A0-uvira-face-%C3%A0-l-avanc%C3%A9e-du-groupe-politico-militaire-frn",
-   "source": "France 24 (FR)",
-   "published": "2026-12-03T17:21:23+00:00",
-   "found": "2026-12-04T09:07:08.671747+00:00",
-   "priority": "normal",
-   "tags": [
-    "armee",
-    "combats",
-    "rebelles"
-   ],
-   "title_tr": "Demokratik Kongo Cumhuriyeti: FRN siyasi-askeri grubunun ilerlemesi karşısında Uvira'da sakinlik çağrıları",
-   "summary_tr": "🇨🇩 Uvira, Demokratik Kongo Cumhuriyeti'nin doğusunda ilerleyen isyancıların tehdidi altında. Kinşasa'ya göre, Kongo ordusu ile Joseph Kabila'nın Ruanda destekli siyasi-askeri grubu FRN arasındaki çatışmalar devam ediyor. Asilerin ilerlemesi karşısında yetkililer halkı sakinleştirmeye çalışıyor."
-  },
-  {
-   "id": "5d61f5c026c7f346",
-   "title": "New Ebola vaccine now being tested in DRC: Is it a silver bullet?",
-   "summary": "International health advocacy groups welcome rapid progress of the vaccine into human trials amid ongoing outbreak.",
-   "link": "https://www.aljazeera.com/news/2026/12/3/new-ebola-vaccine-now-being-tested-in-drc-is-it-a-silver-bullet?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-03T14:11:29+00:00",
-   "found": "2026-12-03T16:46:44.925381+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "outbreak"
-   ],
-   "title_tr": "Yeni Ebola aşısı şu anda Kongo Demokratik Cumhuriyeti'nde test ediliyor: Sihirli bir çözüm mü?",
-   "summary_tr": "Uluslararası sağlık savunuculuk grupları, devam eden salgının ortasında aşının insan denemelerinde hızla ilerlemesini memnuniyetle karşılıyor."
   }
  ]
 }
