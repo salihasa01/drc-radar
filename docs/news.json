@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-17T18:55:58.674146+00:00",
+ "generated_at": "2026-12-17T22:40:39.061389+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "source": "Reuters",
@@ -56,7 +56,9 @@
    "tags": [
     "affrontements",
     "combats"
-   ]
+   ],
+   "title_tr": "Demokratik Kongo Cumhuriyeti: Ruzizi'deki çatışmalar Uvira pazarlarını olumsuz etkiliyor",
+   "summary_tr": "🇨🇩 Demokratik Kongo Cumhuriyeti'nin Uvira kentinde bazı gıda ürünlerinin fiyatları pazarlarda hızla yükseliyor. Yakınlardaki Ruzizi Ovası'nda yaşanan çatışmalar tedarikleri aksatıyor. Enflasyon halkın sırtına yük oluyor."
   },
   {
    "id": "b0cb4e11c36dcde3",
