@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-18T07:54:33.840883+00:00",
+ "generated_at": "2026-12-18T14:42:50.300806+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -35,7 +35,7 @@
   {
    "source": "AP",
    "ok": true,
-   "count": 22
+   "count": 24
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,21 @@
   }
  ],
  "items": [
+  {
+   "id": "217148b29560fda8",
+   "title": "WHO chief arrives in Congo to push for truce in the rebel conflict disrupting Ebola response",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWpNRzFKUmpsbEJjakRzNGF3VDFpUUxCdFhLR3Q2UVR2aVFqQ2lvR0pwOXVLaVBpZGR6UlRRSUtzSW1Dc3VsdVMwckdZc1VRYnBNYXlrVHEtdXdaMklCeWwwa2lwMGlGZjEzR2phQ0lSdEpUMDVlazJud3ZOS2lFRDhNaHBVMjZ1ekdqT0hpNXROZDI5bUFaYkZZcEVqM1ha?oc=5",
+   "source": "AP",
+   "published": "2026-12-18T08:53:00+00:00",
+   "found": "2026-12-18T14:42:47.242250+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "rebel"
+   ],
+   "title_tr": "DSÖ Başkanı, Ebola müdahalesini aksatan isyancı çatışmasında ateşkesi teşvik etmek için Kongo'ya geldi"
+  },
   {
    "id": "ec615f1b71e10431",
    "title": "RDC: le projet de cantonnement des combattants du FDLR à Kitona divise Kinshasa et Kigali",
@@ -1033,21 +1048,6 @@
     "violence"
    ],
    "title_tr": "Trump'ın sona erdirdiğini söylediği Kongo'daki isyancı şiddeti bir yıl sonra hâlâ sürüyor"
-  },
-  {
-   "id": "9abb1459938c6009",
-   "title": "Hakimi Ballon d'Or africain, drame migratoire au Sénégal, 6 000 morts d'Ebola en RD Congo : l'hebdo Afrique",
-   "summary": "",
-   "link": "https://www.france24.com/fr/afrique/20261204-hakimi-ballon-d-or-africain-drame-migratoire-s%C3%A9n%C3%A9gal-6-000-morts-ebola-rd-congo-l-hebdo-afrique",
-   "source": "France 24 (FR)",
-   "published": "2026-12-04T09:52:16+00:00",
-   "found": "2026-12-04T18:15:56.222362+00:00",
-   "priority": "high",
-   "tags": [
-    "ebola",
-    "morts"
-   ],
-   "title_tr": "Hakimi Afrika Altın Topu'nu kazandı, Senegal'de göç dramı, Demokratik Kongo Cumhuriyeti'nde Ebola'dan 6.000 kişi öldü: Afrika haftalık haberleri"
   }
  ]
 }
