@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-18T19:30:16.716845+00:00",
+ "generated_at": "2026-12-18T23:01:26.667706+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -14,13 +14,13 @@
   },
   {
    "source": "France 24",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 30
   },
   {
    "source": "France 24 (FR)",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 30
   },
   {
    "source": "RFI (FR)",
@@ -30,12 +30,12 @@
   {
    "source": "Reuters",
    "ok": true,
-   "count": 93
+   "count": 84
   },
   {
    "source": "AP",
-   "ok": true,
-   "count": 24
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Africa Intelligence",
