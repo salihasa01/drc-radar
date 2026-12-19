@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-19T02:27:59.886740+00:00",
+ "generated_at": "2026-12-19T08:25:43.222096+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "source": "Reuters",
@@ -35,7 +35,7 @@
   {
    "source": "AP",
    "ok": true,
-   "count": 28
+   "count": 33
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,63 @@
   }
  ],
  "items": [
+  {
+   "id": "3294a796f868728f",
+   "title": "UN extends peacekeeping mission in DR Congo for a year",
+   "summary": "France-led UN resolution urges armed groups to halt violence in eastern DRC and calls for Rwandan troop withdrawal.",
+   "link": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-19T07:17:08+00:00",
+   "found": "2026-12-19T08:25:32.499615+00:00",
+   "priority": "normal",
+   "tags": [
+    "violence"
+   ]
+  },
+  {
+   "id": "c70289765a594ec4",
+   "title": "RDC: le mandat de la Monusco renouvelé pour un an dans le Sud-Kivu",
+   "summary": "Le mandat de la Monusco a été renouvelé pour une nouvelle année lors d’un vote vendredi 18 décembre 2026 au Conseil de sécurité des Nations unies. Une année de plus qui pourrait voir le retour des casques bleus dans le Sud-Kivu, plus de deux ans après leur retrait.",
+   "link": "https://www.rfi.fr/fr/afrique/20261219-rdc-le-mandat-de-la-monusco-renouvel%C3%A9-pour-un-an-dans-le-sud-kivu",
+   "source": "RFI (FR)",
+   "published": "2026-12-19T04:02:05+00:00",
+   "found": "2026-12-19T08:25:32.795100+00:00",
+   "priority": "normal",
+   "tags": [
+    "casques bleus",
+    "monusco",
+    "securite"
+   ]
+  },
+  {
+   "id": "e4c6120e42f9b59f",
+   "title": "Épidémie d'Ebola en RDC: l'insécurité influence la riposte, pointe le patron de l'OMS en visite",
+   "summary": "L’épidémie d’Ebola continue de faire des ravages en RDC, sept mois après sa déclaration. Le directeur de l’OMS, Tedros Adhanom Ghebreyesus, est à Kinshasa depuis jeudi 17 décembre pour sa troisième visite officielle en sept mois. Rencontre avec le corps diplomatique accrédité, Mgr Donatien N’shole, le secrétaire général de la Conférence épiscopale nationale du Congo (Cenco) ou encore la cheffe du ",
+   "link": "https://www.rfi.fr/fr/afrique/20261219-%C3%A9pid%C3%A9mie-d-ebola-en-rdc-l-ins%C3%A9curit%C3%A9-influence-la-riposte-pointe-le-patron-de-l-oms-en-visite",
+   "source": "RFI (FR)",
+   "published": "2026-12-19T04:00:52+00:00",
+   "found": "2026-12-19T08:25:32.798331+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "insecurite",
+    "violences"
+   ]
+  },
+  {
+   "id": "1a6fe209df966e19",
+   "title": "IMF unlocks $755 million for Congo as Ebola outbreak spreads",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcjhvZU9SSFkyeTBkNzBKTFRXSVp1aVNuRWNpY3d4SjBKdENNQ0dVYi1saFR4TzRfUHRmc3Y4U2taNVQ1TmRZSVo4cEtPT1FaOThpVDN4d3ZWVkFQMkZ1VVk3elZTVFVjZDZMVzRmMGMzUTVodEh1cFJ4XzB1Y0hIcDA3RHJSZElYN0VJVVl2V1htQmN1TzdPWFBHWldVTmtFZ3dIUlRTZVNqdk1OaU5ocTJ3WkZDRzY5MzZBLXQ3eWtUQQ?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-18T23:15:44+00:00",
+   "found": "2026-12-19T08:25:33.210596+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "outbreak"
+   ]
+  },
   {
    "id": "5026cde3805838f1",
    "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
@@ -1018,22 +1075,6 @@
    ],
    "title_tr": "Ruanda ile Demokratik Kongo Cumhuriyeti arasındaki barış anlaşmasından bir yıl sonra Doğu'da çatışmalar devam ediyor",
    "summary_tr": "İmzalanmasından bir yıl sonra Ruanda ile Demokratik Kongo Cumhuriyeti arasındaki barış anlaşması nerede? 4 Aralık 2025'te Félix Tshisekedi ve Paul Kagame, Donald Trump'ın liderliğinde Washington'da Demokratik Kongo Cumhuriyeti'nin doğusundaki çatışmayı sona erdirme konusundaki kararlılıklarını yeniden teyit ettiler. Ancak on iki ay sonra ülkenin doğusunda çatışmalar devam ediyor. Peki bu anlaşmadan geriye ne kaldı?"
-  },
-  {
-   "id": "35ba367fbfe98b6f",
-   "title": "RDC: l'opération de recensement pour établir des cartes d'identité commence à Kinshasa en décembre",
-   "summary": "Après 42 ans sans carte d’identité nationale, la RDC s’apprête à renouer avec l’identification officielle de ses citoyens. Les opérations doivent débuter à Kinshasa dès ce mois de décembre 2026, en phase pilote avant un déploiement progressif dans les autres provinces. C'est une annonce faite le vendredi 4 décembre au soir par l'Office national d'identification de la population (Onip) sans précise",
-   "link": "https://www.rfi.fr/fr/afrique/20261205-rdc-l-op%C3%A9ration-de-recensement-pour-%C3%A9tablir-des-cartes-d-identit%C3%A9-commence-%C3%A0-kinshasa-en-d%C3%A9cembre",
-   "source": "RFI (FR)",
-   "published": "2026-12-05T06:18:05+00:00",
-   "found": "2026-12-05T09:34:07.107745+00:00",
-   "priority": "normal",
-   "tags": [
-    "afc/m23",
-    "violences"
-   ],
-   "title_tr": "KDC: Kimlik kartı çıkarmak için nüfus sayımı işlemi Kinşasa'da Aralık ayında başlıyor",
-   "summary_tr": "42 yıl boyunca ulusal kimlik kartı bulunmayan Demokratik Kongo Cumhuriyeti (DKC), vatandaşlarının resmî kimliklendirmesine yeniden başlamaya hazırlanıyor. Çalışmalar, diğer illerde kademeli olarak uygulamaya geçirilmeden önce pilot aşama olarak Kinşasa'da Aralık 2026'dan itibaren başlamalıdır. Bu, Ulusal Nüfus Kimliklendirme Dairesi (ONIP) tarafından 4 Aralık Cuma akşamı yapılan, ayrıntılı bilgi verilmeyen bir duyurudur."
   }
  ]
 }
