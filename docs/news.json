@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-18T23:01:26.667706+00:00",
+ "generated_at": "2026-12-19T02:27:59.886740+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -30,12 +30,12 @@
   {
    "source": "Reuters",
    "ok": true,
-   "count": 84
+   "count": 100
   },
   {
    "source": "AP",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 28
   },
   {
    "source": "Africa Intelligence",
