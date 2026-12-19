@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-19T14:28:25.197554+00:00",
+ "generated_at": "2026-12-19T18:42:30.270496+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "source": "Al Jazeera",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "source": "Reuters",
@@ -35,7 +35,7 @@
   {
    "source": "AP",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "source": "Africa Intelligence",
@@ -1081,22 +1081,6 @@
    ],
    "title_tr": "Çatışmalar Uvira'ya yaklaştıkça, DRC'de isyancıların başka bir ülkeyi ele geçireceği korkusu artıyor",
    "summary_tr": "Yenilenen çatışmalar aileleri evlerinden olmaya zorluyor ve birçoğu komşu Burundi'ye kaçıyor."
-  },
-  {
-   "id": "f4901a336b750a3f",
-   "title": "Un an après l'accord de paix entre le Rwanda et la RDC, les combats se poursuivent dans l'Est",
-   "summary": "Un an après sa signature, où en est l'accord de paix entre le Rwanda et la RDC ? Le 4 décembre 2025, Félix Tshisekedi et Paul Kagame réaffirmaient à Washington, sous l'impulsion de Donald Trump, leur engagement à mettre fin au conflit dans l'est de la République démocratique du Congo. Mais douze mois plus tard, les combats se poursuivent dans l'est du pays. Alors, que reste-t-il de cet accord ?",
-   "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261205-un-an-apr%C3%A8s-l-accord-de-paix-entre-le-rwanda-et-la-rdc-les-combats-se-poursuivent-dans-l-est",
-   "source": "France 24 (FR)",
-   "published": "2026-12-05T18:32:33+00:00",
-   "found": "2026-12-05T18:38:22.528693+00:00",
-   "priority": "normal",
-   "tags": [
-    "accord de paix",
-    "combats"
-   ],
-   "title_tr": "Ruanda ile Demokratik Kongo Cumhuriyeti arasındaki barış anlaşmasından bir yıl sonra Doğu'da çatışmalar devam ediyor",
-   "summary_tr": "İmzalanmasından bir yıl sonra Ruanda ile Demokratik Kongo Cumhuriyeti arasındaki barış anlaşması nerede? 4 Aralık 2025'te Félix Tshisekedi ve Paul Kagame, Donald Trump'ın liderliğinde Washington'da Demokratik Kongo Cumhuriyeti'nin doğusundaki çatışmayı sona erdirme konusundaki kararlılıklarını yeniden teyit ettiler. Ancak on iki ay sonra ülkenin doğusunda çatışmalar devam ediyor. Peki bu anlaşmadan geriye ne kaldı?"
   }
  ]
 }
