@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-19T18:42:30.270496+00:00",
+ "generated_at": "2026-12-19T21:54:04.510678+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "source": "Reuters",
@@ -35,7 +35,7 @@
   {
    "source": "AP",
    "ok": true,
-   "count": 33
+   "count": 97
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,38 @@
   }
  ],
  "items": [
+  {
+   "id": "8ae7b295498042c2",
+   "title": "Le mandat de la Monusco prolongé d’un an",
+   "summary": "L'ONU prolonge d'un an le mandat de ses Casques bleus en République démocratique du Congo.",
+   "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261219-le-mandat-de-la-monusco-prolong%C3%A9-d-un-an",
+   "source": "France 24 (FR)",
+   "published": "2026-12-19T21:30:34+00:00",
+   "found": "2026-12-19T21:53:57.062215+00:00",
+   "priority": "normal",
+   "tags": [
+    "casques bleus",
+    "monusco"
+   ],
+   "title_tr": "MONUSCO'nun görev süresi bir yıl uzatıldı",
+   "summary_tr": "BM, Demokratik Kongo Cumhuriyeti'ndeki Barış Gücü askerlerinin görev süresini bir yıl uzatıyor."
+  },
+  {
+   "id": "d8cd2990dd880706",
+   "title": "RDC: le FMI débloque 755 millions de dollars pour soutenir l'économie et la lutte contre Ebola",
+   "summary": "Le Fonds monétaire international desserre les cordons de la bourse pour la République démocratique du Congo. Son conseil d’administration a validé vendredi 18 décembre 2026 près de 755 millions de dollars de nouveaux décaissements, après l’examen de deux programmes économiques. Un soutien financier majeur pour Kinshasa, mis sous pression par la guerre dans l’Est, la crise sanitaire liée à Ebola et",
+   "link": "https://www.rfi.fr/fr/afrique/20261219-rdc-le-fmi-d%C3%A9bloque-755-millions-de-dollars-pour-soutenir-l-%C3%A9conomie-et-la-lutte-contre-ebola",
+   "source": "RFI (FR)",
+   "published": "2026-12-19T19:34:05+00:00",
+   "found": "2026-12-19T21:53:57.284657+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "guerre"
+   ],
+   "title_tr": "Demokratik Kongo Cumhuriyeti: IMF, ekonomiyi desteklemek ve Ebola ile mücadele etmek için 755 milyon dolar serbest bıraktı",
+   "summary_tr": "Uluslararası Para Fonu, Demokratik Kongo Cumhuriyeti için para musluklarını açıyor. IMF Yönetim Kurulu, iki ekonomik programı inceledikten sonra 18 Aralık 2020 Cuma günü yaklaşık 755 milyon dolarlık yeni ödemeyi onayladı. Doğudaki savaş, Ebola ile ilgili sağlık krizi ve [eklentiler] nedeniyle baskı altında olan Kinşasa için önemli bir mali destek."
+  },
   {
    "id": "8e51c5131243dcc2",
    "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
