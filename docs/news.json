@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-20T16:53:35.081953+00:00",
+ "generated_at": "2026-12-20T20:28:36.194006+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -45,6 +45,36 @@
  ],
  "items": [
   {
+   "id": "28bf436d8f24c013",
+   "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+   "summary": "The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-20T17:39:17+00:00",
+   "found": "2026-12-20T20:28:27.430477+00:00",
+   "priority": "normal",
+   "tags": [
+    "ceasefire",
+    "ebola"
+   ],
+   "title_tr": "DSÖ başkanı, Ebola'nın vurduğu Demokratik Kongo Cumhuriyeti'nin doğusuna yaptığı ziyarette ateşkes çağrısında bulundu",
+   "summary_tr": "DSÖ başkanı, Demokratik Kongo Cumhuriyeti'nin (DKC) doğusundaki Ebola'dan etkilenen bir bölgeye yaptığı ziyaret sırasında ateşkes çağrısında bulundu."
+  },
+  {
+   "id": "db76a23dd5cae608",
+   "title": "Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2dkaXBhMGhuQnVGMUctd1A2ZGQwdEFESjBFNGloY044UXkybVNIZm1QVl84bk9seTBRTV9kaEExQVNNWmZrNEdFdGROcVFwZDh3cjVhVWV5STJHWjZrQXYxeF9vZkxKSXlLZnB4Z19FTFVuaWI4Qm0wSFBKMkk5QnNDd0FvOTA5a0VVdzBTbHA1ZXRn?oc=5",
+   "source": "AP",
+   "published": "2026-12-20T16:49:00+00:00",
+   "found": "2026-12-20T20:28:28.783490+00:00",
+   "priority": "high",
+   "tags": [
+    "rebels"
+   ],
+   "title_tr": "Yerel bir yetkili ve bölge sakinleri, isyancıların son ilerlemeleri kapsamında Kongo'nun doğusundaki Sange kasabasını ele geçirdiğini söylüyor."
+  },
+  {
    "id": "1bd0a3f5db34ac8e",
    "title": "WHO chief visits eastern Congo as fighting disrupts efforts to contain Ebola",
    "summary": "",
@@ -56,7 +86,8 @@
    "tags": [
     "ebola",
     "fighting"
-   ]
+   ],
+   "title_tr": "DSÖ başkanı, çatışmaların Ebola'yı kontrol altına alma çabalarını aksattığı Doğu Kongo'yu ziyaret etti"
   },
   {
    "id": "1b702d6cfcefaebd",
