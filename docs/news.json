@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-20T20:28:36.194006+00:00",
+ "generated_at": "2026-12-20T23:48:03.020460+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "source": "Al Jazeera",
@@ -44,6 +44,24 @@
   }
  ],
  "items": [
+  {
+   "id": "d80f772568cd3fca",
+   "title": "RDC: intenses combats à Sange, au nord d'Uvira, entre l'armée et les rebelles du FRN",
+   "summary": "De violents combats ont opposé dimanche 20 décembre l'armée congolaise, appuyée par les Wazalendo, aux rebelles du FRN, soutenus par le Rwanda, dans la cité de Sange et ses environs, à 38 km au nord d'Uvira, dans le Sud-Kivu. De nombreux habitants ont fui vers Uvira et le Burundi. L'armée dément la prise de Sange par les rebelles.",
+   "link": "https://www.rfi.fr/fr/afrique/20261220-rdc-intenses-combats-%C3%A0-sange-au-nord-d-uvira-entre-l-arm%C3%A9e-et-les-rebelles-du-frn",
+   "source": "RFI (FR)",
+   "published": "2026-12-20T21:43:01+00:00",
+   "found": "2026-12-20T23:47:47.036850+00:00",
+   "priority": "high",
+   "tags": [
+    "armee",
+    "combats",
+    "rebelles",
+    "wazalendo"
+   ],
+   "title_tr": "Demokratik Kongo Cumhuriyeti: Uvira'nın kuzeyindeki Sange'de ordu ve FRN isyancıları arasında yoğun çatışmalar",
+   "summary_tr": "20 Aralık Pazar günü, Wazalendo'nun desteklediği Kongo ordusu ile Ruanda'nın desteklediği FRN isyancıları arasında Güney Kivu'daki Uvira'nın 38 km kuzeyindeki Sange kasabası ve çevresinde şiddetli çatışmalar yaşandı. Bölge sakinlerinin çoğu Uvira ve Burundi'ye kaçtı. Ordu, Sange'nin isyancılar tarafından yakalandığını reddediyor."
+  },
   {
    "id": "28bf436d8f24c013",
    "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
