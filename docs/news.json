@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-20T05:33:58.730308+00:00",
+ "generated_at": "2026-12-20T11:41:40.362319+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "source": "Al Jazeera",
@@ -44,6 +44,36 @@
   }
  ],
  "items": [
+  {
+   "id": "1b702d6cfcefaebd",
+   "title": "Violent attacks on Ebola centers deepen fear as WHO chief warns of insecurity in DR Congo",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZy1RYWExRUFOUWhCQnVVSXYwN3hodnYtLTMyaEZ0cmpTUDRlMlhYZEpianJWZHhXUFZFWnMxRDZBN1R5ZEJQR0FpYW96WnFQVHcyUERlWkVJWExQU0ZvalRrc1RZOTl2bjd3bk4zU21ndnI5Z01Sb1dkc3ZMTnJDaHh4cXZyUmdOWUdhNUc0UHRWM2wzbmlHVl9XR3Brc1AzVm5meWhPbkJ1eHpYRkZ3VEQ4ajVFZGc4YUpaT0VpenVVeTAzQ2ljYWpsNlEwRjFyZkF0UThtUlUtcG45TmxkZg?oc=5",
+   "source": "AP",
+   "published": "2026-12-20T06:28:00+00:00",
+   "found": "2026-12-20T11:41:34.962165+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "insecurity"
+   ],
+   "title_tr": "Ebola merkezlerine yönelik şiddetli saldırılar korkuyu artırırken, DSÖ başkanı Demokratik Kongo Cumhuriyeti'ndeki güvenliksizliğe dair uyarıda bulundu"
+  },
+  {
+   "id": "aa6ac84f707c5ab6",
+   "title": "Tchad: une nouvelle médiation pour favoriser le retour des exilés politiques et politico-militaires",
+   "summary": "Une mission de facilitation pour la consolidation de la paix, de la cohésion et de l'unité nationale au Tchad est lancée. Elle est menée par la République démocratique du Congo, à la demande du pouvoir tchadien, selon un communiqué daté de vendredi. Le facilitateur congolais est chargé de mener des consultations avec les exilés politiques et politico-militaires pour favoriser leur retour, en vue d",
+   "link": "https://www.rfi.fr/fr/afrique/20261220-tchad-une-nouvelle-m%C3%A9diation-pour-favoriser-le-retour-des-exil%C3%A9s-politiques-et-politico-militaires",
+   "source": "RFI (FR)",
+   "published": "2026-12-20T05:41:43+00:00",
+   "found": "2026-12-20T11:41:33.911563+00:00",
+   "priority": "normal",
+   "tags": [
+    "militaires"
+   ],
+   "title_tr": "Çad: Siyasi ve siyasi-askeri sürgünlerin geri dönüşünü teşvik etmek için yeni bir arabuluculuk girişimi",
+   "summary_tr": "Çad'da barışın, uyumun ve ulusal birliğin pekiştirilmesine yönelik bir kolaylaştırma misyonu başlatılmıştır. Cuma tarihli bir basın açıklamasına göre, bu misyon Çad hükümetinin talebi üzerine Demokratik Kongo Cumhuriyeti tarafından yürütülmektedir. Kongolu arabulucu, siyasi ve siyasi-askeri sürgünlerle istişarelerde bulunarak geri dönüşlerini teşvik etmekle görevlidir."
+  },
   {
    "id": "7c68ae846afd5b15",
    "title": "Le Nigeria, deuxième pays aux conflits les plus meurtriers au monde, selon l'ONG Acled",
