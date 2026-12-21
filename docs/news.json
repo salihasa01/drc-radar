@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-21T12:11:23.239594+00:00",
+ "generated_at": "2026-12-21T21:14:02.976640+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "source": "Reuters",
@@ -44,6 +44,21 @@
   }
  ],
  "items": [
+  {
+   "id": "2418fbab108c8026",
+   "title": "RDC: Kinshasa débute sa médiation pour le retour d'exilés politiques et politico-militaires tchadiens",
+   "summary": "Le Tchad veut ramener ses exilés au pays. Pour y parvenir, N'Djamena sollicite une nouvelle fois l’entremise de Kinshasa qui avait déjà notamment permis le retour de l’opposant Succès Masra, avant que celui-ci ne soit à nouveau condamné et emprisonné. La République démocratique du Congo (RDC) a engagé une nouvelle mission de facilitation auprès des opposants politiques et des mouvements politico-m",
+   "link": "https://www.rfi.fr/fr/afrique/20261221-rdc-kinshasa-d%C3%A9bute-sa-m%C3%A9diation-pour-le-retour-d-exil%C3%A9s-politiques-et-politico-militaires-tchadiens",
+   "source": "RFI (FR)",
+   "published": "2026-12-21T14:41:06+00:00",
+   "found": "2026-12-21T21:13:57.120546+00:00",
+   "priority": "normal",
+   "tags": [
+    "militaires"
+   ],
+   "title_tr": "KDC: Kinşasa, Çadlı siyasi ve siyasi-askeri sürgünlerin geri dönüşü için arabuluculuk sürecini başlattı",
+   "summary_tr": "Çad, sürgündeki vatandaşlarını ülkeye geri getirmek istiyor. Ncamena, bu amaca ulaşmak için bir kez daha Kinşasa'nın arabuluculuğunu talep etmektedir. Kinşasa, daha önce muhalif Succès Masra'nın ülkeye dönmesine olanak sağlamış, ancak Masra daha sonra yeniden mahkûm edilerek hapse atılmıştır. Demokratik Kongo Cumhuriyeti (DKC), siyasi muhalifler ve siyasi-askeri hareketler nezdinde yeni bir arabuluculuk misyonu başlattı."
+  },
   {
    "id": "33c5dea73ff0cc9a",
    "title": "Rwanda-backed rebels renew push towards strategic city in eastern Congo",
@@ -1145,52 +1160,6 @@
     "ebola"
    ],
    "title_tr": "Avustralya, Kongo'dan dönen bir yolcuda Ebola olmadığını açıkladı"
-  },
-  {
-   "id": "a2fb5c7bdc9e84a8",
-   "title": "RDC: libération de 13 des 15 Français détenus à Kolwezi pour soupçons d’activités minières illicites",
-   "summary": "En République démocratique du Congo, 13 ressortissants français, tous d’anciens militaires, ont quitté Kinshasa pour Paris dimanche 6 décembre après avoir été arrêtés le 10 novembre à Kolwezi, dans le sud-est du pays, avec d’autres professionnels de la sécurité de plusieurs nationalités. Pendant plusieurs semaines, ils ont été interrogés par les renseignements militaires congolais. Mais deux Franç",
-   "link": "https://www.rfi.fr/fr/afrique/20261207-rdc-lib%C3%A9ration-de-13-des-15-fran%C3%A7ais-d%C3%A9tenus-%C3%A0-kolwezi-pour-soup%C3%A7ons-d-activit%C3%A9s-mini%C3%A8res-illicites",
-   "source": "RFI (FR)",
-   "published": "2026-12-07T18:57:02+00:00",
-   "found": "2026-12-07T20:57:48.956493+00:00",
-   "priority": "normal",
-   "tags": [
-    "militaires",
-    "securite"
-   ],
-   "title_tr": "Demokratik Kongo Cumhuriyeti: Kolwezi'de yasa dışı madencilik faaliyetlerinden şüphelenilerek gözaltına alınan 15 Fransız vatandaşından 13'ü serbest bırakıldı",
-   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde, hepsi eski asker olan 13 Fransız vatandaşı, 10 Kasım'da ülkenin güneydoğusundaki Kolwezi'de çeşitli uyruklardan diğer güvenlik uzmanlarıyla birlikte tutuklandıktan sonra 6 Aralık Pazar günü Kinşasa'dan Paris'e gitti. Birkaç hafta boyunca Kongo askeri istihbaratı tarafından sorgulandılar. Ancak iki Fransız vatandaşı"
-  },
-  {
-   "id": "f3b1c70dcff5bc32",
-   "title": "Government declares Nigeria Ebola-free after 42 days without infection",
-   "summary": "Nigeria recorded its only case of the virus, which continues to rage in DR Congo, in October.",
-   "link": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-07T16:22:49+00:00",
-   "found": "2026-12-07T20:57:48.356354+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola"
-   ],
-   "title_tr": "Hükümet, 42 gün boyunca enfeksiyon görülmemesi üzerine Nijerya'yı Ebola'dan arındırılmış ilan etti",
-   "summary_tr": "Nijerya, Demokratik Kongo Cumhuriyeti'nde (DKC) hâlâ şiddetle devam eden virüsün tek vakasını ekim ayında kaydetmişti."
-  },
-  {
-   "id": "8e1d940b60e4c529",
-   "title": "RDC: le Groupe de contact international pour les Grands Lacs condamne l'offensive du groupe FRN dans l’Est",
-   "summary": "En République démocratique du Congo (RDC), le Groupe de contact international pour la région des Grands Lacs hausse le ton face à la dégradation de la situation sécuritaire dans l'est de la RDC et particulièrement dans la province du Sud-Kivu. Dans une déclaration conjointe, publiée le 5 décembre, ses dix membres, parmi lesquels les États-Unis, la France, la Belgique, l’Allemagne ou encore l’Union",
-   "link": "https://www.rfi.fr/fr/afrique/20261207-rdc-le-groupe-de-contact-international-pour-les-grands-lacs-condamne-l-offensive-du-groupe-frn-dans-l-est",
-   "source": "RFI (FR)",
-   "published": "2026-12-07T12:47:35+00:00",
-   "found": "2026-12-07T20:57:48.962169+00:00",
-   "priority": "high",
-   "tags": [
-    "offensive"
-   ],
-   "title_tr": "DRC: Büyük Göller Bölgesi Uluslararası Temas Grubu, FRN grubunun Doğu'daki saldırısını kınadı",
-   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde (DKC), Büyük Göller Bölgesi Uluslararası Temas Grubu, DKC'nin doğusunda ve özellikle Güney Kivu eyaletinde güvenlik durumunun kötüleşmesi karşısında sesini yükseltiyor. 5 Aralık'ta yayımlanan ortak bir bildiride, aralarında ABD, Fransa, Belçika, Almanya ve Avrupa Birliği'nin de bulunduğu on üyesi"
   }
  ]
 }
