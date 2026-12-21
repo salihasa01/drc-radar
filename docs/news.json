@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-21T04:10:38.745300+00:00",
+ "generated_at": "2026-12-21T12:11:23.239594+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "source": "Al Jazeera",
@@ -44,6 +44,87 @@
   }
  ],
  "items": [
+  {
+   "id": "33c5dea73ff0cc9a",
+   "title": "Rwanda-backed rebels renew push towards strategic city in eastern Congo",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUmE2a1U2eC11ZFgtX1FtRXo3V3dpX2tTRjZIOGhZNjRFQ0RHd3B0Zm95UEp1Wm00REc2Nzg3UzMtOGRZQ1diVndUdWtQVmQ4RUNTTnE5SVRVX21GcjRfYnlVbm92NEZoY3plWXpOOVZic3BPd1BlS3BfSTlEUHI5UzY5UG1XRUJRYlNHVlgxNDhGNjJTLXVMUldVWEE3NXZkVURFUzhlakVIam1oNkdQSmJBeEozTDBu?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-21T11:59:53+00:00",
+   "found": "2026-12-21T12:11:11.833341+00:00",
+   "priority": "normal",
+   "tags": [
+    "rebels"
+   ],
+   "title_tr": "Ruanda destekli isyancılar, Kongo'nun doğusundaki stratejik öneme sahip şehre doğru ilerlemeyi sürdürüyor"
+  },
+  {
+   "id": "77320934e47815e5",
+   "title": "RDC : le patron de l'OMS à l'épicentre de l'épidémie d'Ebola, sur les lieux d'une attaque",
+   "summary": "La République démocratique du Congo (RDC) a déclaré mi-mai sa 17e épidémie d'Ebola, devenue en quelques mois la plus meurtrière de son histoire, avec 6.800 décès sur 13.566 cas recensés à ce jour par les autorités congolaises - soit un taux de mortalité d'environ 50 %. Le patron de l'Organisation mondiale de la santé (OMS), en visite en RDC, s'est rendu le 20 décembre dans une localité ciblée par ",
+   "link": "https://www.france24.com/fr/vid%C3%A9o/20261221-rdc-le-patron-de-l-oms-%C3%A0-l-%C3%A9picentre-de-l-%C3%A9pid%C3%A9mie-d-ebola-sur-les-lieux-d-une-attaque",
+   "source": "France 24 (FR)",
+   "published": "2026-12-21T11:29:21+00:00",
+   "found": "2026-12-21T12:11:11.160312+00:00",
+   "priority": "high",
+   "tags": [
+    "adf",
+    "attaque",
+    "ebola",
+    "rebelles"
+   ],
+   "title_tr": "Demokratik Kongo Cumhuriyeti: DSÖ Başkanı, Ebola salgınının merkez üssünde, bir saldırının gerçekleştiği yerde",
+   "summary_tr": "Demokratik Kongo Cumhuriyeti (DKC), Mayıs ayı ortasında 17. Ebola salgınını ilan etti. Bu salgın, birkaç ay içinde Kongo makamları tarafından bugüne kadar tespit edilen 13.566 vakadan 6.800'ünün ölümle sonuçlanmasıyla, yani yaklaşık %50'lik bir ölüm oranıyla, ülkenin tarihindeki en ölümcül salgın haline geldi. Demokratik Kongo Cumhuriyeti'ni (DKC) ziyaret eden Dünya Sağlık Örgütü (DSÖ) başkanı, 20 Aralık'ta"
+  },
+  {
+   "id": "fdb557406d6f8190",
+   "title": "WHO chief tells AP violence means Congo’s Ebola outbreak could last at least until vaccine is ready",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNODcwVnpUZklqZkxPNGR4Um1ycGZFVzlrdHBBak56QlUyVzFoTU9nY19ZX0V2aU5yMjV5Wm03ZWRwS3JzN3hZVzJmZVB3emNwX0ZJVkJzZlNRdmFRc0FzWnJJQVpXa0pSWUlYbUpHckhuZVdiM2JpSmtyeHJLbXZhcmNHVjNmMW5lcWJPclZ4ZWpyQXVIMlNVSHhlMVZrQVVL?oc=5",
+   "source": "AP",
+   "published": "2026-12-21T11:10:00+00:00",
+   "found": "2026-12-21T12:11:12.354106+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "outbreak",
+    "violence"
+   ],
+   "title_tr": "DSÖ başkanı AP'ye yaptığı açıklamada, şiddet olayları nedeniyle Kongo'daki Ebola salgınının en azından aşı hazır olana kadar sürebileceğini söyledi"
+  },
+  {
+   "id": "0d4df965a363e0fb",
+   "title": "WHO’s chief visits eastern Congo as violence disrupts Ebola response",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMzZtaTBlZlZ5bzRZSWl5Uk9BZmRFS0Z3MXB0aG1KWUhhSVF5MXZrcjB6SFE1bUdGNTdIdWpuRVhONy1IX0lRWks1M0tOa0RjYjJlNVFYRUJjUVNBdHJuakxWQzdVUFNqbDJKNG9kcFRnakpzT3dGQWdDdnQwd0syazFtcnJwTG9Sb3Zyc1BWM1BEV1JXbG1Odld0ckNiQlFWM1c3NXNxLW84VzVuSzJKSW91WjdVd1YtVV9KSnRjMXVyY0E?oc=5",
+   "source": "AP",
+   "published": "2026-12-21T06:25:00+00:00",
+   "found": "2026-12-21T12:11:12.368725+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "violence"
+   ],
+   "title_tr": "DSÖ Başkanı, şiddetin Ebola müdahalesini aksattığı Doğu Kongo'yu ziyaret etti"
+  },
+  {
+   "id": "02b9bf31ba8e6dad",
+   "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+   "summary": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "published": "2026-12-21T05:29:11+00:00",
+   "found": "2026-12-21T12:11:10.779172+00:00",
+   "priority": "high",
+   "tags": [
+    "army",
+    "drone",
+    "rebel",
+    "rebels"
+   ],
+   "title_tr": "Burundi, Doğu Demokratik Kongo Cumhuriyeti'ndeki drone saldırılarıyla ilgili isyancı iddialarını reddetti",
+   "summary_tr": "Ordu sözcüsü Tuğgeneral Gaspard Baratuza, isyancıları Burundi'yi tehdit etmekle suçladı."
+  },
   {
    "id": "d80f772568cd3fca",
    "title": "RDC: intenses combats à Sange, au nord d'Uvira, entre l'armée et les rebelles du FRN",
