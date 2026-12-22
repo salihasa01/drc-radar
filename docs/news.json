@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-22T02:48:47.612211+00:00",
+ "generated_at": "2026-12-22T09:52:05.775488+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "source": "Reuters",
@@ -44,6 +44,22 @@
   }
  ],
  "items": [
+  {
+   "id": "d56fd21e3f6a0836",
+   "title": "Inside the fight to stop Ebola spreading in DR Congo",
+   "summary": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
+   "link": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "published": "2026-12-22T07:35:32+00:00",
+   "found": "2026-12-22T09:52:00.910870+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "outbreak"
+   ],
+   "title_tr": "DR Kongo'da Ebola'nın yayılmasını durdurma mücadelesinin içinden",
+   "summary_tr": "Bulaşıcı hastalıklar uzmanı Dr. Geraldine O'Hara, virüsün yayılmasını önlemeye yardımcı oluyor."
+  },
   {
    "id": "d472a7c01335d279",
    "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
@@ -1146,21 +1162,6 @@
     "ebola"
    ],
    "title_tr": "Moderna'nın Bundibugyo Ebola aşısı Demokratik Kongo Cumhuriyeti'nde denemeye başlıyor"
-  },
-  {
-   "id": "17d234ccbc8e0871",
-   "title": "Congo schools conduct Ebola checks and awareness programs to keep children safe during outbreak",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN0VVZjg1NzNUXzlvX0xzX20yeHA1Uk85RExyV19HRGhSTGNCdHdaS1lnYkMxOGZLWTM4aTlId0FkaGhsQWdvWU1JYVZGZVRienZGcnFOUEhhQU12aWdFZzNpcERYMmlMMWYtbnhIOURJZncyTTZrRzB0WXpaVFFXTGNZdXFkeTVDVmxOT0U0QmZLVW5sTGdBUTAtQUZwUjkxRFF3TzJXYll1dGJBanBwcHpsNA?oc=5",
-   "source": "AP",
-   "published": "2026-12-08T09:07:00+00:00",
-   "found": "2026-12-08T19:41:12.566429+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "outbreak"
-   ],
-   "title_tr": "Kongo'daki okullar, salgın sırasında çocukları güvende tutmak için Ebola kontrolleri ve farkındalık programları yürütüyor"
   }
  ]
 }
