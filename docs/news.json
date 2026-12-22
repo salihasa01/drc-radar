@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-22T09:52:05.775488+00:00",
+ "generated_at": "2026-12-22T17:24:46.467553+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -30,7 +30,7 @@
   {
    "source": "Reuters",
    "ok": true,
-   "count": 100
+   "count": 65
   },
   {
    "source": "AP",
@@ -44,6 +44,22 @@
   }
  ],
  "items": [
+  {
+   "id": "cc6a788719d6164a",
+   "title": "Ebola deaths have tripled in part of eastern Congo following rebel attacks, WHO chief says",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZXhhMEdDXzR3VGI4SS1VZkI4ejBWWHo1c2xPSjNIallwZW1wMGNUTDhfSGk5bkFUeGpKbUd0NGFDWi1xSXpmSWRxNlJHNXJnSkVDcTJZYmxoYml5c3VZejB4WkRfNXNHZEVIalI5ODZ4OEZ6S2IyMEZOemV3V3BKRTJLeTUwMjRTemRucHVBSXl3SUhVRHhIVmcxU1dqbi1MVTZlZWZwUDZfcTd1VnU0RWQ5WkVMa25wUW15TXQ0cWoybFcydFRyMDdvZE5TakVEMGpyaTh0YXNaSzdJcHNVcA?oc=5",
+   "source": "AP",
+   "published": "2026-12-22T10:07:00+00:00",
+   "found": "2026-12-22T17:24:43.393052+00:00",
+   "priority": "high",
+   "tags": [
+    "deaths",
+    "ebola",
+    "rebel"
+   ],
+   "title_tr": "DSÖ Başkanı, isyancı saldırılarının ardından Kongo'nun doğu kesiminde Ebola ölümlerinin üç katına çıktığını söyledi"
+  },
   {
    "id": "d56fd21e3f6a0836",
    "title": "Inside the fight to stop Ebola spreading in DR Congo",
@@ -1086,82 +1102,6 @@
    ],
    "title_tr": "KDC, FDLR'nin etkisiz hâle getirilmesi sürecinin ilerlemesini savunmaktadır",
    "summary_tr": "Kinşasa ile Kigali arasında Washington Anlaşması'nın imzalanmasından bir yıl sonra Demokratik Kongo Cumhuriyeti, bazıları 1994'te Ruanda'da yaşanan soykırıma karıştığı iddiasıyla suçlanan Ruandalı Hutu isyancıları olan FDLR'nin etkisiz hale getirilmesi sürecini hızlandırdığını belirtiyor."
-  },
-  {
-   "id": "594f0e3b226176b0",
-   "title": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
-   "summary": "Medical supplies halted for weeks in conflict zones, while fighting exacerbates displacement of healthcare workers.",
-   "link": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-08T16:53:12+00:00",
-   "found": "2026-12-08T19:41:10.377203+00:00",
-   "priority": "normal",
-   "tags": [
-    "clashes",
-    "ebola",
-    "fighting",
-    "outbreak"
-   ],
-   "title_tr": "DSÖ, devam eden çatışmalar nedeniyle Demokratik Kongo Cumhuriyeti'ndeki Ebola salgınının daha da kötüleşeceği uyarısında bulundu",
-   "summary_tr": "Çatışma bölgelerinde tıbbi malzemelerin temini haftalarca dururken, çatışmalar sağlık çalışanlarının yerinden edilmesini daha da kötüleştiriyor."
-  },
-  {
-   "id": "8f919b8411ea97fe",
-   "title": "EXCLUSIVE: US halts contributions to Ebola hazard bonuses, calls on DRC to do more",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORThFT0U1S01iUDdMTmszS25qVHBFZjZPNmplR21kbk9ObzBRQWFBc3VWcWtmOEFFX2FlLUdQUGtmUDZfeUgzUThWaENhRWp4VDVZSU9JejRuU0ZFTjFOMDZXRVh2ZV9JaGUzaEswZzljbG8td0JJOXY3ZnhwTEZpWlZyWGxfWTV1MWx4QjZ4X2I0Z2l3dUJfVzcwb24weHRNX1drSTNPdzl0dTBvRWNYWGRjQjh2SGg3SF84aXBDSWpxX3c4T3dubUROR3l0Zw?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-08T16:43:50+00:00",
-   "found": "2026-12-08T19:41:11.625584+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola"
-   ],
-   "title_tr": "ÖZEL HABER: ABD, Ebola tehlike ikramiyelerine katkılarını durdurdu, DRC'yi daha fazlasını yapmaya çağırdı"
-  },
-  {
-   "id": "748ee45012fcc5b0",
-   "title": "UNICEF seeks Ebola vaccine supplies as outbreak in Congo worsens",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbG9fZWhHQzV6d1VRS010eUVwdERRbVI4QnR0R2pmY1JMSHdTNENVU1lzVTRtdGxKdV9DdTVyMW03ajNPRGpMVDEtVDJGWUdCaDFsLS1hY3Qxa2VYSjJUdm4tSzRiMkM3TGphQmxpSkdmbkw2clNhQU9yMUJqSVladFd5QUtvZWVGVDdPNGxhZzJjcUVvLXJyVWVGeWZ3Wng0UmhMQmo4d0VmM1k2cjN1THg3aUxTV3pYU0lBb19PM2t6OGxmSXJHVkFB?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-08T16:30:14+00:00",
-   "found": "2026-12-09T18:42:09.120480+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "outbreak"
-   ],
-   "title_tr": "UNICEF, Kongo'daki salgının kötüleşmesi üzerine Ebola aşısı tedariki arayışında"
-  },
-  {
-   "id": "eb2126154d0348a3",
-   "title": "WHO warns of Ebola flare-up in parts of eastern Congo after fighting",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRmZVRTVyVEtIVTFZVU0wSXREcnNlQjVZUFNyTWNfUUxiOFVmUkhad25vcTFJbVJtT0k4Z1cxSy1VcGgyMWdyQzIwV3lBb01MZXFtVlZCeGNhNGw4Q082NkZmUnkzV0tudk5TYTdURzJsZTNsS25CSEFXZlNPQnpCYkdWcEFQS3lhb21EZFA1UnBjUHgzc3lWYVFaSkFVazBhVHVlUk94ckpzY3ZBZUJqSlpCdlJTNzNkOXFRZFRaQnpuS09tNEFobThzTQ?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-08T13:10:09+00:00",
-   "found": "2026-12-08T19:41:11.624413+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "fighting"
-   ],
-   "title_tr": "DSÖ, çatışmaların ardından Kongo'nun doğu kesimlerinde Ebola'nın yeniden ortaya çıkabileceği konusunda uyarıyor"
-  },
-  {
-   "id": "5b2d41db8e25e5a9",
-   "title": "Moderna's Bundibugyo Ebola vaccine enters trial in DRC",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV0VacGg3Z2ZSYjVyS0p3VENEMUpwcGdmSVNSbDdrQkVlcHpLelpSYWhfbEs1UmhKNzdYQUg3b0dWN3E4NUo2WVFrUVVKZ1NzUUxBRVRfLUhqVDVxZ0dsZExidGtaMWZMamdpQ0IwUTNWMU9OWEloWEhZMlZBRDgycndKNXhOX0thZXRxRGR0bzBxVlYtTVVTZEJZOEw5Y0p3a0QwTXFGOFNpS3NQTjc5QVFjOXBmVFplSHFLdHl5dw?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-08T12:29:06+00:00",
-   "found": "2026-12-08T19:41:11.624680+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola"
-   ],
-   "title_tr": "Moderna'nın Bundibugyo Ebola aşısı Demokratik Kongo Cumhuriyeti'nde denemeye başlıyor"
   }
  ]
 }
