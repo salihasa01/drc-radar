@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-21T21:14:02.976640+00:00",
+ "generated_at": "2026-12-22T02:48:47.612211+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "source": "Reuters",
@@ -45,6 +45,22 @@
  ],
  "items": [
   {
+   "id": "d472a7c01335d279",
+   "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+   "summary": "South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.",
+   "link": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-22T02:17:27+00:00",
+   "found": "2026-12-22T02:48:40.497961+00:00",
+   "priority": "high",
+   "tags": [
+    "fighting",
+    "rebels"
+   ],
+   "title_tr": "Kabila liderliğindeki isyancıların Demokratik Kongo Cumhuriyeti'nde Uvira yakınlarındaki önemli bir şehri ele geçirdiği bildiriliyor",
+   "summary_tr": "Güney Kivu makamları, çatışmaların yeniden başlamasıyla sivillerin Burundi'ye doğru kaçtığı bildirilen ele geçirme olayını reddediyor."
+  },
+  {
    "id": "2418fbab108c8026",
    "title": "RDC: Kinshasa débute sa médiation pour le retour d'exilés politiques et politico-militaires tchadiens",
    "summary": "Le Tchad veut ramener ses exilés au pays. Pour y parvenir, N'Djamena sollicite une nouvelle fois l’entremise de Kinshasa qui avait déjà notamment permis le retour de l’opposant Succès Masra, avant que celui-ci ne soit à nouveau condamné et emprisonné. La République démocratique du Congo (RDC) a engagé une nouvelle mission de facilitation auprès des opposants politiques et des mouvements politico-m",
@@ -58,6 +74,20 @@
    ],
    "title_tr": "KDC: Kinşasa, Çadlı siyasi ve siyasi-askeri sürgünlerin geri dönüşü için arabuluculuk sürecini başlattı",
    "summary_tr": "Çad, sürgündeki vatandaşlarını ülkeye geri getirmek istiyor. Ncamena, bu amaca ulaşmak için bir kez daha Kinşasa'nın arabuluculuğunu talep etmektedir. Kinşasa, daha önce muhalif Succès Masra'nın ülkeye dönmesine olanak sağlamış, ancak Masra daha sonra yeniden mahkûm edilerek hapse atılmıştır. Demokratik Kongo Cumhuriyeti (DKC), siyasi muhalifler ve siyasi-askeri hareketler nezdinde yeni bir arabuluculuk misyonu başlattı."
+  },
+  {
+   "id": "3999ff7abe1cbffa",
+   "title": "Children killed in DRC truck crash",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42YXdKU1dGdjhCVXY4WmFiZEJ5bzR5T0hZRWd5dnNSTVE1R1lZelNfUHkya0R4Mk9MU1JsZG81NUpoZTNISUpQLXVIa29IRmZDSTluVHZldE1iWkl0?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-21T12:10:25+00:00",
+   "found": "2026-12-22T02:48:41.523091+00:00",
+   "priority": "high",
+   "tags": [
+    "killed"
+   ],
+   "title_tr": "DRC'de meydana gelen kamyon kazasında çocuklar hayatını kaybetti"
   },
   {
    "id": "33c5dea73ff0cc9a",
@@ -1131,35 +1161,6 @@
     "outbreak"
    ],
    "title_tr": "Kongo'daki okullar, salgın sırasında çocukları güvende tutmak için Ebola kontrolleri ve farkındalık programları yürütüyor"
-  },
-  {
-   "id": "311cf864c9240928",
-   "title": "Ebola en RDC: malgré sa progression, l'épidémie maîtrisée dans certaines localités",
-   "summary": "En République démocratique du Congo, l’épidémie d’Ebola Bundibugyo continue de se propager. Mais dans certaines zones de santé, celle-ci semble pourtant sous contrôle, selon les derniers chiffres officiels. Le ministère de la Santé affirme que 18 zones de santé (sur les 69 touchées par l’épidémie) n’ont enregistré aucun nouveau cas depuis 42 jours, ce qui signifie que l’épidémie y est maitrisée.",
-   "link": "https://www.rfi.fr/fr/afrique/20261208-ebola-en-rdc-malgr%C3%A9-sa-progression-l-%C3%A9pid%C3%A9mie-ma%C3%AEtris%C3%A9e-dans-certaines-localit%C3%A9s",
-   "source": "RFI (FR)",
-   "published": "2026-12-08T00:42:07+00:00",
-   "found": "2026-12-08T07:01:58.822584+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola"
-   ],
-   "title_tr": "Kongo Demokratik Cumhuriyeti'nde Ebola: Yayılmasına rağmen salgın bazı bölgelerde kontrol altına alındı",
-   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde Bundibugyo Ebola salgını yayılmaya devam ediyor. Ancak son resmi rakamlara göre, bazı sağlık bölgelerinde salgın kontrol altına alınmış gibi görünüyor. Sağlık Bakanlığı, (salgından etkilenen 69 sağlık bölgesinden) 18'inde 42 gündür yeni vaka kaydedilmediğini, yani salgının bu bölgelerde kontrol altına alındığını belirtiyor."
-  },
-  {
-   "id": "bc716cdafb697056",
-   "title": "Australia rules out Ebola in traveller returning from Congo",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRVNlbGY2NEhFWTBhT1VwYnFGUG9TNjhkeTJNTnRyeTNrYUxxTkJ3NzVDa0lmcTZLWGRwUzl2b1pXUGo2NHJPUzU0d0tWOVNOaXJITmFId2FvNjBGcjgwZWVmWENIb0QzUF96clVQVzN5QVF0V0JRc3pQUl9UN3FJaFRxazlGRlhFNEFrRzMyNmxULUJfclVPQnEtZDM3bGJwNWJvLS1ia2toY1V1SDNMbjVPWGlrYkROSDRsakJ6Y1M?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-07T23:42:45+00:00",
-   "found": "2026-12-10T08:04:49.806230+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola"
-   ],
-   "title_tr": "Avustralya, Kongo'dan dönen bir yolcuda Ebola olmadığını açıkladı"
   }
  ]
 }
