@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-23T09:37:14.122148+00:00",
+ "generated_at": "2026-12-23T17:02:32.902466+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -30,7 +30,7 @@
   {
    "source": "Reuters",
    "ok": true,
-   "count": 44
+   "count": 40
   },
   {
    "source": "AP",
@@ -44,6 +44,47 @@
   }
  ],
  "items": [
+  {
+   "id": "0118719942eeffcc",
+   "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+   "summary": "The country recorded its first case in October, linked to a traveller who came to Kenya from the DRC.",
+   "link": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-23T15:52:23+00:00",
+   "found": "2026-12-23T17:02:21.719506+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola"
+   ]
+  },
+  {
+   "id": "d17924bc5dd07580",
+   "title": "Kenya declares end of Ebola outbreak after 42 days without new case",
+   "summary": "Kenya's government declared the country Ebola-free on Wednesday after 42 days without any new infections following the discharge of its last patient. The outbreak started in October after ‌an infected traveller arrived in Kenya from the ⁠Democratic Republic of Congo via Uganda, exposing lapses in border screening systems.",
+   "link": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
+   "source": "France 24",
+   "published": "2026-12-23T13:44:43+00:00",
+   "found": "2026-12-23T17:02:21.814965+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "outbreak"
+   ]
+  },
+  {
+   "id": "64d4cf57c800728f",
+   "title": "Enlèvements, détentions arbitraires, tortures: une plainte déposée en Belgique cible Félix Tshisekedi et son frère",
+   "summary": "Une plainte a été déposée en Belgique contre le président de la RDC, Félix Tshisekedi, et son frère, Jacques Tshisekedi. 30 plaignants au total dénoncent des faits de torture, d'enlèvement et de détention arbitraire, qui seraient survenus dans des locaux secrets de la présidence congolaise. Ce dossier est porté par les avocats Bernard Maingain et Hervé Diakiese, qui mettent en cause le frère du ch",
+   "link": "https://www.rfi.fr/fr/afrique/20261223-enl%C3%A8vements-d%C3%A9tentions-arbitraires-tortures-une-plainte-d%C3%A9pos%C3%A9e-en-belgique-cible-f%C3%A9lix-tshisekedi-et-son-fr%C3%A8re",
+   "source": "RFI (FR)",
+   "published": "2026-12-23T12:03:22+00:00",
+   "found": "2026-12-23T17:02:22.051821+00:00",
+   "priority": "high",
+   "tags": [
+    "enlevement",
+    "securite"
+   ]
+  },
   {
    "id": "d5ec9258b31f7c4c",
    "title": "RDC: des milliers de déplacés fuient les combats à Sange, dans le Sud-Kivu",
@@ -1073,52 +1114,6 @@
     "ebola"
    ],
    "title_tr": "BM Sağlık Başkanı, BM'yi Kongo'daki Ebola salgınıyla mücadele etmek için ateşkes talep etmeye çağırdı"
-  },
-  {
-   "id": "f09a36473612702a",
-   "title": "La lutte contre l’épidémie d’Ebola se poursuit en RD Congo",
-   "summary": "Les précisions de notre correspondante sur place Aurélie Bazzara-Kibangula.",
-   "link": "https://www.france24.com/fr/vid%C3%A9o/20261209-la-lutte-contre-l-%C3%A9pid%C3%A9mie-d-ebola-se-poursuit-en-rd-congo",
-   "source": "France 24 (FR)",
-   "published": "2026-12-09T13:40:36+00:00",
-   "found": "2026-12-09T18:42:08.338033+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola"
-   ],
-   "title_tr": "Demokratik Kongo Cumhuriyeti'nde Ebola salgınıyla mücadele devam ediyor",
-   "summary_tr": "Bölgedeki muhabirimiz Aurélie Bazzara-Kibangula'dan ayrıntılar."
-  },
-  {
-   "id": "22f270d7dd568786",
-   "title": "En RDC, un troisième candidat vaccin contre Ebola entre en phase de test en Ituri",
-   "summary": "En République démocratique du Congo, un troisième vaccin contre Ebola est désormais testé dans le cadre de l'essai clinique Tumaini. Les premiers participants ont reçu, ce lundi 7 décembre, le candidat vaccin développé par le laboratoire américain Moderna, à Bunia, dans la province de l'Ituri.",
-   "link": "https://www.rfi.fr/fr/afrique/20261209-en-rdc-un-troisi%C3%A8me-candidat-vaccin-contre-ebola-entre-en-phase-de-test-en-ituri",
-   "source": "RFI (FR)",
-   "published": "2026-12-09T13:32:56+00:00",
-   "found": "2026-12-09T18:42:08.530875+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola"
-   ],
-   "title_tr": "DRC'de üçüncü bir Ebola aşısı adayı Ituri'de test aşamasına giriyor",
-   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde, Tumaini klinik denemesi kapsamında artık üçüncü bir Ebola aşısı test edilmektedir. İlk katılımcılar, 7 Aralık Pazartesi günü, Ituri eyaletinin Bunia kentinde, Amerikan Moderna laboratuvarı tarafından geliştirilen aşı adayını aldılar."
-  },
-  {
-   "id": "d8a24a631a48a221",
-   "title": "Ebola en RDC : plus d'un mois sans nouveaux cas dans quatre provinces",
-   "summary": "🇨🇩 En RDC, quatre provinces n’ont enregistré aucun nouveau cas d'Ebola depuis plus de 40 jours. Un signe encourageant pour les autorités sanitaires. Mais à l’Est, les violences armées continuent d'entraver la riposte sanitaire.",
-   "link": "https://www.france24.com/fr/vid%C3%A9o/20261209-ebola-en-rdc-plus-d-un-mois-sans-nouveaux-cas-dans-quatre-provinces",
-   "source": "France 24 (FR)",
-   "published": "2026-12-09T11:52:52+00:00",
-   "found": "2026-12-09T18:42:08.340462+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "violences"
-   ],
-   "title_tr": "KDC'de Ebola: Dört ilde bir aydan uzun süredir yeni vaka yok",
-   "summary_tr": "🇨🇩 Demokratik Kongo Cumhuriyeti'nde dört eyalette 40 günden uzun bir süredir yeni bir Ebola vakası kaydedilmemiştir. Bu, sağlık yetkilileri için umut verici bir işaret. Ancak doğuda silahlı şiddet olayları sağlık müdahalesini engellemeye devam ediyor."
   }
  ]
 }
