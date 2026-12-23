@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-23T02:44:20.069323+00:00",
+ "generated_at": "2026-12-23T09:37:14.122148+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -25,12 +25,12 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "source": "Reuters",
    "ok": true,
-   "count": 47
+   "count": 44
   },
   {
    "source": "AP",
@@ -44,6 +44,39 @@
   }
  ],
  "items": [
+  {
+   "id": "d5ec9258b31f7c4c",
+   "title": "RDC: des milliers de déplacés fuient les combats à Sange, dans le Sud-Kivu",
+   "summary": "Depuis l'offensive lancée dimanche 20 décembre par les rebelles du FRN autour de Sange, au nord d'Uvira, des milliers de personnes ont fui leurs villages. Beaucoup dorment à la belle étoile ou dans des écoles et des églises, d'autres traversent la frontière vers le Burundi. Le mouvement citoyen Machozi ya Raiya réclame une aide humanitaire d'urgence et plus de moyens pour l'armée congolaise.",
+   "link": "https://www.rfi.fr/fr/afrique/20261223-rdc-des-milliers-de-d%C3%A9plac%C3%A9s-fuient-les-combats-%C3%A0-sange-dans-le-sud-kivu",
+   "source": "RFI (FR)",
+   "published": "2026-12-23T06:34:17+00:00",
+   "found": "2026-12-23T09:37:06.828956+00:00",
+   "priority": "high",
+   "tags": [
+    "armee",
+    "combats",
+    "deplaces",
+    "offensive"
+   ],
+   "title_tr": "KDC: Binlerce yerinden edilmiş kişi Güney Kivu'daki Sange'de yaşanan çatışmalardan kaçıyor",
+   "summary_tr": "FRN isyancıları tarafından 20 Aralık Pazar günü Uvira'nın kuzeyindeki Sange çevresinde başlatılan saldırıdan bu yana binlerce kişi köylerini terk etti. Birçoğu açık havada ya da okullarda ve kiliselerde uyuyor, diğerleri ise Burundi sınırını geçiyor. Machozi ya Raiya adlı sivil hareketi acil insani yardım ve Kongo ordusuna daha fazla kaynak sağlanması talebinde bulunuyor."
+  },
+  {
+   "id": "3bfe3d11afc28bd6",
+   "title": "Families grieving Ebola deaths in Congo wish for a little Christmas joy",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNHpZMDFqNTJ6dlRZTXRSMXFZM1E5UDB2Wk53S1NHTDBKZm9VUFBoUFk2dnAyTDFXYlE5czZQVFN0bHJwYl85bGd1Sy1ZM1RWM25qclRqd21KQWpVNEFwNmtZLUFqdkk1TzkzRjQxOXJSZDhGeEJTaUpJQ0RaS2RRRUV6QW9pSmZWbTdWYjVIQzhJOUFyZE9CWkVjWlZWb1lpWVpMU3Rqcw?oc=5",
+   "source": "AP",
+   "published": "2026-12-23T04:02:00+00:00",
+   "found": "2026-12-23T09:37:07.632517+00:00",
+   "priority": "high",
+   "tags": [
+    "deaths",
+    "ebola"
+   ],
+   "title_tr": "Kongo'da Ebola ölümlerinden yasa boğulmuş aileler biraz Noel neşesi istiyor"
+  },
   {
    "id": "cc6a788719d6164a",
    "title": "Ebola deaths have tripled in part of eastern Congo following rebel attacks, WHO chief says",
@@ -1086,22 +1119,6 @@
    ],
    "title_tr": "KDC'de Ebola: Dört ilde bir aydan uzun süredir yeni vaka yok",
    "summary_tr": "🇨🇩 Demokratik Kongo Cumhuriyeti'nde dört eyalette 40 günden uzun bir süredir yeni bir Ebola vakası kaydedilmemiştir. Bu, sağlık yetkilileri için umut verici bir işaret. Ancak doğuda silahlı şiddet olayları sağlık müdahalesini engellemeye devam ediyor."
-  },
-  {
-   "id": "72eb4eca8a2fbcbc",
-   "title": "La RDC défend l'avancement du processus de neutralisation des FDLR",
-   "summary": "Un an après la signature de l’accord de Washington entre Kinshasa et Kigali, la RDC affirme accélérer le processus de neutralisation des FDLR, ces rebelles hutus rwandais dont certains sont accusés d’avoir participé au génocide de 1994 au Rwanda.",
-   "link": "https://www.rfi.fr/fr/afrique/20261209-la-rdc-d%C3%A9fend-l-avancement-du-processus-de-neutralisation-des-fdlr",
-   "source": "RFI (FR)",
-   "published": "2026-12-09T03:38:50+00:00",
-   "found": "2026-12-09T04:34:19.000025+00:00",
-   "priority": "normal",
-   "tags": [
-    "fdlr",
-    "rebelles"
-   ],
-   "title_tr": "KDC, FDLR'nin etkisiz hâle getirilmesi sürecinin ilerlemesini savunmaktadır",
-   "summary_tr": "Kinşasa ile Kigali arasında Washington Anlaşması'nın imzalanmasından bir yıl sonra Demokratik Kongo Cumhuriyeti, bazıları 1994'te Ruanda'da yaşanan soykırıma karıştığı iddiasıyla suçlanan Ruandalı Hutu isyancıları olan FDLR'nin etkisiz hale getirilmesi sürecini hızlandırdığını belirtiyor."
   }
  ]
 }
