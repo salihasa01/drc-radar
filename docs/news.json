@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-23T17:02:32.902466+00:00",
+ "generated_at": "2026-12-23T22:03:04.083363+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -25,12 +25,12 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "source": "Reuters",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "source": "AP",
@@ -55,7 +55,9 @@
    "priority": "normal",
    "tags": [
     "ebola"
-   ]
+   ],
+   "title_tr": "Sağlık Bakanlığı: 42 gün boyunca yeni vaka görülmemesi üzerine Kenya resmen Ebola'dan arındırıldı",
+   "summary_tr": "Ülke, ilk vakasını Ekim ayında kaydetmişti ve bu vaka Demokratik Kongo Cumhuriyeti'nden (DKC) Kenya'ya gelen bir yolcuyla bağlantılıydı."
   },
   {
    "id": "d17924bc5dd07580",
@@ -69,7 +71,9 @@
    "tags": [
     "ebola",
     "outbreak"
-   ]
+   ],
+   "title_tr": "Kenya, yeni vaka görülmediği 42 günün ardından Ebola salgınının sona erdiğini ilan etti",
+   "summary_tr": "Kenya hükümeti, son hastasının taburcu edilmesinin ardından 42 gün boyunca yeni bir enfeksiyon görülmemesi üzerine çarşamba günü ülkeyi Ebola'dan arındırılmış ilan etti. Salgın, enfekte bir yolcunun Demokratik Kongo Cumhuriyeti'nden Uganda üzerinden Kenya'ya gelmesiyle Ekim ayında başlamış ve sınır kontrol sistemlerindeki aksaklıkları ortaya çıkarmıştı."
   },
   {
    "id": "64d4cf57c800728f",
@@ -83,7 +87,9 @@
    "tags": [
     "enlevement",
     "securite"
-   ]
+   ],
+   "title_tr": "Kaçırmalar, keyfi gözaltılar, işkenceler: Belçika'da Félix Tshisekedi ve kardeşi aleyhine şikâyet dilekçesi verildi",
+   "summary_tr": "Belçika'da Demokratik Kongo Cumhuriyeti Cumhurbaşkanı Félix Tshisekedi ve kardeşi Jacques Tshisekedi aleyhinde bir şikâyet dilekçesi verildi. Toplam 30 şikâyetçi, Kongo Cumhurbaşkanlığı'nın gizli tesislerinde işkence, kaçırma ve keyfi gözaltı olaylarının yaşandığını iddia ediyor. Bu dava, Cumhurbaşkanı'nın kardeşini suçlayan avukatlar Bernard Maingain ve Hervé Diakiese tarafından açılmıştır."
   },
   {
    "id": "d5ec9258b31f7c4c",
@@ -1100,20 +1106,6 @@
    ],
    "title_tr": "Doğu Demokratik Kongo Cumhuriyeti'nde faaliyet gösteren yabancı askeri yükleniciler kimlerdir?",
    "summary_tr": "BM uzmanları, yabancı yüklenicilerin Kongo kuvvetleriyle birlikte askeri operasyonlara katıldığını belgelemiştir."
-  },
-  {
-   "id": "a0f4c44f1fbf9e44",
-   "title": "UN health chief urges UN to demand a truce to tackle Ebola epidemic in Congo",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb0hkcGRIX19pRWV0eFljOWdCcFFVRWNmR0VxNE1laDFiTWlBdDdhbEUzQldhdG1CNEUzUHZuaTlFWGJaa3JmRVliVUh4V0wzZDU1b0MyMms4R3RFLVVMVU5hRmlLTzZnR0VxMEgzQVZTLV9QRXc3em5OaGRBQVkwSm50dm02eDEyQVZXLWJOdlNFYUdqR2lyQXBpaGE?oc=5",
-   "source": "AP",
-   "published": "2026-12-09T20:23:00+00:00",
-   "found": "2026-12-10T08:04:50.352994+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola"
-   ],
-   "title_tr": "BM Sağlık Başkanı, BM'yi Kongo'daki Ebola salgınıyla mücadele etmek için ateşkes talep etmeye çağırdı"
   }
  ]
 }
