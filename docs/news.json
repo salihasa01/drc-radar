@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-24T17:03:27.654183+00:00",
+ "generated_at": "2026-12-24T22:07:12.711795+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "source": "Reuters",
@@ -44,6 +44,64 @@
   }
  ],
  "items": [
+  {
+   "id": "f8f29236e8599403",
+   "title": "RDC: à Kinshasa, des inondations meurtrières font plus d'une centaine de morts",
+   "summary": "En République démocratique du Congo, plus d'une centaine de personnes sont mortes et 12 sont portées disparues, après plusieurs jours de pluies diluviennes. La nuit du mercredi 23 au jeudi 24 décembre a été la plus meurtrière, avec 81 morts, selon un rapport de la Division provinciale de la santé. Ces chiffres encore provisoires ont été annoncés jeudi 24 décembre dans la soirée, par le gouverneur ",
+   "link": "https://www.rfi.fr/fr/afrique/20261224-rdc-%C3%A0-kinshasa-des-inondations-meurtri%C3%A8res-font-plus-d-une-centaine-de-morts",
+   "source": "RFI (FR)",
+   "published": "2026-12-24T21:48:27+00:00",
+   "found": "2026-12-24T22:07:03.815262+00:00",
+   "priority": "high",
+   "tags": [
+    "morts"
+   ],
+   "title_tr": "DRC: Kinşasa'da meydana gelen ölümcül sel felaketinde yüzün üzerinde kişi hayatını kaybetti",
+   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde birkaç gün süren şiddetli yağışların ardından yüzün üzerinde kişi hayatını kaybetti ve 12 kişi kayıp. İl Sağlık Müdürlüğü'nün raporuna göre, 23 Aralık Çarşamba'yı 24 Aralık Perşembe'ye bağlayan gece 81 kişiyle en ölümcül gece oldu. Hâlâ geçici olan bu rakamlar, 24 Aralık Perşembe akşamı vali tarafından açıklandı."
+  },
+  {
+   "id": "30dfc0ed486509dc",
+   "title": "Floods kill 115 in Congo's capital this week, health ministry report shows",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1docGdVS0pPU3VRamM0SFRWUmxVMzVMVTF2RG9QV2tSNUQ3aTN2NnQwSnJNRXNNSVoyLTRCOEFaSEdmSjdzbDZoRElxRVlBdjIxVlpwVlc0ZWxvbDNYLVNuMHN2LXc3MXU3SzZDamRGY19SYVhtNzlRV3QtdFZfaV95UTQxSkFwOExWOTNTWGRQclNLdzE5TGY0LTVmc1piZ2JnbGlZLWxqSXhSWDVvN0l3YWszSGh3VHc?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-24T19:08:53+00:00",
+   "found": "2026-12-24T22:07:04.309400+00:00",
+   "priority": "normal",
+   "tags": [
+    "kill"
+   ],
+   "title_tr": "Sağlık Bakanlığı'nın raporuna göre bu hafta Kongo'nun başkentinde seller nedeniyle 115 kişi hayatını kaybetti"
+  },
+  {
+   "id": "22acf357ad43a44f",
+   "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
+   "source": "AP",
+   "published": "2026-12-24T18:47:00+00:00",
+   "found": "2026-12-24T22:07:05.098905+00:00",
+   "priority": "high",
+   "tags": [
+    "killed"
+   ],
+   "title_tr": "Kongo'nun başkenti Kinşasa'da günlerdir süren selde en az 115 kişi hayatını kaybetti"
+  },
+  {
+   "id": "82c49ddaa24f4619",
+   "title": "Ebola cases in rebel-held Congo exceed official figures, documents show",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMUdxVjlXNHBqZ3hsWFJSV21WbW9pZVdJWGdyMTV1UVFGa3pxQkFnRGk5dklvZWZpWDdCZGNPSHNKSGJQNDRUSVg4UHhwQ3hWZHo0Nl9Wc0hFbTlwV0dJY0szWHNOblBJNHBDUzhHcXl5eWxVRWhHWG5HWmotSDBWVG1aN1BzdWVGRWRIblhPZDJLcHpqbEkxZVZ6QzQ3QXlsemZQQi0wRG1UT0t3N3ctQ0lkSC11SFpkUTdtand5dmN2SWJsbzZGMVg0SEhsLTlhbkF5dXB3?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-24T16:09:43+00:00",
+   "found": "2026-12-24T22:07:04.309287+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "rebel"
+   ],
+   "title_tr": "Belgeler, isyancıların kontrolündeki Kongo'da Ebola vakalarının resmi rakamları aştığını gösteriyor"
+  },
   {
    "id": "5fac697e0fca71f3",
    "title": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
