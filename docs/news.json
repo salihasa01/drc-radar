@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-24T09:53:19.549356+00:00",
+ "generated_at": "2026-12-24T17:03:27.654183+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 32
+   "count": 34
   },
   {
    "source": "Al Jazeera",
@@ -30,7 +30,7 @@
   {
    "source": "Reuters",
    "ok": true,
-   "count": 42
+   "count": 100
   },
   {
    "source": "AP",
@@ -44,6 +44,22 @@
   }
  ],
  "items": [
+  {
+   "id": "5fac697e0fca71f3",
+   "title": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+   "summary": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-24T14:19:26+00:00",
+   "found": "2026-12-24T17:03:23.572376+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "fighting"
+   ],
+   "title_tr": "Africa CDC, 'KDC savaşı nedeniyle Ebola'nın kontrol altına alınması zor' diyor",
+   "summary_tr": "Africa CDC, 'KDC savaşı nedeniyle Ebola'nın kontrol altına alınması zor' diyor"
+  },
   {
    "id": "cc2057667cead977",
    "title": "Burundi: des experts de l’ONU se «préoccupent» de l’arrestation de réfugiés banyamulenge fuyant l’est de la RDC",
@@ -1022,41 +1038,6 @@
     "insecurity"
    ],
    "title_tr": "Güvenlik sorunu müdahaleyi engellerken Kongo'daki Ebola vakaları 13.000'i aştı"
-  },
-  {
-   "id": "6c0beda14dce6e57",
-   "title": "Kabila's rebels ask Burundi to stay out of DR Congo conflict",
-   "summary": "Burundian troops are currently deployed in DR Congo under a bilateral security agreement and are fighting FRN forces.",
-   "link": "https://www.bbc.co.uk/news/articles/cm9w92pgq2d7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "published": "2026-12-10T14:45:00+00:00",
-   "found": "2026-12-11T01:49:45.516416+00:00",
-   "priority": "normal",
-   "tags": [
-    "fighting",
-    "rebels",
-    "security",
-    "troops"
-   ],
-   "title_tr": "Kabila'nın isyancıları Burundi'den Demokratik Kongo Cumhuriyeti çatışmasına karışmamasını istedi",
-   "summary_tr": "Burundi askerleri şu anda ikili bir güvenlik anlaşması kapsamında Demokratik Kongo Cumhuriyeti'nde konuşlu olup FRN kuvvetleriyle çatışmaktadır."
-  },
-  {
-   "id": "6daf13517fc4280f",
-   "title": "À l'ONU, les États-Unis haussent le ton contre la RDC et le Rwanda",
-   "summary": "Washington a exigé mercredi 9 septembre devant le Conseil de sécurité des Nations unies le retrait immédiat des forces rwandaises du territoire congolais, tout en demandant aux autorités congolaises de mettre fin aux frappes de drones et aux violations du cessez-le-feu. Les Américains menacent également de nouvelles sanctions contre ceux qui entravent le processus de paix.",
-   "link": "https://www.rfi.fr/fr/afrique/20261210-%C3%A0-l-onu-les-%C3%A9tats-unis-haussent-le-ton-contre-la-rdc-et-le-rwanda",
-   "source": "RFI (FR)",
-   "published": "2026-12-10T14:44:35+00:00",
-   "found": "2026-12-11T01:49:46.115172+00:00",
-   "priority": "normal",
-   "tags": [
-    "cessez-le-feu",
-    "sanctions",
-    "securite"
-   ],
-   "title_tr": "Birleşmiş Milletler'de ABD, Demokratik Kongo Cumhuriyeti ve Ruanda'ya karşı sesini yükseltiyor",
-   "summary_tr": "Washington, 9 Eylül Çarşamba günü Birleşmiş Milletler Güvenlik Konseyi'nde Ruanda kuvvetlerinin Kongo topraklarından derhâl çekilmesini talep ederken, Kongo makamlarından da drone saldırılarına ve ateşkes ihlallerine son vermelerini istedi. Amerikalılar ayrıca barış sürecini engelleyenlere karşı yeni yaptırımlar uygulamakla tehdit ediyor."
   }
  ]
 }
