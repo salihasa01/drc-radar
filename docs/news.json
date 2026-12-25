@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-25T09:55:54.478468+00:00",
+ "generated_at": "2026-12-25T17:06:28.650146+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "source": "Reuters",
@@ -34,8 +34,8 @@
   },
   {
    "source": "AP",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,115 @@
   }
  ],
  "items": [
+  {
+   "id": "f288a49aa8ebc9f7",
+   "title": "RD Congo : un Père Noël redonne le sourire aux enfants de Goma malgré la guerre",
+   "summary": "🇨🇩 À Goma, dans l’Est de la RDC, les habitants célèbrent Noël malgré la guerre. Le Père Noël redonne le sourire aux enfants dans cette ville contrôlée par les rebelles du M23 depuis janvier 2025.",
+   "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-rd-congo-un-p%C3%A8re-no%C3%ABl-redonne-le-sourire-aux-enfants-de-goma-malgr%C3%A9-la-guerre",
+   "source": "France 24 (FR)",
+   "published": "2026-12-25T14:48:43+00:00",
+   "found": "2026-12-25T17:06:04.754449+00:00",
+   "priority": "normal",
+   "tags": [
+    "guerre",
+    "m23",
+    "rebelles"
+   ],
+   "title_tr": "Demokratik Kongo Cumhuriyeti: Bir Noel Baba, savaşın gölgesinde Goma'daki çocukların yüzünü güldürüyor",
+   "summary_tr": "🇨🇩 Demokratik Kongo Cumhuriyeti'nin doğusundaki Goma'da halk, savaş koşullarına rağmen Noel'i kutluyor. Noel Baba, Ocak 2025'ten bu yana M23 isyancıları tarafından kontrol edilen bu şehirdeki çocukların yüzünü yeniden güldürüyor."
+  },
+  {
+   "id": "c55a072645074f50",
+   "title": "Ndjili River overflows banks, causing landslides",
+   "summary": "At least 115 people have been killed by severe flooding in the Democratic Republic of Congo’s capital, Kinshasa, this week, according to authorities. Torrential rain began on Monday and continued into Thursday, triggering landslides and overwhelming the city’s already inadequate drainage systems, clogged waterways and poor infrastructure. Jack Pownall reports.",
+   "link": "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides",
+   "source": "France 24",
+   "published": "2026-12-25T13:54:41+00:00",
+   "found": "2026-12-25T17:06:04.672837+00:00",
+   "priority": "high",
+   "tags": [
+    "killed"
+   ],
+   "title_tr": "Ndjili Nehri taşarak heyelanlara neden oluyor",
+   "summary_tr": "Yetkililere göre bu hafta Demokratik Kongo Cumhuriyeti'nin başkenti Kinşasa'da meydana gelen şiddetli selde en az 115 kişi hayatını kaybetti. Pazartesi günü başlayan ve perşembeye kadar devam eden şiddetli yağmur, heyelanlara neden oldu ve şehrin zaten yetersiz olan drenaj sistemlerini, tıkanmış su yollarını ve kötü altyapısını aşırı yükledi. Jack Pownall'ın haberi."
+  },
+  {
+   "id": "88114eb8f466997d",
+   "title": "Au moins 115 morts suite à des pluies et inondations en RD Congo",
+   "summary": "Au moins 115 personnes sont mortes et 12 portées disparues après les pluies diluviennes qui ont frappé la capitale congolaise Kinshasa ces derniers jours. Récit de David Gilberg.",
+   "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-au-moins-115-morts-suite-%C3%A0-des-pluies-et-inondations-en-rd-congo",
+   "source": "France 24 (FR)",
+   "published": "2026-12-25T13:32:39+00:00",
+   "found": "2026-12-25T17:06:04.755005+00:00",
+   "priority": "high",
+   "tags": [
+    "morts"
+   ],
+   "title_tr": "Demokratik Kongo Cumhuriyeti'nde yağmur ve seller nedeniyle en az 115 kişi hayatını kaybetti",
+   "summary_tr": "Son günlerde Kongo'nun başkenti Kinşasa'yı vuran şiddetli yağmurların ardından en az 115 kişi hayatını kaybetti ve 12 kişi kayboldu. David Gilberg'in haberi."
+  },
+  {
+   "id": "9ae83cda3a534619",
+   "title": "Santa visits war-torn Goma, DRC",
+   "summary": "Meanwhile, in conflict-ravaged eastern Democratic Republic of the Congo, residents of Goma were treated to some Christmas cheer as Santa Claus made a special visit to the city to distribute gifts. Laurent Berstecher reports.",
+   "link": "https://www.france24.com/en/santa-visits-war-torn-goma-drc",
+   "source": "France 24",
+   "published": "2026-12-25T11:37:59+00:00",
+   "found": "2026-12-25T17:06:04.673405+00:00",
+   "priority": "normal",
+   "tags": [
+    "war"
+   ],
+   "title_tr": "Noel Baba savaşın pençesindeki Goma'yı (Kongo Demokratik Cumhuriyeti) ziyaret ediyor",
+   "summary_tr": "Bu arada, çatışmaların harap ettiği Demokratik Kongo Cumhuriyeti'nin doğusunda, Goma sakinleri Noel Baba'nın hediyeleri dağıtmak üzere şehre özel bir ziyaret gerçekleştirmesiyle biraz Noel neşesi yaşadı. Laurent Berstecher'in haberi."
+  },
+  {
+   "id": "8ee123de2021d69a",
+   "title": "Le Père Noël à Goma pour faire oublier la guerre aux enfants... et aux adultes",
+   "summary": "Malgré la guerre, les habitants de Goma célèbrent Noël. Dans cette ville à l’Est de la RD Congo, contrôlée par les rebelles du M23 depuis janvier 2025, le Père Noël a pu redonner le sourire aux enfants. Récit de Carolyn Lamboley.",
+   "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-p%C3%A8re-no%C3%ABl-%C3%A0-goma-pour-faire-oublier-la-guerre-aux-enfants-et-aux-adultes",
+   "source": "France 24 (FR)",
+   "published": "2026-12-25T11:23:54+00:00",
+   "found": "2026-12-25T17:06:04.756661+00:00",
+   "priority": "normal",
+   "tags": [
+    "guerre",
+    "m23",
+    "rebelles"
+   ],
+   "title_tr": "Noel Baba, çocukların... ve yetişkinlerin savaşları unutmasını sağlamak için Goma'da",
+   "summary_tr": "Savaşa rağmen Goma halkı Noel'i kutluyor. Demokratik Kongo Cumhuriyeti'nin doğusunda yer alan ve Ocak 2025'ten bu yana M23 isyancıları tarafından kontrol edilen bu şehirde Noel Baba, çocukların yüzünü yeniden güldürebildi. Carolyn Lamboley'in anlatımıyla."
+  },
+  {
+   "id": "0b0396f0dd59bcd7",
+   "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+   "summary": "Days of flooding in Kinshasa have killed at least 115 people, authorities said on Thursday. The floods, which began on Monday and were caused by heavy rain, have affected at least 5,600 households and left 12 people missing, according to a provincial health report.",
+   "link": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
+   "source": "France 24",
+   "published": "2026-12-25T10:38:01+00:00",
+   "found": "2026-12-25T17:06:04.674132+00:00",
+   "priority": "high",
+   "tags": [
+    "killed"
+   ],
+   "title_tr": "Demokratik Kongo Cumhuriyeti'nde (DKC) Kinşasa'da günlerdir süren selde en az 115 kişi hayatını kaybetti",
+   "summary_tr": "Yetkililer perşembe günü yaptıkları açıklamada, Kinşasa'da günlerdir süren sel felaketinde en az 115 kişinin hayatını kaybettiğini bildirdi. İl sağlık raporuna göre pazartesi günü başlayan ve şiddetli yağışların neden olduğu seller en az 5.600 haneyi etkiledi ve 12 kişi kayboldu."
+  },
+  {
+   "id": "71bf96c5155b1c01",
+   "title": "RD Congo : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
+   "summary": "Les pluies torrentielles qui se sont abattues sur Kinshasa depuis lundi ont fait au moins 115 morts et 12 disparus. Des inondations et effondrements meurtriers, aggravés par l'absence d'entretien des caniveaux, le déficit d'infrastructures et l'urbanisation anarchique de la capitale de la RD Congo.",
+   "link": "https://www.france24.com/fr/afrique/20261225-rd-congo-au-moins-115-morts-12-disparus-apr%C3%A8s-pluies-diluviennes-kinshasa-rechauffement-climatique",
+   "source": "France 24 (FR)",
+   "published": "2026-12-25T10:06:10+00:00",
+   "found": "2026-12-25T17:06:04.761509+00:00",
+   "priority": "high",
+   "tags": [
+    "morts"
+   ],
+   "title_tr": "Demokratik Kongo Cumhuriyeti: Kinşasa'da şiddetli yağışlar sonucu en az 115 kişi öldü, 12 kişi kayboldu",
+   "summary_tr": "Pazartesi gününden bu yana Kinşasa'yı etkisi altına alan şiddetli yağmurlar en az 115 kişinin ölümüne ve 12 kişinin kaybolmasına neden oldu. Kanalizasyonların bakımının yapılmaması, altyapı eksikliği ve Demokratik Kongo Cumhuriyeti'nin başkentinde plansız kentleşme nedeniyle şiddetlenen ölümcül sel ve toprak kaymaları meydana geldi."
+  },
   {
    "id": "1c4d176ff298cce2",
    "title": "Ebola vaincu au Kenya, accord entre le FMI et Dakar, la Monusco prolongée d'un an : l'hebdo Afrique",
@@ -1061,68 +1170,6 @@
     "outbreak"
    ],
    "title_tr": "Yardım kuruluşları, Demokratik Kongo Cumhuriyeti'nin Mongbwalu kentinde Ebola salgınını kontrol altına alma çabalarını yoğunlaştırıyor"
-  },
-  {
-   "id": "ced0d7b8c4aaf671",
-   "title": "Gavi pledges $50 million more for Ebola in Congo as it reverses vaccine funding cuts",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWmNGQnlDaHRDUlN1ck04Mm5MUGNsbndIdmlIeVZ1NGRWa25jODlDcnZUemx0algzT214YjZ1V0stcVg0U2hsOGpFcEl1MDVmX2pJNkJkZ3k5SUxCUzdVRGswVm45V1kwNWhIUDc1NzZ2eDZOSXRucW44MEhVVG5wajJKMk5sakVhU21rcnhaTmhxWmdQRmlmcW5WQmxWWmVoWGdiVGRUR2NFU3E0RndLTTI3ZDIzaktiRWU3S1d4Y1EtRVVzcFU5VlJUaXRrNDFGeXBrSE52aEc5dFdQc0E?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-11T15:33:36+00:00",
-   "found": "2026-12-11T17:41:38.784317+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola"
-   ],
-   "title_tr": "Gavi, aşı finansmanındaki kesintileri geri alırken Kongo'daki Ebola için 50 milyon dolar daha taahhüt etti"
-  },
-  {
-   "id": "e311211d02565833",
-   "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
-   "summary": "Escalating violence and lack of vaccine for Bundibugyo strain are hampering efforts to control the spread.",
-   "link": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-11T15:02:33+00:00",
-   "found": "2026-12-11T17:41:37.769831+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "insecurity",
-    "violence"
-   ],
-   "title_tr": "Güvenliksizliğin etkilenen bölgeleri kasıp kavurduğu Demokratik Kongo Cumhuriyeti'nde Ebola vakaları 13.000'i aştı",
-   "summary_tr": "Artan şiddet ve Bundibugyo suşuna yönelik aşı eksikliği, hastalığın yayılmasını kontrol etme çabalarını engellemektedir."
-  },
-  {
-   "id": "0eea465967c1ab60",
-   "title": "Ebola : l’espoir des candidats-vaccins en RDC",
-   "summary": "En République démocratique du Congo, alors que l'épidémie d'Ebola ne montre pas de signes de ralentissement, l’OMS lance un appel au cessez-le-feu de six mois dans le sud du pays pour permettre aux équipes sanitaires de s'organiser. Cette demande intervient alors qu'un espoir se dessine au sujet de la vaccination.",
-   "link": "https://www.france24.com/fr/vid%C3%A9o/20261211-ebola-l-espoir-des-candidats-vaccins-en-rdc",
-   "source": "France 24 (FR)",
-   "published": "2026-12-11T14:19:30+00:00",
-   "found": "2026-12-12T09:12:01.983981+00:00",
-   "priority": "normal",
-   "tags": [
-    "cessez-le-feu",
-    "ebola"
-   ],
-   "title_tr": "Ebola: Demokratik Kongo Cumhuriyeti'nde (DKC) aşı adaylarına dair umutlar",
-   "summary_tr": "Ebola salgınının yavaşlama belirtisi göstermediği Demokratik Kongo Cumhuriyeti'nde DSÖ, sağlık ekiplerinin organize olabilmesi için ülkenin güneyinde altı aylık bir ateşkes çağrısında bulunuyor. Bu talep, aşılama konusunda bir umut belirirken geliyor."
-  },
-  {
-   "id": "0fafed6ecf7ad1ad",
-   "title": "Ebola outbreak in Congo tops 13,000 confirmed cases",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWY0YzVUWnZDUTlrM3R2QVAyZU8xaUp0c0ZqYWNkWUVhT24wSE1RQlJncHJwaEtRSEVpMUZFRmU4NXBLa1VKOVktY0dHWFNhVjZjYTZ3X3IxQnd5VWI2YTE4UkhkcjFEaHhMa0xiMDBYQ0RyTTRrbFFaRWo0bk5aOTFMTWFHbld1QUdTVWFsdFZjcURINUE?oc=5",
-   "source": "AP",
-   "published": "2026-12-11T12:46:00+00:00",
-   "found": "2026-12-11T17:41:39.482955+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "outbreak"
-   ],
-   "title_tr": "Kongo'daki Ebola salgınında doğrulanmış vaka sayısı 13 bini aştı"
   }
  ]
 }
