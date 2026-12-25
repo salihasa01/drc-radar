@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-25T17:06:28.650146+00:00",
+ "generated_at": "2026-12-25T22:03:20.795627+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 25
+   "count": 23
   },
   {
    "source": "Reuters",
@@ -34,8 +34,8 @@
   },
   {
    "source": "AP",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 100
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,36 @@
   }
  ],
  "items": [
+  {
+   "id": "87f814e9dcba2a7d",
+   "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+   "summary": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T20:51:52+00:00",
+   "found": "2026-12-25T22:03:13.208692+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola"
+   ],
+   "title_tr": "Noel hediyeleri Demokratik Kongo Cumhuriyeti'ndeki Ebola'lı çocuklara neşe getiriyor",
+   "summary_tr": "Noel hediyeleri, Demokratik Kongo Cumhuriyeti'nin doğusunda Ebola tedavisi gören çocuklara neşe getirdi."
+  },
+  {
+   "id": "bfb7c47efb10d5c4",
+   "title": "Inondations meurtrières à Kinshasa: «La RDC est aussi un pays victime du changement climatique»",
+   "summary": "Kinshasa est endeuillée en ces fêtes de fin d'année. Au moins 115 personnes sont mortes dans les inondations provoquées par les pluies diluviennes des derniers jours, et 12 personnes sont toujours portées disparues. En cause : les infrastructures de la capitale congolaise – en proie à une explosion démographique – jugées largement insuffisantes. Mais il faut aussi relever la responsabilité des pay",
+   "link": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261225-inondations-meurtri%C3%A8res-%C3%A0-kinshasa-la-rdc-est-aussi-un-pays-victime-du-changement-climatique",
+   "source": "RFI (FR)",
+   "published": "2026-12-25T16:01:27+00:00",
+   "found": "2026-12-25T22:03:13.471347+00:00",
+   "priority": "high",
+   "tags": [
+    "explosion"
+   ],
+   "title_tr": "Kinşasa'da ölümcül sel felaketi: \"KDC de iklim değişikliğinin kurbanı olan bir ülke\"",
+   "summary_tr": "Kinşasa, yıl sonu tatillerinde yas tutuyor. Son günlerdeki şiddetli yağışların neden olduğu sel felaketinde en az 115 kişi hayatını kaybetti ve 12 kişi hâlâ kayıp. Bunun nedeni, nüfus patlaması yaşayan Kongo başkentinin altyapısının büyük ölçüde yetersiz görülmesidir. Ancak ülkelerin sorumluluğunun da altını çizmek gerekir."
+  },
   {
    "id": "f288a49aa8ebc9f7",
    "title": "RD Congo : un Père Noël redonne le sourire aux enfants de Goma malgré la guerre",
@@ -1155,21 +1185,6 @@
    ],
    "title_tr": "OCHA'ya göre Doğu Demokratik Kongo Cumhuriyeti'nde (DCC) son çatışmalar 150.000 kişiyi yerinden etti",
    "summary_tr": "Demokratik Kongo Cumhuriyeti'nin doğusunda, Güney Kivu'daki Ruzizi Ovası'nda insani durum kötüleşmeye devam ediyor. Silahlı çatışmaların yoğunlaşması nedeniyle 20 Kasım'dan bu yana en az 156.000 kişi, yani 26.000'den fazla hane halkı yerinden edilmiştir. Bugün, 10 Aralık'ta yayımlanan bir raporda, Birleşmiş Milletler İnsani İşler Koordinasyon Ofisi"
-  },
-  {
-   "id": "93fa9b29075edec1",
-   "title": "Aid agencies intensify efforts to contain Ebola outbreak in Mongbwalu, DR Congo",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd05QWEJXSXFySUw5di1xbDRsY0pjZ1NvTjZVdFBRVEV6NkQxNkk4SnhxbG1ZOXNXZFRSY2tlcWJjRy1WWEx4ZEFXN3Y0VUUtZ1dUU2U3SFhFWlBFWlF6VDFtckxiU21Nb3hDV1BHUWJMX3A4bDZwZGdjYV83aTltQlI4SlNxUmNIQ1Zlc2pIZ1VXUTJnVEMzQm5sY2N4Zw?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-11T18:40:00+00:00",
-   "found": "2026-12-13T01:24:53.191790+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "outbreak"
-   ],
-   "title_tr": "Yardım kuruluşları, Demokratik Kongo Cumhuriyeti'nin Mongbwalu kentinde Ebola salgınını kontrol altına alma çabalarını yoğunlaştırıyor"
   }
  ]
 }
