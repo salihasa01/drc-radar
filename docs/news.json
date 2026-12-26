@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-25T22:03:20.795627+00:00",
+ "generated_at": "2026-12-26T02:31:23.190396+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "source": "Al Jazeera",
@@ -34,8 +34,8 @@
   },
   {
    "source": "AP",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,21 @@
   }
  ],
  "items": [
+  {
+   "id": "24770aa297d1b1ef",
+   "title": "«Tout est détruit ici»: en RDC, les habitants de Kinshasa sous le choc après les inondations meurtrières",
+   "summary": "À Kinshasa, les inondations qui frappent la ville depuis mercredi 23 décembre ont pris des proportions dramatiques. Les pluies diluviennes qui se sont abattues sur la capitale congolaise ont fait au moins 115 morts et 12 disparus, selon le bilan provisoire communiqué par le gouvernement. Les recherches se poursuivent, alors que les autorités redoutent de nouvelles inondations. Sur place, les habit",
+   "link": "https://www.rfi.fr/fr/afrique/20261226-tout-est-d%C3%A9truit-ici-en-rdc-les-habitants-de-kinshasa-sous-le-choc-apr%C3%A8s-les-inondations-meurtri%C3%A8res",
+   "source": "RFI (FR)",
+   "published": "2026-12-26T01:09:24+00:00",
+   "found": "2026-12-26T02:31:17.959719+00:00",
+   "priority": "high",
+   "tags": [
+    "morts"
+   ],
+   "title_tr": "\"Burada her şey yok oldu\": Demokratik Kongo Cumhuriyeti'nde Kinşasa sakinleri ölümcül sel felaketinin ardından şokta",
+   "summary_tr": "Kinşasa'da 23 Aralık Çarşamba gününden bu yana şehri vuran seller dramatik boyutlara ulaştı. Hükûmet tarafından açıklanan geçici bilançoya göre, Kongo başkentine yağan şiddetli yağmurlar en az 115 kişinin ölümüne ve 12 kişinin kaybolmasına neden oldu. Yetkililer yeni sellerden korkarken arama çalışmaları devam ediyor. Olay yerinde, sakinler"
+  },
   {
    "id": "87f814e9dcba2a7d",
    "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
