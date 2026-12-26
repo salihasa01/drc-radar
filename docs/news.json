@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-26T02:31:23.190396+00:00",
+ "generated_at": "2026-12-26T09:28:09.702317+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "source": "Reuters",
@@ -34,8 +34,8 @@
   },
   {
    "source": "AP",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 100
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,21 @@
   }
  ],
  "items": [
+  {
+   "id": "e33d8f16b025dc1e",
+   "title": "Families in DR Congo grieve over Christmas after deadly floods",
+   "summary": "Families in Kinshasa spent Christmas Day mourning loved ones killed in floods triggered by torrential rains.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-26T02:48:15+00:00",
+   "found": "2026-12-26T09:28:03.641191+00:00",
+   "priority": "high",
+   "tags": [
+    "killed"
+   ],
+   "title_tr": "Demokratik Kongo Cumhuriyeti'ndeki aileler ölümcül sellerin ardından Noel'de yas tutuyor",
+   "summary_tr": "Kinşasa'daki aileler, şiddetli yağmurların tetiklediği sellerde hayatını kaybeden sevdiklerini anarak Noel Günü'nü geçirdi."
+  },
   {
    "id": "24770aa297d1b1ef",
    "title": "«Tout est détruit ici»: en RDC, les habitants de Kinshasa sous le choc après les inondations meurtrières",
@@ -1168,38 +1183,6 @@
     "clashes"
    ],
    "title_tr": "Silahlı çatışmalar, MSF'in Kongo'daki yerinden edilmiş kişiler kampındaki faaliyetlerini aksatıyor"
-  },
-  {
-   "id": "45e1858718c1a72f",
-   "title": "Épidémie d'Ebola en RDC: faire face à la méfiance des communautés locales",
-   "summary": "Epidémie d’Ebola en RDC : le nombre de cas dépasse désormais les 13 000 dont plus de 6 495 décès. En début de semaine, l'Organisation mondiale de la santé (OMS) a averti que l'escalade de la violence rendait « presque impossible » la lutte contre l'épidémie. L’OMS a répertorié 119 attaques contre des équipes de santé depuis le début de l’année. Attaques des groupes armés, mais également incidents ",
-   "link": "https://www.rfi.fr/fr/afrique/20261212-%C3%A9pid%C3%A9mie-d-ebola-en-rdc-faire-face-%C3%A0-la-m%C3%A9fiance-des-communaut%C3%A9s-locales",
-   "source": "RFI (FR)",
-   "published": "2026-12-12T07:07:37+00:00",
-   "found": "2026-12-12T09:12:02.212717+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "violence"
-   ],
-   "title_tr": "Kongo Demokratik Cumhuriyeti'ndeki Ebola salgını: Yerel toplulukların güvensizliğiyle başa çıkmak",
-   "summary_tr": "KDC'deki Ebola salgını: Vaka sayısı artık 13.000'i aştı ve 6.495'ten fazla ölüm gerçekleşti. Hafta başında Dünya Sağlık Örgütü (DSÖ), şiddetin tırmanmasının salgınla mücadeleyi \"neredeyse imkansız\" hale getirdiği uyarısında bulundu. DSÖ, yılın başından bu yana sağlık ekiplerine yönelik 119 saldırı kaydetti. Silahlı grupların saldırıları, ancak aynı zamanda"
-  },
-  {
-   "id": "d0048c0db05bfc39",
-   "title": "Est de la RDC: les combats récents ont déplacé 150 000 personnes, selon Ocha",
-   "summary": "Dans l’est de la République démocratique du Congo, la situation humanitaire continue de se dégrader dans la plaine de la Ruzizi, au Sud-Kivu. Au moins 156 000 personnes, soit plus de 26 000 ménages, ont été déplacées depuis le 20 novembre en raison de l’intensification des affrontements armés. Dans un rapport publié ce 10 décembre, le Bureau de la coordination des affaires humanitaires des Nations",
-   "link": "https://www.rfi.fr/fr/afrique/20261212-est-de-la-rdc-les-combats-r%C3%A9cents-ont-d%C3%A9plac%C3%A9-150-000-personnes-selon-ocha",
-   "source": "RFI (FR)",
-   "published": "2026-12-12T04:09:03+00:00",
-   "found": "2026-12-12T09:12:02.216649+00:00",
-   "priority": "normal",
-   "tags": [
-    "affrontements",
-    "combats"
-   ],
-   "title_tr": "OCHA'ya göre Doğu Demokratik Kongo Cumhuriyeti'nde (DCC) son çatışmalar 150.000 kişiyi yerinden etti",
-   "summary_tr": "Demokratik Kongo Cumhuriyeti'nin doğusunda, Güney Kivu'daki Ruzizi Ovası'nda insani durum kötüleşmeye devam ediyor. Silahlı çatışmaların yoğunlaşması nedeniyle 20 Kasım'dan bu yana en az 156.000 kişi, yani 26.000'den fazla hane halkı yerinden edilmiştir. Bugün, 10 Aralık'ta yayımlanan bir raporda, Birleşmiş Milletler İnsani İşler Koordinasyon Ofisi"
   }
  ]
 }
