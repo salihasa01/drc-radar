@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-26T19:56:35.547765+00:00",
+ "generated_at": "2026-12-26T23:27:28.811477+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 24
+   "count": 22
   },
   {
    "source": "Reuters",
@@ -44,6 +44,37 @@
   }
  ],
  "items": [
+  {
+   "id": "936d809ecd9ef5ed",
+   "title": "RDC: à Kinshasa, la solidarité s'organise entre habitants après les inondations meurtrières",
+   "summary": "En République démocratique du Congo (RDC), les pluies diluviennes qui se sont abattues cette semaine sur Kinshasa ont provoqué des débordements de rivières et des effondrements de maisons, principalement dans l'ouest de la capitale. Alors que le gouvernement a annoncé des mesures de relogement et des travaux d'urgence, les habitants s'organisent pour venir en aide aux familles sinistrées. Le derni",
+   "link": "https://www.rfi.fr/fr/afrique/20261226-rdc-%C3%A0-kinshasa-la-solidarit%C3%A9-s-organise-entre-habitants-apr%C3%A8s-les-inondations-meurtri%C3%A8res",
+   "source": "RFI (FR)",
+   "published": "2026-12-26T22:41:35+00:00",
+   "found": "2026-12-26T23:27:20.584923+00:00",
+   "priority": "high",
+   "tags": [
+    "morts"
+   ],
+   "title_tr": "DRC: Kinşasa'da ölümcül sel felaketinin ardından halk arasında dayanışma örgütleniyor",
+   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde (DKC), bu hafta Kinşasa'yı vuran şiddetli yağmurlar, özellikle başkentin batı kesiminde nehirlerin taşmasına ve evlerin çökmesine neden oldu. Hükûmet yeniden yerleştirme önlemleri ve acil durum çalışmaları duyururken, bölge sakinleri de felaketten etkilenen ailelere yardım etmek için örgütleniyor. Son olarak"
+  },
+  {
+   "id": "0370352c9230303f",
+   "title": "RDC: l'épidémie d'Ebola fait plus de 7000 morts, la plus meurtrière du pays",
+   "summary": "En République démocratique du Congo, l'épidémie d’Ebola vient de franchir les 7000 morts sur près de 14 000 cas confirmés, soit un taux de létalité d'environ 50 %, selon les dernières données des autorités de santé congolaises. Déclarée mi-mai cette année, c’est la plus meurtrière de l’histoire du pays.",
+   "link": "https://www.rfi.fr/fr/afrique/20261226-rdc-l-%C3%A9pid%C3%A9mie-d-ebola-fait-plus-de-7000-morts-la-plus-meutri%C3%A8re-du-pays",
+   "source": "RFI (FR)",
+   "published": "2026-12-26T21:33:03+00:00",
+   "found": "2026-12-26T23:27:20.586176+00:00",
+   "priority": "high",
+   "tags": [
+    "ebola",
+    "morts"
+   ],
+   "title_tr": "Kongo Demokratik Cumhuriyeti: Ebola salgını 7000'den fazla kişinin ölümüne neden oldu ve ülkedeki en ölümcül salgın oldu",
+   "summary_tr": "Kongo Demokratik Cumhuriyeti'nde Ebola salgını, Kongo sağlık makamlarından alınan son verilere göre, yaklaşık 14.000 doğrulanmış vaka arasında 7.000'i aşan ölüm sayısıyla yaklaşık %50'lik bir ölüm oranına ulaştı. Bu yılın Mayıs ayının ortasında ilan edilen salgın, ülke tarihindeki en ölümcül salgın."
+  },
   {
    "id": "f463dab114910d6d",
    "title": "Ebola death toll surpasses 7,000 in DR Congo",
