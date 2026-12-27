@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-27T02:45:17.796235+00:00",
+ "generated_at": "2026-12-27T09:51:21.547612+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 35
+   "count": 30
   },
   {
    "source": "Al Jazeera",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 22
+   "count": 25
   },
   {
    "source": "Reuters",
@@ -44,6 +44,35 @@
   }
  ],
  "items": [
+  {
+   "id": "3ca43652205149bf",
+   "title": "Congo Ebola cases top 14,000, government data show",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWV9MNnpJZFNhM2p1em1PYkhpYWl1ZV85b1h2Zy1pUlNveUFXd0V3WFphNkxEUkNwTndDRWFJejZ0NGJraDlOWmZjS2lmMGt1M19IZEg3N0wySjNrVWNEUkVudDVwQkJCcUpBeUxHSjZOVUpOQlNyYnhvOG9FU2daQnZXWW9ha1pIQ0RQWGdPc2FGZjJleHVQOTVkalp0MWR5VjAtXzVZUlVHb3ZnQ2V0Q1gtUF9GRUtuM1UwYQ?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-27T08:37:15+00:00",
+   "found": "2026-12-27T09:51:14.354278+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola"
+   ],
+   "title_tr": "Hükümet verileri, Kongo'daki Ebola vakalarının 14 bini aştığını gösteriyor"
+  },
+  {
+   "id": "a4f1447dc0a2641b",
+   "title": "RDC: les enquêteurs sur les accusations de détentions arbitraires et de tortures refoulés",
+   "summary": "En République démocratique du Congo (RDC), l'armée refuse à la Commission nationale des droits de l'homme (CNDH) l'accès à ses « cachots clandestins ». Après la diffusion de vidéos montrant des détenus témoignant de leurs conditions de détention, parfois depuis plusieurs années sans accès à un juge, à un médecin ou à un avocat, le président Félix Tshisekedi a ordonné une enquête indépendante, conf",
+   "link": "https://www.rfi.fr/fr/afrique/20261227-rdc-les-enqu%C3%AAteurs-sur-les-accusations-de-d%C3%A9tentions-arbitraires-et-de-tortures-refoul%C3%A9s",
+   "source": "RFI (FR)",
+   "published": "2026-12-27T03:32:18+00:00",
+   "found": "2026-12-27T09:51:13.873682+00:00",
+   "priority": "normal",
+   "tags": [
+    "armee"
+   ],
+   "title_tr": "KDC: Keyfi gözaltı ve işkence iddialarını soruşturan görevliler geri çevrildi",
+   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde (DKC) ordu, Ulusal İnsan Hakları Komisyonu'nun (CNDH) \"gizli hapishanelerine\" erişimini reddediyor. Bazen yıllarca bir hâkime, doktora veya avukata erişimi olmadan tutukluların gözaltı koşulları hakkında tanıklık ettikleri videoların yayımlanmasının ardından, Cumhurbaşkanı Félix Tshisekedi bağımsız bir soruşturma emri verdi."
+  },
   {
    "id": "936d809ecd9ef5ed",
    "title": "RDC: à Kinshasa, la solidarité s'organise entre habitants après les inondations meurtrières",
@@ -473,6 +502,20 @@
    ],
    "title_tr": "Africa CDC, 'KDC savaşı nedeniyle Ebola'nın kontrol altına alınması zor' diyor",
    "summary_tr": "Africa CDC, 'KDC savaşı nedeniyle Ebola'nın kontrol altına alınması zor' diyor"
+  },
+  {
+   "id": "b84de2d864ba0cb0",
+   "title": "Santa’s Village brings rare smiles to children in war-hit Goma",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeGhEdDdNMGxIN0NqenBud3NnNkE2Tm5KRmMzRWJLTW1MWVdhLXZaUFRhejM4aHItRWlyLXhWdnJGclBRM0tSMmFXbmJjVC1jUllLU1NFWXA5Z0kwM0FqcXppR2V0b0F1Y2tObmk4RnNldzJDVXVFZzFqOUdjNkIxc0c3c1YxRXhiYldTTVBfdy1NcXM5Y2ZMeFduVTRWQnZQOC1ySWdEMkRZVGRPdFhxVDZwTWRNQ3ZTTzJn?oc=5",
+   "source": "AP",
+   "published": "2026-12-24T12:51:00+00:00",
+   "found": "2026-12-27T09:51:14.943972+00:00",
+   "priority": "normal",
+   "tags": [
+    "war"
+   ],
+   "title_tr": "Noel Baba Köyü, savaşın vurduğu Goma'daki çocukların yüzünde nadir görülen gülümsemeler oluşturuyor"
   },
   {
    "id": "cc2057667cead977",
