@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-27T16:48:34.064412+00:00",
+ "generated_at": "2026-12-27T21:15:20.524921+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "source": "Al Jazeera",
@@ -14,8 +14,8 @@
   },
   {
    "source": "France 24",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "count": 0
   },
   {
    "source": "France 24 (FR)",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "source": "Reuters",
@@ -45,6 +45,22 @@
  ],
  "items": [
   {
+   "id": "06e7932c5a51bf95",
+   "title": "Ebola cases soar to 14,000 in DR Congo",
+   "summary": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak.",
+   "link": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T18:01:45+00:00",
+   "found": "2026-12-27T21:15:08.379611+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "outbreak"
+   ],
+   "title_tr": "Demokratik Kongo Cumhuriyeti'nde Ebola vakaları 14.000'e yükseldi",
+   "summary_tr": "Bu rakamlar, bir önceki günün rakamlarına göre keskin bir artışa işaret ediyor ve ülkedeki en hızlı yayılan Ebola salgınındaki son durumu yansıtıyor."
+  },
+  {
    "id": "7a0813a3bcc0228e",
    "title": "RDC: à Beni, les attaques contre les structures de santé fragilisent la riposte contre Ebola",
    "summary": "Dans l'est de la RDC, sept jeunes ont été interpellés à Beni après l'attaque, samedi 26 décembre, du centre hospitalier Sainte-Joséphine-Bakhita. Selon la police, du matériel a été détruit et un feu allumé à l'intérieur. Des manifestations avaient éclaté dans le quartier Butsili après la mort d'un jeune, la veille, au centre de traitement d'Ebola. La société civile s'inquiète de la méfiance envers",
@@ -57,7 +73,9 @@
     "attaque",
     "ebola",
     "police"
-   ]
+   ],
+   "title_tr": "KDC: Beni'de sağlık kuruluşlarına yönelik saldırılar Ebola'ya karşı verilen mücadeleyi zayıflatıyor",
+   "summary_tr": "Kongo Demokratik Cumhuriyeti'nin doğusunda, 26 Aralık Cumartesi günü Sainte-Joséphine-Bakhita Hastanesi'ne düzenlenen saldırının ardından Beni'de yedi genç gözaltına alındı. Polise göre, ekipmanlar tahrip edilmiş ve içeride yangın çıkarılmış. Bir önceki gün Ebola tedavi merkezinde bir gencin ölmesinin ardından Butsili mahallesinde protestolar patlak vermişti. Sivil toplum, şunlara karşı duyulan güvensizlikten endişe duyuyor:"
   },
   {
    "id": "1cfcf99474a44a75",
@@ -70,7 +88,8 @@
    "priority": "normal",
    "tags": [
     "ebola"
-   ]
+   ],
+   "title_tr": "Kongo'da Ebola'nın doğrulanan vaka sayısı 14.000'i aştı"
   },
   {
    "id": "e14f15f8383891ac",
@@ -84,7 +103,9 @@
    "tags": [
     "attack",
     "ebola"
-   ]
+   ],
+   "title_tr": "Ebola vakaları hızla artarken Demokratik Kongo Cumhuriyeti'ndeki bir klinikteki saldırıdan hemşire kurtuldu",
+   "summary_tr": "DR Kongo'daki bir kliniğe düzenlenen saldırıda bir hemşire canlı canlı yakılmaktan kıl payı kurtuldu."
   },
   {
    "id": "3ca43652205149bf",
@@ -1366,20 +1387,6 @@
    ],
    "title_tr": "Ruanda: Demokratik Kongo Cumhuriyeti'nden geri gönderilen yeni bir FDLR grubu",
    "summary_tr": "Ruanda Demokratik Kurtuluş Güçleri (FDLR) savaşçıları, MONUSCO tarafından Demokratik Kongo Cumhuriyeti'nden Ruanda'ya geri gönderildi. Savaşçıları yaklaşık 32 yıldır Demokratik Kongo Cumhuriyeti'nin doğusunda bulunan bu silahlı grubun terhis edilmesi, Kigali için önemli bir güvenlik meselesidir."
-  },
-  {
-   "id": "2bbd827bc997728a",
-   "title": "Armed clashes disrupt MSF operations at Congo displacement camp",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZlFnLVhwQmR5QmlTNWRqWGdvbXVWMTlpeWozTmRudVlKOW91SzNPQ1AxWWM2MTY0cVFxMlNqRGRNb0VqVGFJUGNoT29OeVA5ZTlfRGpZSkVVLW40ZTBCa1BfcE9aNGxyMHdwUlFtNE9FUkZiYk45Sk9ReDh1SHFSU2E1VTMxcnYzS2JhU2Q0V0tGTkRTUDFpNzI1SzNDUi1ncDJmX3ZaeUxFYURFLUE?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-13T17:05:30+00:00",
-   "found": "2026-12-14T05:27:10.734094+00:00",
-   "priority": "normal",
-   "tags": [
-    "clashes"
-   ],
-   "title_tr": "Silahlı çatışmalar, MSF'in Kongo'daki yerinden edilmiş kişiler kampındaki faaliyetlerini aksatıyor"
   }
  ]
 }
