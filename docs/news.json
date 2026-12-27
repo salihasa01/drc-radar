@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-27T09:51:21.547612+00:00",
+ "generated_at": "2026-12-27T16:48:34.064412+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 25
+   "count": 23
   },
   {
    "source": "Reuters",
@@ -44,6 +44,48 @@
   }
  ],
  "items": [
+  {
+   "id": "7a0813a3bcc0228e",
+   "title": "RDC: à Beni, les attaques contre les structures de santé fragilisent la riposte contre Ebola",
+   "summary": "Dans l'est de la RDC, sept jeunes ont été interpellés à Beni après l'attaque, samedi 26 décembre, du centre hospitalier Sainte-Joséphine-Bakhita. Selon la police, du matériel a été détruit et un feu allumé à l'intérieur. Des manifestations avaient éclaté dans le quartier Butsili après la mort d'un jeune, la veille, au centre de traitement d'Ebola. La société civile s'inquiète de la méfiance envers",
+   "link": "https://www.rfi.fr/fr/afrique/20261227-rdc-%C3%A0-beni-les-attaques-contre-les-structures-de-sant%C3%A9-fragilisent-la-riposte-contre-ebola",
+   "source": "RFI (FR)",
+   "published": "2026-12-27T16:07:59+00:00",
+   "found": "2026-12-27T16:48:23.598144+00:00",
+   "priority": "high",
+   "tags": [
+    "attaque",
+    "ebola",
+    "police"
+   ]
+  },
+  {
+   "id": "1cfcf99474a44a75",
+   "title": "Ebola in Congo tops 14,000 confirmed cases",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQnNqNFgwRFZkYVJNd0c0QnNPQmtQeTdHcUF0Q19GMUd4Y3pUeUlraWo3d3RJVWMyQlZVTW9FVFdBVDRmSThab3B3VWZLNG81THg3MktISm5xS253b2RCcmhFbzZhNTZHdGM4V0FQOUNjRFBlZEVSQWc1V1RyeHZrdGh3dktTUG8?oc=5",
+   "source": "AP",
+   "published": "2026-12-27T15:29:00+00:00",
+   "found": "2026-12-27T16:48:24.674848+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola"
+   ]
+  },
+  {
+   "id": "e14f15f8383891ac",
+   "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
+   "summary": "A nurse survived almost being burnt alive, in an attack on a clinic in DR Congo.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T11:34:26+00:00",
+   "found": "2026-12-27T16:48:23.086716+00:00",
+   "priority": "high",
+   "tags": [
+    "attack",
+    "ebola"
+   ]
+  },
   {
    "id": "3ca43652205149bf",
    "title": "Congo Ebola cases top 14,000, government data show",
