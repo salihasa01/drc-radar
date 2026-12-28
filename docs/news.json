@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-28T08:45:19.323804+00:00",
+ "generated_at": "2026-12-28T19:47:28.693810+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "source": "Al Jazeera",
@@ -35,7 +35,7 @@
   {
    "source": "AP",
    "ok": true,
-   "count": 100
+   "count": 96
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,68 @@
   }
  ],
  "items": [
+  {
+   "id": "cd0fb7858be208fe",
+   "title": "RDC: après les inondations à Kinshasa, le risque sanitaire s’ajoute au lourd bilan humain",
+   "summary": "À Kinshasa, le drame ne se limite plus aux maisons emportées et aux murs effondrés. Quatre jours après les pluies qui ont fait 115 morts et 12 disparus, un rapport de la Division provinciale de la santé, situation au 24 décembre, que RFI a pu consulter, montre que le risque se déplace vers l’eau sale et les soins interrompus.",
+   "link": "https://www.rfi.fr/fr/afrique/20261228-rdc-apr%C3%A8s-les-inondations-%C3%A0-kinshasa-le-risque-sanitaire-s-ajoute-au-lourd-bilan-humain",
+   "source": "RFI (FR)",
+   "published": "2026-12-28T16:03:39+00:00",
+   "found": "2026-12-28T19:47:10.065196+00:00",
+   "priority": "high",
+   "tags": [
+    "morts"
+   ],
+   "title_tr": "Kongo Demokratik Cumhuriyeti: Kinşasa'daki sellerin ardından, ağır insan kaybına sağlık riski de eklendi",
+   "summary_tr": "Kinşasa'da yaşanan dram artık yıkılan evler ve çöken duvarlarla sınırlı değil. 115 kişinin hayatını kaybettiği ve 12 kişinin kaybolduğu yağışlardan dört gün sonra, RFI'ın inceleme fırsatı bulduğu, İl Sağlık Müdürlüğü'nün 24 Aralık itibarıyla hazırladığı bir rapor, riskin kirli suya ve kesintiye uğrayan sağlık hizmetlerine kaydığını göstermektedir."
+  },
+  {
+   "id": "313639daf59db591",
+   "title": "Ebola en RDC : un centre de santé vandalisé à Beni",
+   "summary": "🇨🇩 À Beni, dans l’Est de la RDC, des jeunes ont vandalisé samedi un centre de traitement Ebola. Une attaque qui illustre la défiance qui entrave la lutte contre Ebola dans le pays. L'épidémie a déjà fait plus de 7000 morts sur près de 14 000 cas confirmés.",
+   "link": "https://www.france24.com/fr/vid%C3%A9o/20261228-ebola-en-rdc-un-centre-de-sant%C3%A9-vandalis%C3%A9-%C3%A0-beni",
+   "source": "France 24 (FR)",
+   "published": "2026-12-28T15:00:58+00:00",
+   "found": "2026-12-28T19:47:09.777336+00:00",
+   "priority": "high",
+   "tags": [
+    "attaque",
+    "ebola",
+    "morts"
+   ],
+   "title_tr": "RDC'de Ebola: Beni'de bir sağlık merkezi tahrip edildi",
+   "summary_tr": "🇨🇩 Demokratik Kongo Cumhuriyeti'nin doğusundaki Beni kentinde gençler cumartesi günü bir Ebola tedavi merkezini tahrip etti. Bu saldırı, ülkede Ebola ile mücadeleyi engelleyen güvensizliği gözler önüne seriyor. Salgın, doğrulanmış yaklaşık 14.000 vaka arasında 7.000'den fazla kişinin ölümüne neden oldu."
+  },
+  {
+   "id": "5e21dc083ccada80",
+   "title": "Cameroun: la recherche des responsables se poursuit après la bousculade mortelle au concert de Tiakola",
+   "summary": "Le bilan de la bousculade survenue samedi 26 décembre au soir à Yaoundé, avant un concert du rappeur franco-congolais Tiakola, s'est alourdi à 21 morts et 31 blessés, ont annoncé le 27 décembre les autorités, qui ont également annoncé avoir appréhendé les organisateurs du spectacle. Dans les médias et sur les réseaux, les responsabilités, au surlendemain de ce drame, continuent de susciter de vifs",
+   "link": "https://www.rfi.fr/fr/afrique/20261228-cameroun-la-recherche-des-responsables-se-poursuit-apr%C3%A8s-la-bousculade-mortelle-au-concert-de-tiakola",
+   "source": "RFI (FR)",
+   "published": "2026-12-28T13:50:05+00:00",
+   "found": "2026-12-28T19:47:10.069638+00:00",
+   "priority": "high",
+   "tags": [
+    "morts"
+   ],
+   "title_tr": "Kamerun: Tiakola konserindeki ölümcül izdihamın ardından sorumluların aranması sürüyor",
+   "summary_tr": "Yetkililer, 26 Aralık Cumartesi akşamı Yaoundé'de Fransız-Kongolu rapçi Tiakola'nın konseri öncesinde meydana gelen izdihamda ölü sayısının 21'e, yaralı sayısının ise 31'e yükseldiğini açıkladı. Yetkililer ayrıca gösterinin organizatörlerinin gözaltına alındığını da duyurdu. Bu trajediden iki gün sonra medyada ve sosyal ağlarda sorumluluklar hâlâ hararetli tartışmalara yol açıyor."
+  },
+  {
+   "id": "d3f94d54a0e81e78",
+   "title": "Est de la RDC: les bombardements se poursuivent autour de la cité de Sange, les efforts humanitaires se multiplient",
+   "summary": "Dans l’est de la RDC, les bombardements se sont poursuivis dimanche 27 décembre autour de Sange, dans la plaine de la Ruzizi, au Sud-Kivu, dans le contexte d’une avancée vers Uvira du groupe politico-militaire Front pour la refondation de la Nation (FRN), ex-AFC/M23.",
+   "link": "https://www.rfi.fr/fr/afrique/20261228-est-de-la-rdc-les-bombardements-se-poursuivent-autour-de-la-cit%C3%A9-de-sange-les-efforts-humanitaires-se-multiplient",
+   "source": "RFI (FR)",
+   "published": "2026-12-28T13:19:24+00:00",
+   "found": "2026-12-28T19:47:10.066641+00:00",
+   "priority": "normal",
+   "tags": [
+    "afc/m23"
+   ],
+   "title_tr": "KDC'nin doğusu: Sange kasabası çevresinde bombalamalar devam ediyor, insani yardım çalışmaları artıyor",
+   "summary_tr": "DRC'nin doğusunda, eski AFC/M23 olan Ulus'un Yeniden Kuruluşu Cephesi (FRN) adlı siyasi-askeri grubun Uvira'ya doğru ilerlemesi bağlamında, 27 Aralık Pazar günü Güney Kivu'daki Ruzizi Ovası'nda yer alan Sange çevresinde bombardımanlar devam etti."
+  },
   {
    "id": "6adddb1354477035",
    "title": "Ebola: «Nous ne sommes pas encore suffisamment organisés pour prévenir» les épidémies, regrette Michel Sidibé",
@@ -421,6 +483,20 @@
    "summary_tr": "Son günlerde Kongo'nun başkenti Kinşasa'yı vuran şiddetli yağmurların ardından en az 115 kişi hayatını kaybetti ve 12 kişi kayboldu. David Gilberg'in haberi."
   },
   {
+   "id": "370a95e0de71d447",
+   "title": "Christmas volunteers bring cheer to children at Congo's Ebola center",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Gdjg2dXJja2VrUUo4Z2VDM2k5QWRyT0FveUpTaGZpNkZqY2NyN0ZuN1Jwck94TVFpSGlNQ0FyUk5fU25aLVRiYXRLLTBUamxzZ2xxbzQ4Y1dqQm1zblpaU0J3Qi15ZTA?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-25T12:52:48+00:00",
+   "found": "2026-12-28T19:47:10.505530+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola"
+   ],
+   "title_tr": "Noel gönüllüleri Kongo'daki Ebola merkezinde çocukları neşelendiriyor"
+  },
+  {
    "id": "9ae83cda3a534619",
    "title": "Santa visits war-torn Goma, DRC",
    "summary": "Meanwhile, in conflict-ravaged eastern Democratic Republic of the Congo, residents of Goma were treated to some Christmas cheer as Santa Claus made a special visit to the city to distribute gifts. Laurent Berstecher reports.",
@@ -496,6 +572,20 @@
     "monusco"
    ],
    "title_tr": "Kenya'da Ebola yenildi, IMF ile Dakar arasında anlaşma sağlandı, MONUSCO'nun görev süresi bir yıl uzatıldı: Afrika haftalık haberleri"
+  },
+  {
+   "id": "aefdf405aa0f8801",
+   "title": "Floods kill over a hundred in Congo, health ministry report shows",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVXzFJNHhXV2tYd3d6Vk1zS2daMHFKZGxKekRmVUNyWjZJZkg4WDIzdnlUbWR6SlRKWEVZSjE5eENtVklaZnNJeU9PSXNTNmZuVXVXcHBhbmtUbk9MeDNIeWJoVFRNUUE?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-25T07:23:42+00:00",
+   "found": "2026-12-28T19:47:10.505352+00:00",
+   "priority": "normal",
+   "tags": [
+    "kill"
+   ],
+   "title_tr": "Sağlık Bakanlığı raporuna göre Kongo'da seller yüzlerce kişiyi öldürdü"
   },
   {
    "id": "c6ee18afdbe8f7f5",
@@ -1363,78 +1453,6 @@
    ],
    "title_tr": "AB, Demokratik Kongo Cumhuriyeti'ndeki (DKC) maden kaçakçılığı nedeniyle Ruandalı bir maden şirketinin CEO'suna yaptırım uyguladı",
    "summary_tr": "Bu akşamki bölümde, Ruanda Maden Kurulu Başkanı, Demokratik Kongo Cumhuriyeti'nin (DRC) isyancıların kontrolündeki bölgelerinden kaçak yollarla getirilen minerallerin ticaretine ilişkin AB yaptırımlarına maruz kaldı. Ayrıca UNESCO ve Google, içerik üreticilerinin yapay zekâyı sorumlu bir şekilde kullanmalarına yardımcı olmak için ilk araç setini yayımladıklarını açıkladı. Ayrıca bu hafta sonu düzenlenen Kivu Moda Haftası'nda barış mesajları ile Ebola ile mücadeleye ilişkin farkındalık yaratma çalışmaları bir araya getirildi."
-  },
-  {
-   "id": "f467bdadef3013d1",
-   "title": "EU sanctions senior Rwandan mining official over minerals trafficked from Congo",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPajR3bUVmVzN6M1BaOGJYalFLTm9Xc0d1MnFVd0FicE9temxONi1fSTV2UXhjZFJ4a2s0MHN2bDY1RUJOTWtYRUNKaElYeDhhTjlDTVV4UkRnaDFYOURmeWR5OXpWdGRacXdNZHN5NW5YUF8tZjUxR3E0dkJ4VThqaTFFWi1mZVkzUUV1dHd4SmZxUEJGU1NmTGtmN2FzdVFyRjlSY002OVR5Wnc1djZuNUNxRGM4UDU4NDdXS0huLVQ?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-14T19:31:38+00:00",
-   "found": "2026-12-15T16:56:12.636151+00:00",
-   "priority": "normal",
-   "tags": [
-    "sanctions"
-   ],
-   "title_tr": "AB, Kongo'dan kaçırılan mineraller nedeniyle Ruandalı üst düzey bir madencilik yetkilisine yaptırım uyguladı"
-  },
-  {
-   "id": "9ba97dd48ac4fbe5",
-   "title": "Several killed as five-storey building collapses in DR Congo",
-   "summary": "Over a dozen people have reportedly been killed after a five-storey building collapsed in Bukavu, eastern DR Congo.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/several-killed-as-five-storey-building-collapses-in-dr-congo?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-14T15:42:48+00:00",
-   "found": "2026-12-14T23:11:55.314613+00:00",
-   "priority": "high",
-   "tags": [
-    "killed"
-   ],
-   "title_tr": "Demokratik Kongo Cumhuriyeti'nde 5 katlı bina çöktü, çok sayıda kişi hayatını kaybetti",
-   "summary_tr": "Doğu Demokratik Kongo Cumhuriyeti'nin (DRC) Bukavu kentinde beş katlı bir binanın çökmesi sonucu 12'den fazla kişinin öldüğü bildirildi."
-  },
-  {
-   "id": "b062817f64c93703",
-   "title": "RDC: à Bukavu, l'effondrement d'un immeuble fait plusieurs morts",
-   "summary": "Un immeuble de plusieurs étages s’est effondré dimanche 13 décembre dans la ville de Bukavu au Sud-Kivu faisant plusieurs morts, des blessés et des disparus. Après plusieurs heures de recherches, huit corps sans vie ont été retrouvés dans la soirée, selon la Croix-Rouge, douze selon des sources proches des autorités de fait, le FRN, qui occupent la ville depuis bientôt deux ans. Les recherches se ",
-   "link": "https://www.rfi.fr/fr/afrique/20261214-rdc-%C3%A0-bukavu-l-effondrement-d-un-immeuble-fait-plusieurs-morts",
-   "source": "RFI (FR)",
-   "published": "2026-12-14T13:35:14+00:00",
-   "found": "2026-12-14T23:11:56.378478+00:00",
-   "priority": "high",
-   "tags": [
-    "morts"
-   ],
-   "title_tr": "KDC: Bukavu'da bir binanın çökmesi sonucu çok sayıda kişi hayatını kaybetti",
-   "summary_tr": "13 Aralık Pazar günü Güney Kivu'nun Bukavu kentinde çok katlı bir bina çöktü; olayda çok sayıda kişi hayatını kaybetti, yaralandı ve kayboldu. Kızılay'a göre, saatlerce süren arama çalışmalarının ardından akşam saatlerinde sekiz cansız beden bulunurken, şehri yaklaşık iki yıldır işgal eden fiili otorite FRN'ye yakın kaynaklara göre bu sayı on ikidir. Arama çalışmaları devam etmektedir."
-  },
-  {
-   "id": "34d1f444e5f62d0a",
-   "title": "Kivu Fashion Week brings calls for peace and Ebola awareness to the runway in eastern Congo",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNFI2ckw4WlA1bFpXRldBcWJqVU53NVBYazlkaDJ0Q2oyRVBHaXNNdUFvNTRHWmxYMUFST0tjX1pEdkpIU2NlNTVoSm9LV05NenM3UWVWWUxHTXBnSkp5MkU5T1g1SG40ZnZEbG81MWdnS2FsVHY5cC15WkhwNnlqdVJpeDFDR05hVFk0ekpBN0kxajQ?oc=5",
-   "source": "AP",
-   "published": "2026-12-14T10:54:00+00:00",
-   "found": "2026-12-14T23:11:57.408060+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola"
-   ],
-   "title_tr": "Kivu Moda Haftası, Doğu Kongo'daki podyuma barış çağrılarını ve Ebola farkındalığını taşıyor"
-  },
-  {
-   "id": "ad6cc36f96f80bca",
-   "title": "Heartbroken designer turns Kivu Fashion Week runway into an urgent Ebola warning",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdVV3NXp6aE01MHlpRWJ3MzliWk5XN2Z0QThWRGduT0YzQzBtQUZ6M0JfaGsxREJGeDlWVFRsaGdiUWV1LXB3ZC1vb0pRRkhkUHR1eEpGcXpFN2JLQW9jTXZxTlNScVJaS1NocXJlY0VZN0lFdXdobThoY0NOdkVyYm43LXlZSzNoOUZDelBVUGZiV2Jrei1qSmdLTzgtN1I2SEl0eDlIdE82bmtQd1FieEt2UF9ET1Z2RTVheDBGM1pTVm9RY284blNSWU5kRmswVHdZTw?oc=5",
-   "source": "AP",
-   "published": "2026-12-14T09:44:00+00:00",
-   "found": "2026-12-15T16:56:13.134164+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola"
-   ],
-   "title_tr": "Kalbi kırık tasarımcı, Kivu Moda Haftası podyumunu acil bir Ebola uyarısına dönüştürdü"
   }
  ]
 }
