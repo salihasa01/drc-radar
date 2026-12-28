@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-28T01:29:02.349603+00:00",
+ "generated_at": "2026-12-28T08:45:19.323804+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "source": "Al Jazeera",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "source": "Reuters",
@@ -45,6 +45,22 @@
  ],
  "items": [
   {
+   "id": "6adddb1354477035",
+   "title": "Ebola: «Nous ne sommes pas encore suffisamment organisés pour prévenir» les épidémies, regrette Michel Sidibé",
+   "summary": "C'était il y a plus de sept mois, le 15 mai dernier : en République démocratique du Congo, une épidémie d'Ebola était officiellement déclarée. C'est la souche Bundibugyo qui est à l'origine de l'épidémie actuelle. À ce jour, elle a fait plus de 6 000 morts, selon les autorités sanitaires. A-t-on progressé dans la gestion des épidémies ? Dans un contexte de baisse de l'aide internationale, alors qu",
+   "link": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261228-ebola-nous-ne-sommes-pas-encore-suffisamment-organis%C3%A9s-pour-pr%C3%A9venir-les-%C3%A9pid%C3%A9mies-regrette-michel-sidib%C3%A9",
+   "source": "RFI (FR)",
+   "published": "2026-12-28T06:36:27+00:00",
+   "found": "2026-12-28T08:45:05.443970+00:00",
+   "priority": "high",
+   "tags": [
+    "ebola",
+    "morts"
+   ],
+   "title_tr": "Ebola: Michel Sidibé, \"Salgınları önleyecek kadar henüz yeterince organize değiliz.\" diyerek üzüntüsünü dile getiriyor.",
+   "summary_tr": "Bu, yedi aydan uzun bir süre önce, geçen 15 Mayıs'ta yaşandı: Demokratik Kongo Cumhuriyeti'nde Ebola salgını resmen ilan edildi. Mevcut salgının kaynağı Bundibugyo suşudur. Sağlık yetkililerine göre, bugüne kadar 6.000'den fazla kişinin ölümüne neden oldu. Salgınların yönetimi konusunda ilerleme kaydedildi mi? Uluslararası yardımın azaldığı bir ortamda,"
+  },
+  {
    "id": "0ce6eb71bc220b74",
    "title": "RDC: après les inondations meurtrières, les familles des disparus kinois dénoncent l'inaction des autorités",
    "summary": "En République démocratique du Congo (RDC), cinq jours après les pluies diluviennes qui ont fait au moins 115 morts et une douzaine de disparus à Kinshasa, les familles des personnes portées disparues dénoncent l'inaction des autorités, alors que le gouvernement avait annoncé des opérations de recherche des corps. Si plusieurs facteurs, dont le changement climatique, expliquent l'intensité de ces p",
@@ -55,7 +71,9 @@
    "priority": "high",
    "tags": [
     "morts"
-   ]
+   ],
+   "title_tr": "Demokratik Kongo Cumhuriyeti: Ölümcül sellerin ardından Kinşasalı kayıpların aileleri yetkililerin harekete geçmemesini kınadı",
+   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde (DKC), Kinşasa'da en az 115 kişinin ölümüne ve bir düzine kişinin kaybolmasına neden olan şiddetli yağışlardan beş gün sonra, kayıp kişilerin aileleri, hükümetin cesetleri arama operasyonları başlattığını duyurmasına rağmen yetkililerin harekete geçmemesini kınadı. İklim değişikliği de dâhil olmak üzere çeşitli faktörler bu olayların şiddetini açıklamaktadır."
   },
   {
    "id": "aff3c1c7115d61ca",
@@ -72,7 +90,9 @@
     "combats",
     "offensive",
     "wazalendo"
-   ]
+   ],
+   "title_tr": "Doğu Demokratik Kongo Cumhuriyeti: Uvira'da çatışmalar pazar tedarikini aksatıyor ve fiyatları yükseltiyor",
+   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde (DKC), Ruanda'nın desteklediği Ulusu Yeniden Kurma Cephesi (FRN) isyancıları tarafından Wazalendo ve Burundi ordusunun desteklediği Kongo ordusunun çeşitli mevzilerine yönelik saldırının ardından Güney Kivu'daki Uvira bölgesinde güvenlik durumu hâlâ endişe verici. 26 Aralık Cumartesi günü yüksek kesimlerde çatışmalar yaşandı."
   },
   {
    "id": "a12e3afa6622094a",
@@ -85,7 +105,9 @@
    "priority": "high",
    "tags": [
     "morts"
-   ]
+   ],
+   "title_tr": "Kamerun: Tiakola konserindeki ölümcül izdihamın ardından seyirciler öfkelerini dile getiriyor",
+   "summary_tr": "6 Aralık Cumartesi günü Yaoundé'de düzenlenen Fransız-Kongolu rapçi Tiakola'nın konserinden kısa bir süre önce meydana gelen izdihamın bilançosu ağırlaştı. Geçici bir bilançoya göre şu anda 21 kişi hayatını kaybetti ve 31 kişi yaralandı. Yetkililer, bir kriz toplantısı sırasında Başbakan'ın etrafında toplandı. Kamerun'un başkentinde yaralılar yavaş yavaş hastanelerden taburcu ediliyor. Seyirciler..."
   },
   {
    "id": "06e7932c5a51bf95",
@@ -1413,23 +1435,6 @@
     "ebola"
    ],
    "title_tr": "Kalbi kırık tasarımcı, Kivu Moda Haftası podyumunu acil bir Ebola uyarısına dönüştürdü"
-  },
-  {
-   "id": "956f2026c70e9dc4",
-   "title": "Rwanda: un nouveau groupe de FDLR rapatrié depuis la RDC",
-   "summary": "Des combattants des Forces démocratiques de libération du Rwanda (FDLR) ont été rapatriés au Rwanda par la Monusco depuis la République démocratique du Congo. La démobilisation de ce groupe armé, dont les combattants sont installés depuis près de 32 ans dans l’est de la RDC, est un enjeu de sécurité majeur pour Kigali.",
-   "link": "https://www.rfi.fr/fr/afrique/20261214-rwanda-un-nouveau-groupe-de-fdlr-rapatri%C3%A9-depuis-la-rdc",
-   "source": "RFI (FR)",
-   "published": "2026-12-14T08:13:56+00:00",
-   "found": "2026-12-14T23:11:56.382134+00:00",
-   "priority": "normal",
-   "tags": [
-    "fdlr",
-    "monusco",
-    "securite"
-   ],
-   "title_tr": "Ruanda: Demokratik Kongo Cumhuriyeti'nden geri gönderilen yeni bir FDLR grubu",
-   "summary_tr": "Ruanda Demokratik Kurtuluş Güçleri (FDLR) savaşçıları, MONUSCO tarafından Demokratik Kongo Cumhuriyeti'nden Ruanda'ya geri gönderildi. Savaşçıları yaklaşık 32 yıldır Demokratik Kongo Cumhuriyeti'nin doğusunda bulunan bu silahlı grubun terhis edilmesi, Kigali için önemli bir güvenlik meselesidir."
   }
  ]
 }
