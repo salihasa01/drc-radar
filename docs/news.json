@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-27T21:15:20.524921+00:00",
+ "generated_at": "2026-12-28T01:29:02.349603+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -14,8 +14,8 @@
   },
   {
    "source": "France 24",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 30
   },
   {
    "source": "France 24 (FR)",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "source": "Reuters",
@@ -44,6 +44,49 @@
   }
  ],
  "items": [
+  {
+   "id": "0ce6eb71bc220b74",
+   "title": "RDC: après les inondations meurtrières, les familles des disparus kinois dénoncent l'inaction des autorités",
+   "summary": "En République démocratique du Congo (RDC), cinq jours après les pluies diluviennes qui ont fait au moins 115 morts et une douzaine de disparus à Kinshasa, les familles des personnes portées disparues dénoncent l'inaction des autorités, alors que le gouvernement avait annoncé des opérations de recherche des corps. Si plusieurs facteurs, dont le changement climatique, expliquent l'intensité de ces p",
+   "link": "https://www.rfi.fr/fr/afrique/20261227-rdc-apr%C3%A8s-les-inondations-meurtri%C3%A8res-les-familles-des-disparus-kinois-d%C3%A9noncent-l-inaction-des-autorit%C3%A9s",
+   "source": "RFI (FR)",
+   "published": "2026-12-27T23:04:00+00:00",
+   "found": "2026-12-28T01:28:52.377768+00:00",
+   "priority": "high",
+   "tags": [
+    "morts"
+   ]
+  },
+  {
+   "id": "aff3c1c7115d61ca",
+   "title": "Est de la RDC: à Uvira, les combats perturbent l'approvisionnement des marchés et font flamber les prix",
+   "summary": "En République démocratique du Congo (RDC), la situation sécuritaire reste préoccupante dans le territoire d'Uvira, au Sud-Kivu, à la suite de l'offensive des rebelles du Front pour la refondation de la Nation (FRN), appuyés par le Rwanda, contre plusieurs positions de l'armée congolaise, soutenue par les Wazalendo et l'armée burundaise. Samedi 26 décembre, des combats se sont déroulés dans les hau",
+   "link": "https://www.rfi.fr/fr/afrique/20261227-est-de-la-rdc-%C3%A0-uvira-les-combats-perturbent-l-approvisionnement-des-march%C3%A9s-et-font-flamber-les-prix",
+   "source": "RFI (FR)",
+   "published": "2026-12-27T22:40:42+00:00",
+   "found": "2026-12-28T01:28:52.380408+00:00",
+   "priority": "high",
+   "tags": [
+    "affrontements",
+    "armee",
+    "combats",
+    "offensive",
+    "wazalendo"
+   ]
+  },
+  {
+   "id": "a12e3afa6622094a",
+   "title": "Cameroun: après la bousculade meurtrière au concert de Tiakola, les spectateurs font part de leur colère",
+   "summary": "Le bilan de la bousculade survenue peu avant le concert du rappeur franco-congolais Tiakola samedi 6 décembre à Yaoundé s'est alourdi. Il est désormais de 21 morts et 31 blessés, selon un bilan provisoire. Les autorités se sont réunies autour du Premier ministre au cours d’une réunion de crise. Dans la capitale camerounaise, les blessés quittent progressivement les hôpitaux. Les spectateurs font p",
+   "link": "https://www.rfi.fr/fr/afrique/20261227-cameroun-apr%C3%A8s-la-bousculade-meurtri%C3%A8re-au-concert-de-tiakola-les-spectateurs-font-part-de-leur-col%C3%A8re",
+   "source": "RFI (FR)",
+   "published": "2026-12-27T19:59:32+00:00",
+   "found": "2026-12-28T01:28:52.376799+00:00",
+   "priority": "high",
+   "tags": [
+    "morts"
+   ]
+  },
   {
    "id": "06e7932c5a51bf95",
    "title": "Ebola cases soar to 14,000 in DR Congo",
