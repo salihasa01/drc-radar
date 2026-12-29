@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-28T19:47:28.693810+00:00",
+ "generated_at": "2026-12-29T02:46:38.156318+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "source": "Al Jazeera",
@@ -25,7 +25,7 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "source": "Reuters",
@@ -35,7 +35,7 @@
   {
    "source": "AP",
    "ok": true,
-   "count": 96
+   "count": 65
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,24 @@
   }
  ],
  "items": [
+  {
+   "id": "ee6e8e564679f65b",
+   "title": "Sudan clashes with Ethiopia over RSF cross border attacks",
+   "summary": "The UN expresses concern over reports that RSF fighters, who are battling the military in Sudan's war, crossed over from neighboring Ethiopia to launch attacks. Khartoum declares Addis Ababa an aggressor state and recalled its envoy from the country. Then, police in Nigeria issues new rules for anyone planning to hand out free gifts to the public, as concerns grow over the rise in fatal stampedes.",
+   "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
+   "source": "France 24",
+   "published": "2026-12-29T00:38:49+00:00",
+   "found": "2026-12-29T02:46:31.473121+00:00",
+   "priority": "normal",
+   "tags": [
+    "clashes",
+    "military",
+    "police",
+    "war"
+   ],
+   "title_tr": "Sudan, RSF'nin sınır ötesi saldırıları nedeniyle Etiyopya ile karşı karşıya geldi",
+   "summary_tr": "BM, Sudan'daki savaşta orduya karşı mücadele eden Hızlı Destek Kuvvetleri (HDK) savaşçılarının saldırılar düzenlemek üzere komşu Etiyopya'dan geçtiklerine dair haberlerden duyduğu endişeyi dile getiriyor. Hartum, Addis Ababa'yı saldırgan bir devlet ilan etti ve ülkedeki elçisini geri çağırdı. Ardından Nijerya'da polis, ölümcül izdihamların artmasıyla ilgili endişeler büyürken halka ücretsiz hediye dağıtmayı planlayan herkes için yeni kurallar yayımladı."
+  },
   {
    "id": "cd0fb7858be208fe",
    "title": "RDC: après les inondations à Kinshasa, le risque sanitaire s’ajoute au lourd bilan humain",
@@ -293,6 +311,20 @@
    ],
    "title_tr": "Kongo Demokratik Cumhuriyeti: Ebola salgını 7000'den fazla kişinin ölümüne neden oldu ve ülkedeki en ölümcül salgın oldu",
    "summary_tr": "Kongo Demokratik Cumhuriyeti'nde Ebola salgını, Kongo sağlık makamlarından alınan son verilere göre, yaklaşık 14.000 doğrulanmış vaka arasında 7.000'i aşan ölüm sayısıyla yaklaşık %50'lik bir ölüm oranına ulaştı. Bu yılın Mayıs ayının ortasında ilan edilen salgın, ülke tarihindeki en ölümcül salgın."
+  },
+  {
+   "id": "4c4a147b3658b6c2",
+   "title": "Families grieve five children killed in Kinshasa's floods",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4c3VLTnBNOWtnNmNqVFdDV3NucGNKNDJZYXpCS2d5cXd0MXZOdW9zNFRvRWJJa0Y0bEFyM0NWbERURGZEVnlHQVhHcjlycVl3dGhpYzQ5SnlBamtRRDVLRk1LZHljUFE?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-26T17:41:14+00:00",
+   "found": "2026-12-29T02:46:32.257461+00:00",
+   "priority": "high",
+   "tags": [
+    "killed"
+   ],
+   "title_tr": "Kinşasa'daki selde hayatını kaybeden beş çocuğun aileleri yas tutuyor"
   },
   {
    "id": "f463dab114910d6d",
@@ -1421,38 +1453,6 @@
    ],
    "title_tr": "Ruanda: Avrupa Birliği tarafından yakın zamanda yaptırım uygulanan bir Ruandalı yönetici bakan olarak atandı",
    "summary_tr": "Ruanda Cumhurbaşkanı Paul Kagame, Kigali'de maden kaynaklarının düzenlenmesinden sorumlu kamu kurumunun CEO'su Alice Uwase'yi 14 Aralık Pazartesi günü Maden Kaynakları Bakanı olarak atadı. Birkaç gün önce Avrupa Birliği, artık eski Madenler Dairesi başkanı olan bu kişiyi, Ruanda tarafından sömürüldüğü iddiaları nedeniyle yaptırım listesine almıştı."
-  },
-  {
-   "id": "313be52f2a4122e0",
-   "title": "RD Congo : Félix Tshisekedi relance l'appel au dialogue national",
-   "summary": "En RD Congo, le président Félix Tshisekedi a abordé les grands défis du pays dans son discours annuel : insécurité, vie chère et pénuries de carburants, sur fond de tensions politiques.",
-   "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261214-rdc-f%C3%A9lix-tshisekedi-relance-l-appel-au-dialogue-national",
-   "source": "France 24 (FR)",
-   "published": "2026-12-14T23:13:51+00:00",
-   "found": "2026-12-15T16:56:11.616704+00:00",
-   "priority": "normal",
-   "tags": [
-    "insecurite"
-   ],
-   "title_tr": "Demokratik Kongo Cumhuriyeti: Félix Tshisekedi, ulusal diyaloğa yönelik çağrısını yineledi",
-   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde Cumhurbaşkanı Félix Tshisekedi, yıllık konuşmasında ülkenin karşı karşıya olduğu büyük zorluklara değindi: siyasi gerilimler bağlamında güvensizlik, yüksek yaşam maliyeti ve yakıt kıtlığı."
-  },
-  {
-   "id": "8e6aa28f220dc2b6",
-   "title": "EU sanctions top Rwandan mining CEO over DRC mineral trafficking",
-   "summary": "In tonight's edition, the head of Rwanda's mines board is hit by EU sanctions ​over the trade in minerals trafficked from rebel-occupied areas of DRC. Also, UNESCO and Google have put out what they call the first toolkit to help creators use AI responsibly. And the Kivu Fashion Week took place this weekend, combining messages of peace with awareness-raising efforts regarding the fight against Ebol",
-   "link": "https://www.france24.com/en/eu-sanctions-top-rwandan-mining-ceo-over-drc-mineral-trafficking",
-   "source": "France 24",
-   "published": "2026-12-14T21:19:27+00:00",
-   "found": "2026-12-14T23:11:55.430752+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "rebel",
-    "sanctions"
-   ],
-   "title_tr": "AB, Demokratik Kongo Cumhuriyeti'ndeki (DKC) maden kaçakçılığı nedeniyle Ruandalı bir maden şirketinin CEO'suna yaptırım uyguladı",
-   "summary_tr": "Bu akşamki bölümde, Ruanda Maden Kurulu Başkanı, Demokratik Kongo Cumhuriyeti'nin (DRC) isyancıların kontrolündeki bölgelerinden kaçak yollarla getirilen minerallerin ticaretine ilişkin AB yaptırımlarına maruz kaldı. Ayrıca UNESCO ve Google, içerik üreticilerinin yapay zekâyı sorumlu bir şekilde kullanmalarına yardımcı olmak için ilk araç setini yayımladıklarını açıkladı. Ayrıca bu hafta sonu düzenlenen Kivu Moda Haftası'nda barış mesajları ile Ebola ile mücadeleye ilişkin farkındalık yaratma çalışmaları bir araya getirildi."
   }
  ]
 }
