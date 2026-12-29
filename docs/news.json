@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-29T02:46:38.156318+00:00",
+ "generated_at": "2026-12-29T10:28:46.886847+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -30,12 +30,12 @@
   {
    "source": "Reuters",
    "ok": true,
-   "count": 100
+   "count": 91
   },
   {
    "source": "AP",
    "ok": true,
-   "count": 65
+   "count": 19
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,36 @@
   }
  ],
  "items": [
+  {
+   "id": "1ebd7542e3c568e1",
+   "title": "RDC: à Kinshasa, la Première ministre au chevet des victimes des inondations",
+   "summary": "En République démocratique du Congo (RDC), le gouvernement est au chevet des victimes des inondations de ces derniers jours, qui ont fait au moins 115 morts. La Première ministre, Judith Suminwa, s'est rendue lundi 28 décembre au stade Tata Raphaël, à Kinshasa, où une centaine de familles sont temporairement hébergées. Au-delà de l'urgence humanitaire, la cheffe du gouvernement met en garde contre",
+   "link": "https://www.rfi.fr/fr/afrique/20261229-rdc-%C3%A0-kinshasa-la-premi%C3%A8re-ministre-au-chevet-des-victimes-des-inondations",
+   "source": "RFI (FR)",
+   "published": "2026-12-29T02:59:42+00:00",
+   "found": "2026-12-29T10:28:37.561482+00:00",
+   "priority": "high",
+   "tags": [
+    "morts"
+   ],
+   "title_tr": "KDC: Başbakan Kinşasa'da sel felaketinden etkilenenleri ziyaret etti",
+   "summary_tr": "Demokratik Kongo Cumhuriyeti'nde (DKC) hükümet, son günlerde meydana gelen ve en az 115 kişinin ölümüne neden olan sellerin mağdurlarının yanında yer alıyor. Başbakan Judith Suminwa, 28 Aralık Pazartesi günü Kinşasa'daki Tata Raphaël Stadyumu'nu ziyaret etti. Burada yaklaşık yüz aile geçici olarak barındırılıyor. Hükûmet başkanı, insani acil durumun ötesinde şunlara karşı uyarıda bulunuyor:"
+  },
+  {
+   "id": "7db8fe16b4edb738",
+   "title": "Burundi: le président Évariste Ndayishimiye revient sur sa rencontre avec une délégation du FRN",
+   "summary": "Le président burundais, Évariste Ndayishimiye, a répondu aux questions de la presse lundi 28 décembre à l'occasion d'une conférence publique à Gitega. Parmi les sujets évoqués, la situation sécuritaire dans l'est de la République démocratique du Congo (RDC) et les relations entretenues avec les rebelles du FRN, Front pour la refondation de la nation, mouvement politico-militaire soutenu par Kigali",
+   "link": "https://www.rfi.fr/fr/afrique/20261229-burundi-le-pr%C3%A9sident-%C3%A9variste-ndayishimiye-revient-sur-sa-rencontre-avec-une-d%C3%A9l%C3%A9gation-du-frn",
+   "source": "RFI (FR)",
+   "published": "2026-12-29T02:58:30+00:00",
+   "found": "2026-12-29T10:28:37.564103+00:00",
+   "priority": "normal",
+   "tags": [
+    "rebelles"
+   ],
+   "title_tr": "Burundi: Cumhurbaşkanı Évariste Ndayishimiye, FRN heyetiyle yaptığı görüşmeyi değerlendirdi",
+   "summary_tr": "Burundi Cumhurbaşkanı Évariste Ndayishimiye, 28 Aralık Pazartesi günü Gitega'da düzenlenen halka açık bir konferansta basın mensuplarının sorularını yanıtladı. Gündeme getirilen konular arasında Demokratik Kongo Cumhuriyeti'nin (DKC) doğusundaki güvenlik durumu ve Kigali tarafından desteklenen siyasi-askeri bir hareket olan Ulusu Yeniden Kurma Cephesi (FRN) isyancılarıyla olan ilişkiler yer alıyordu."
+  },
   {
    "id": "ee6e8e564679f65b",
    "title": "Sudan clashes with Ethiopia over RSF cross border attacks",
