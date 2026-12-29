@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-29T10:28:46.886847+00:00",
+ "generated_at": "2026-12-29T18:15:24.443499+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -25,17 +25,17 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "source": "Reuters",
    "ok": true,
-   "count": 91
+   "count": 90
   },
   {
    "source": "AP",
    "ok": true,
-   "count": 19
+   "count": 17
   },
   {
    "source": "Africa Intelligence",
@@ -1438,51 +1438,6 @@
    ],
    "title_tr": "KDC'nin doğusundaki çatışma: AB, Wazalendo'ya yönelik yaptırımlarını yeniledi",
    "summary_tr": "Brüksel, 11 Aralık Cuma günü Demokratik Kongo Cumhuriyeti'nin (DKC) doğusundaki çatışmadan sorumlu olan veya çatışmayı destekleyen kişilere yönelik yaptırım rejimini yenilerken, özellikle Güney Kivu'daki Wazalendo'nun ulusal milletvekili ve siyasi sorumlusu Justin Bitakwira'yı hedef alma nedenlerini ayrıntılı olarak açıkladı."
-  },
-  {
-   "id": "b0405b424b0df1d4",
-   "title": "Fatality rate in Congo's Ebola outbreak reaches 50%",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORlpyeld2UGFHbU9WQ1ZnXzU3TW1vRGR5UU1HQmFzMjRZSGtHcVpUR0ZUcEt3dDdnYzF3LUFHWUpOYTVzaWtaRXBsaENhUVFjZkhvSmo2dXpQLWxaRlNlalNnTDF6NEYyOWEzRHhONXo0NjdUMmY5UXBGV0FJclhXZ3UwUEVjU2F6OTFEYU1nbG5xamVCcWwzSjBKaDhpZkZsN202a2gwZkFJWkx1aFpvbUZUdTRYS1JLWUE?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-15T17:06:55+00:00",
-   "found": "2026-12-16T07:53:26.255135+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "outbreak"
-   ],
-   "title_tr": "Kongo'daki Ebola salgınında ölüm oranı %50'ye ulaştı"
-  },
-  {
-   "id": "01d7012716837ba2",
-   "title": "RD Congo : les grands défis du pays au cœur du discours annuel de Tshisekedi",
-   "summary": "🇨🇩 Sécurité, vie chère et pénurie de carburant : Félix Tshisekedi aborde les principaux défis de la RDC dans son discours à la Nation. Une prise de parole annuelle qui intervient cette année dans un contexte de fortes tensions politiques.",
-   "link": "https://www.france24.com/fr/vid%C3%A9o/20261215-rd-congo-les-grands-d%C3%A9fis-du-pays-au-c%C5%93ur-du-discours-annuel-de-tshisekedi",
-   "source": "France 24 (FR)",
-   "published": "2026-12-15T13:39:55+00:00",
-   "found": "2026-12-15T16:56:11.616161+00:00",
-   "priority": "high",
-   "tags": [
-    "securite"
-   ],
-   "title_tr": "Demokratik Kongo Cumhuriyeti: Tshisekedi'nin yıllık konuşmasının merkezinde ülkenin karşı karşıya olduğu büyük zorluklar yer alıyor",
-   "summary_tr": "🇨🇩 Güvenlik, yüksek yaşam maliyeti ve akaryakıt kıtlığı: Félix Tshisekedi, Ulusa Sesleniş konuşmasında Demokratik Kongo Cumhuriyeti'nin karşı karşıya olduğu başlıca zorlukları ele aldı. Bu yıl güçlü siyasi gerilimlerin yaşandığı bir ortamda gerçekleşen yıllık bir konuşma."
-  },
-  {
-   "id": "fda9c7bd566633ee",
-   "title": "Rwanda: une cadre rwandaise récemment sanctionnée par l'Union européenne nommée ministre",
-   "summary": "Le président rwandais, Paul Kagame, a nommé Alice Uwase, PDG de l’organe public en charge de la réglementation des ressources minières à Kigali, au poste de ministre des Ressources minérales le lundi 14 décembre. Quelques jours plus tôt, l’Union européenne avait placé sur sa liste de sanctions cette désormais ancienne patronne de l’Office des mines en raison des accusations d’exploitation par le R",
-   "link": "https://www.rfi.fr/fr/afrique/20261215-rwanda-une-cadre-rwandaise-r%C3%A9cemment-sanctionn%C3%A9e-par-l-union-europ%C3%A9enne-nomm%C3%A9e-ministre",
-   "source": "RFI (FR)",
-   "published": "2026-12-15T13:34:59+00:00",
-   "found": "2026-12-15T16:56:12.133884+00:00",
-   "priority": "normal",
-   "tags": [
-    "sanctions"
-   ],
-   "title_tr": "Ruanda: Avrupa Birliği tarafından yakın zamanda yaptırım uygulanan bir Ruandalı yönetici bakan olarak atandı",
-   "summary_tr": "Ruanda Cumhurbaşkanı Paul Kagame, Kigali'de maden kaynaklarının düzenlenmesinden sorumlu kamu kurumunun CEO'su Alice Uwase'yi 14 Aralık Pazartesi günü Maden Kaynakları Bakanı olarak atadı. Birkaç gün önce Avrupa Birliği, artık eski Madenler Dairesi başkanı olan bu kişiyi, Ruanda tarafından sömürüldüğü iddiaları nedeniyle yaptırım listesine almıştı."
   }
  ]
 }
