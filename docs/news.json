@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-29T23:51:55.868577+00:00",
+ "generated_at": "2026-12-30T05:07:22.721370+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -30,12 +30,12 @@
   {
    "source": "Reuters",
    "ok": true,
-   "count": 100
+   "count": 98
   },
   {
    "source": "AP",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "source": "Africa Intelligence",
@@ -58,7 +58,9 @@
     "military",
     "police",
     "security"
-   ]
+   ],
+   "title_tr": "Trump, ABD'den Somali'ye para transferini yasaklamayı planlıyor",
+   "summary_tr": "İlk olarak Somali, ABD'de yaşayan Somalililerin ailelerine destek olmak için ülkelerine para göndermelerini engelleme planlarını geri çekmesi için ABD'deki Trump yönetimini teşvik ediyor. Ardından, Fransız-Kongolu sanatçı Tiakola'nın iptal edilen konseri sırasında en az 21 kişinin öldüğü ve yaklaşık 30 kişinin yaralandığı 26 Aralık'ta Yaoundé Askerî Stadyumu'nda meydana gelen izdihamda hayatını kaybedenlerin aileleri hâlâ şokta."
   },
   {
    "id": "1ebd7542e3c568e1",
