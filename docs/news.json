@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-30T13:01:50.171739+00:00",
+ "generated_at": "2026-12-30T20:22:46.062091+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -25,17 +25,17 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "source": "Reuters",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 100
   },
   {
    "source": "AP",
    "ok": true,
-   "count": 17
+   "count": 13
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,20 @@
   }
  ],
  "items": [
+  {
+   "id": "f5955ea1dd611f85",
+   "title": "New Ebola health facility inaugurated in eastern Congo",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vV1pheFZ0ZzVGeDZyVU9tMllTbUtRamJtaHV2R09vUU1jNGRfYlpmQ2ZxMHdjU1M5ZWh4S2pYR21udEZaZzJuS2hYZ1ZBcEl4dTBnQXZHRGJSeVFqV25uZXAzeXdnNGI4em9lVFZXSmY5VFBCd2RV?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T18:26:00+00:00",
+   "found": "2026-12-30T20:22:43.295422+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola"
+   ],
+   "title_tr": "Doğu Kongo'da yeni Ebola sağlık tesisi açıldı"
+  },
   {
    "id": "16508a32fef6d64b",
    "title": "\"Ils m'ont aspergée d'essence\" : en RD Congo, les agressions de soignants d'Ebola en hausse",
@@ -1440,37 +1454,6 @@
    ],
    "title_tr": "DRC: Çatışma bölgelerindeki diğer belalar olan sağlıksız koşullar ve bulaşıcı hastalıklar",
    "summary_tr": "Silahlı çatışmalar, önlenebilir hastalıklara zemin hazırlayarak dolaylı olarak kaç kişiye mal oluyor? The Lancet grubu dergileri, çatışmalara ve bulaşıcı hastalıklara odaklanan bir dizi yayında savaşın sağlık üzerindeki etkilerini inceliyor. Demokratik Kongo Cumhuriyeti, incelenen ülkeler arasında yer almaktadır. Araştırmacılar, çatışmaların nasıl risk oluşturduğunu ortaya koyuyor."
-  },
-  {
-   "id": "08584bd7da54ed26",
-   "title": "Ebola en RDC : la mode comme outil de sensibilisation",
-   "summary": "🇨🇩 À Goma, la Kivu Fashion Week célèbre la mode sous le signe de la paix et du patrimoine. Pour sa 5e édition, l'événement met aussi en lumière la sensibilisation à la lutte contre Ebola.",
-   "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-ebola-en-rdc-la-mode-comme-outil-de-sensibilisation",
-   "source": "France 24 (FR)",
-   "published": "2026-12-16T17:19:54+00:00",
-   "found": "2026-12-16T18:40:11.954349+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola"
-   ],
-   "title_tr": "KDC'de Ebola: Farkındalık yaratma aracı olarak moda",
-   "summary_tr": "🇨🇩 Goma'da Kivu Moda Haftası, barış ve kültürel miras temasıyla modayı kutluyor. Etkinliğin 5. baskısında, Ebola ile mücadeleye yönelik farkındalık da vurgulanıyor."
-  },
-  {
-   "id": "0a71385aff8ada4e",
-   "title": "Conflit dans l'est de la RDC: l'UE renouvelle ses sanctions contre les Wazalendo",
-   "summary": "Lors du renouvellement de son régime de sanctions à l'égard des responsables ou des soutiens du conflit dans l'est de la RDC, vendredi 11 décembre, Bruxelles a notamment détaillé les raisons pour lesquelles elle visait le député national et responsable politique des Wazalendo au Sud-Kivu, Justin Bitakwira.",
-   "link": "https://www.rfi.fr/fr/afrique/20261216-conflit-dans-l-est-de-la-rdc-l-ue-renouvelle-ses-sanctions-contre-les-wazalendo",
-   "source": "RFI (FR)",
-   "published": "2026-12-16T14:43:34+00:00",
-   "found": "2026-12-16T18:40:12.214637+00:00",
-   "priority": "normal",
-   "tags": [
-    "sanctions",
-    "wazalendo"
-   ],
-   "title_tr": "KDC'nin doğusundaki çatışma: AB, Wazalendo'ya yönelik yaptırımlarını yeniledi",
-   "summary_tr": "Brüksel, 11 Aralık Cuma günü Demokratik Kongo Cumhuriyeti'nin (DKC) doğusundaki çatışmadan sorumlu olan veya çatışmayı destekleyen kişilere yönelik yaptırım rejimini yenilerken, özellikle Güney Kivu'daki Wazalendo'nun ulusal milletvekili ve siyasi sorumlusu Justin Bitakwira'yı hedef alma nedenlerini ayrıntılı olarak açıkladı."
   }
  ]
 }
