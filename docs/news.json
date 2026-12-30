@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-30T05:07:22.721370+00:00",
+ "generated_at": "2026-12-30T13:01:50.171739+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "source": "Al Jazeera",
@@ -29,13 +29,13 @@
   },
   {
    "source": "Reuters",
-   "ok": true,
-   "count": 98
+   "ok": false,
+   "count": 0
   },
   {
    "source": "AP",
    "ok": true,
-   "count": 19
+   "count": 17
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,21 @@
   }
  ],
  "items": [
+  {
+   "id": "16508a32fef6d64b",
+   "title": "\"Ils m'ont aspergée d'essence\" : en RD Congo, les agressions de soignants d'Ebola en hausse",
+   "summary": "La République démocratique du Congo n'arrive toujours pas à maîtriser l'épidémie d'Ebola. Le manque de confiance envers les autorités sanitaires constitue un des principaux obstacles. Pendant les fêtes, des soignants ont été agressés au Nord-Kivu, où le conflit entre différents groupes armés rend déjà la situation critique.",
+   "link": "https://www.france24.com/fr/afrique/20261230-aspergee-essence-rdc-agressions-soignants-ebola-hausse",
+   "source": "France 24 (FR)",
+   "published": "2026-12-30T09:10:48+00:00",
+   "found": "2026-12-30T13:01:44.383337+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola"
+   ],
+   "title_tr": "\"Beni benzinle sıktılar\": Demokratik Kongo Cumhuriyeti'nde Ebola sağlık görevlilerine yönelik saldırılar artıyor",
+   "summary_tr": "Demokratik Kongo Cumhuriyeti Ebola salgınını hâlâ kontrol altına alamıyor. Sağlık yetkililerine duyulan güvensizlik, başlıca engellerden birini oluşturuyor. Bayram tatili sırasında, çeşitli silahlı gruplar arasındaki çatışmanın zaten durumu kritik hale getirdiği Kuzey Kivu'da sağlık görevlilerine saldırıldı."
+  },
   {
    "id": "8f89b408ea41d29c",
    "title": "Trump plans to ban money transfers from the US to Somalia",
