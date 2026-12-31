@@ -1,11 +1,11 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-31T08:21:16.340544+00:00",
+ "generated_at": "2026-12-31T16:38:24.498192+00:00",
  "sources": [
   {
    "source": "BBC",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "source": "Al Jazeera",
@@ -1378,67 +1378,6 @@
    ],
    "title_tr": "KDC: Kitona'daki FDLR savaşçılarının kışlalanması projesi Kinşasa ve Kigali'yi bölüyor",
    "summary_tr": "Edindiğimiz bilgilere göre Demokratik Kongo Cumhuriyeti'nde hükümet, Ocak 2027'nin sonundan önce Ruanda Demokratik Kurtuluş Güçleri'nden (FDLR) savaşçıların Kitona toplanma alanına ilk nakil dalgasını gerçekleştirmeyi umuyor. Bu mesele Kinşasa ile Kigali arasındaki ilişkileri zehirliyor; Ruanda makamları, Kongo kuvvetlerini şu eylemleri sürdürmekle suçluyor:"
-  },
-  {
-   "id": "93eb22321c49cda5",
-   "title": "RD Congo : les combats dans la Ruzizi perturbent les marchés d’Uvira",
-   "summary": "🇨🇩 À Uvira, en République démocratique du Congo, les prix de certains produits alimentaires s’envolent sur les marchés. Les affrontements dans la plaine voisine de la Ruzizi perturbent les approvisionnements. L’inflation pèse sur les habitants.",
-   "link": "https://www.france24.com/fr/vid%C3%A9o/20261217-rd-congo-les-combats-dans-la-ruzizi-perturbent-les-march%C3%A9s-d-uvira",
-   "source": "France 24 (FR)",
-   "published": "2026-12-17T14:51:00+00:00",
-   "found": "2026-12-17T18:55:54.280573+00:00",
-   "priority": "normal",
-   "tags": [
-    "affrontements",
-    "combats"
-   ],
-   "title_tr": "Demokratik Kongo Cumhuriyeti: Ruzizi'deki çatışmalar Uvira pazarlarını olumsuz etkiliyor",
-   "summary_tr": "🇨🇩 Demokratik Kongo Cumhuriyeti'nin Uvira kentinde bazı gıda ürünlerinin fiyatları pazarlarda hızla yükseliyor. Yakınlardaki Ruzizi Ovası'nda yaşanan çatışmalar tedarikleri aksatıyor. Enflasyon halkın sırtına yük oluyor."
-  },
-  {
-   "id": "b0cb4e11c36dcde3",
-   "title": "RDC: les menaces du chef de l’armée ougandaise illustrent «un nouveau narratif autour de populations ougandophones»",
-   "summary": "« En Ituri, la protection des locuteurs d’ougandais est désormais la priorité n°1. J’ai donné l’ordre d’étendre notre territoire », a lancé le 16 décembre le chef de l’armée ougandaise et fils du président, au sujet de cette province de l’est de la RDC. Fin novembre, Muhoozi Kainerugaba avait menacé de faire avancer ses troupes sur le territoire congolais, provoquant des tensions diplomatiques ent",
-   "link": "https://www.rfi.fr/fr/afrique/20261217-rdc-les-menaces-du-chef-de-l-arm%C3%A9e-ougandaise-illustrent-un-nouveau-narratif-autour-de-populations-ougandophones",
-   "source": "RFI (FR)",
-   "published": "2026-12-17T12:42:12+00:00",
-   "found": "2026-12-17T13:59:24.140254+00:00",
-   "priority": "normal",
-   "tags": [
-    "armee"
-   ],
-   "title_tr": "Kongo Demokratik Cumhuriyeti: Uganda ordusu komutanının tehditleri, \"Uganda dilini konuşan halklara yönelik yeni bir söylemi\" ortaya koyuyor",
-   "summary_tr": "\"İturi'de artık Uganda dilini konuşanların korunması 1 numaralı önceliktir. 16 Aralık'ta Uganda ordusunun komutanı ve cumhurbaşkanının oğlu, Demokratik Kongo Cumhuriyeti'nin doğusundaki bu eyaletle ilgili olarak \"Topraklarımızı genişletme emri verdim\" dedi. Kasım ayı sonunda Muhoozi Kainerugaba, birliklerini Kongo topraklarına ilerletmekle tehdit etmiş ve bu da diplomatik gerilimlere yol açmıştı."
-  },
-  {
-   "id": "86240e258e123a87",
-   "title": "Why have Belgian police raided property linked to DRC President Tshisekedi?",
-   "summary": "A group of NGOs has filed a complaint in Brussels over alleged misappropriation ‌of ⁠mining revenues and resources.",
-   "link": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-17T12:25:37+00:00",
-   "found": "2026-12-17T13:59:23.318764+00:00",
-   "priority": "normal",
-   "tags": [
-    "police"
-   ],
-   "title_tr": "Belçika polisi neden DRC Devlet Başkanı Tshisekedi ile bağlantılı mülklere baskın düzenledi?",
-   "summary_tr": "Bir grup STK, madencilik gelirlerinin ve kaynaklarının zimmete geçirildiği iddiasıyla Brüksel'de şikâyette bulundu."
-  },
-  {
-   "id": "494941a43854c390",
-   "title": "To fight Ebola, pressure Rwanda, Uganda to end Congo war, Nobel laureate Mukwege says",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMTI5YW5rS01rRWI0X044ZUowd29kZEVjakx5bURQV282c05ZbWFlWDFPZUpidXdycURVUmJoYlAzMlNKb0tUeTRsZHdCRHlBRDBuN1JZdVVOYnNfZjRTcGhIR3FSQm00VERMOHA2cm1Zb3NnNmhmVHB4S05Wck9GMkptMk96SUUzWjRtZm5yUmZBRW13TkMxUVlELVg5c2gtRTY1REpvbmR2cFYyTjFwU3BuSU5pZjlXZWhjT1h5dnB6X2c2alFUUGwwcGJsZHYzbjhlcXZwbzRoTU5ZWE82Z1dB?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-17T12:00:00+00:00",
-   "found": "2026-12-17T13:59:24.671999+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "war"
-   ],
-   "title_tr": "Nobel ödüllü Mukwege, Ebola ile mücadele için Ruanda ve Uganda'ya Kongo savaşını sona erdirmeleri yönünde baskı yapılması gerektiğini söylüyor"
   }
  ]
 }
