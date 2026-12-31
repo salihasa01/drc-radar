@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-31T16:38:24.498192+00:00",
+ "generated_at": "2026-12-31T22:29:05.734373+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -44,6 +44,51 @@
   }
  ],
  "items": [
+  {
+   "id": "52502b0f2d2c910e",
+   "title": "Rétrospective de 2026 : nos correspondants nous racontent leur évènement marquant de l'année",
+   "summary": "A l'occasion du dernier journal de l'Afrique de l'année, nos correspondants nous racontent l'évènement qui les a marqués en 2026. De la visite historique du Pape Léon XIV au Cameroun en passant par la nouvelle épidémie Ebola déclarée en RD Congo sans oublier les Jeux Olympiques de la jeunesse à Dakar, les premiers sur le continent africain.",
+   "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261231-r%C3%A9trospective-de-2026-nos-correspondants-nous-racontent-leur-%C3%A9v%C3%A8nement-marquant-de-l-ann%C3%A9e",
+   "source": "France 24 (FR)",
+   "published": "2026-12-31T21:46:37+00:00",
+   "found": "2026-12-31T22:28:56.649683+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola"
+   ],
+   "title_tr": "2026'ya Bakış: Muhabirlerimiz bize yılın önemli olaylarını anlatıyor",
+   "summary_tr": "Yılın son Afrika haber bülteni vesilesiyle, muhabirlerimiz bize 2026 yılında kendilerini etkileyen olayı anlatıyor. Papa XIV. Leo'nun Kamerun'a yaptığı tarihi ziyaretten Demokratik Kongo Cumhuriyeti'nde ilan edilen yeni Ebola salgınına ve Afrika kıtasında ilk kez düzenlenen Dakar Gençlik Olimpiyat Oyunları'na kadar birçok olaydan bahsediyorlar."
+  },
+  {
+   "id": "f1b3a7222173b8d5",
+   "title": "Est de la RDC: le FRN et Kinshasa annoncent l'entrée en vigueur d'une «pause humanitaire» d'un mois",
+   "summary": "Le Front pour la refondation de la nation (FRN) et le gouvernement de la République démocratique du Congo ont annoncé ce jeudi 31 décembre, dans un communiqué, un accord pour un cessez-le-feu d'une durée d'un mois « renouvelable par accord des parties ». Selon le communiqué, la « pause humanitaire » est entrée en vigueur à 22h (heure locale, 21h TU).",
+   "link": "https://www.rfi.fr/fr/afrique/20261231-est-de-la-rdc-le-frn-et-kinshasa-annoncent-l-entr%C3%A9e-en-vigueur-d-une-pause-humanitaire-d-un-mois",
+   "source": "RFI (FR)",
+   "published": "2026-12-31T21:25:01+00:00",
+   "found": "2026-12-31T22:28:56.854364+00:00",
+   "priority": "normal",
+   "tags": [
+    "cessez-le-feu"
+   ],
+   "title_tr": "Kongo Demokratik Cumhuriyeti'nin doğusu: FRN ve Kinşasa, bir aylık bir \"insani ateşkesin\" yürürlüğe girdiğini duyurdu",
+   "summary_tr": "Ulusu Yeniden Kurma Cephesi (FRN) ve Demokratik Kongo Cumhuriyeti hükümeti, 31 Aralık Perşembe günü yaptıkları bir açıklamayla \"tarafların mutabakatıyla yenilenebilecek\" bir aylık ateşkes anlaşması yaptıklarını duyurdu. Açıklamaya göre \"insani yardım arası\" yerel saatle 22.00'de (UTC 21.00) yürürlüğe girdi."
+  },
+  {
+   "id": "c6555894b106c3b9",
+   "title": "Congo and rebel groups agree to one-month ceasefire for delivery of humanitarian aid",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSDRlbHB5cDhoTVdtMTBQU3lYbXpCdWNnekFoMWRLYzBRV3pmbXVSRFNKbm1KRGV5aUZZSkp4QTVjS0QyRHVESGtMX2xyMHZjVExMRWJTV0ZxZzZhUzkxeDkxazdTc1ZTbTVMY2V0bzJ2cjBETWk2YjFOZzAtRUxuNWZsR3ZhaWpKTWNCcDlab3p6ejFGWVUyMS16bFIwajhPYm1xZmx4SFhURi1xMVVR?oc=5",
+   "source": "AP",
+   "published": "2026-12-31T20:29:00+00:00",
+   "found": "2026-12-31T22:28:57.595095+00:00",
+   "priority": "normal",
+   "tags": [
+    "ceasefire",
+    "rebel"
+   ],
+   "title_tr": "Kongo ve isyancı gruplar, insani yardımın ulaştırılması için bir aylık ateşkes üzerinde anlaştı"
+  },
   {
    "id": "f5955ea1dd611f85",
    "title": "New Ebola health facility inaugurated in eastern Congo",
