@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2027-01-01T03:07:15.320571+00:00",
+ "generated_at": "2027-01-01T11:40:04.282590+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -35,7 +35,7 @@
   {
    "source": "AP",
    "ok": true,
-   "count": 15
+   "count": 13
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,36 @@
   }
  ],
  "items": [
+  {
+   "id": "4aca4e528a50fe22",
+   "title": "Escalade entre le Soudan et l'Éthiopie, cessez-le-feu en RDC, Ebola court toujours : l'hebdo Afrique",
+   "summary": "",
+   "link": "https://www.france24.com/fr/afrique/20270101-escalade-entre-soudan-%C3%A9thiopie-cessez-le-feu-rdc-ebola-court-toujours-l-hebdo-afrique",
+   "source": "France 24 (FR)",
+   "published": "2027-01-01T11:18:55+00:00",
+   "found": "2027-01-01T11:39:56.851791+00:00",
+   "priority": "normal",
+   "tags": [
+    "cessez-le-feu",
+    "ebola"
+   ],
+   "title_tr": "Sudan ile Etiyopya arasındaki gerginlik, Demokratik Kongo Cumhuriyeti'nde ateşkes ve Ebola hâlâ yükselişte: Africa Weekly"
+  },
+  {
+   "id": "22dfbf089e2f819c",
+   "title": "RDC: «Ebola continue de se propager vers de nouvelles zones où les structures sanitaires sont peu préparées»",
+   "summary": "En République démocratique du Congo, l’année commence sous la pression d’Ebola, avec plus de 14 000 cas confirmés et plus de 7 000 décès, selon les derniers chiffres de l’Institut national de santé publique (INSP). À Butembo, au Nord-Kivu, Médecins sans frontières (MSF) appuie la riposte, alors que les financements et les primes des agents restent fragiles. Quel bilan dresser au Nord-Kivu et dans ",
+   "link": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20270101-rdc-ebola-continue-de-se-propager-vers-de-nouvelles-zones-o%C3%B9-les-structures-sanitaires-sont-peu-pr%C3%A9par%C3%A9es",
+   "source": "RFI (FR)",
+   "published": "2027-01-01T06:01:06+00:00",
+   "found": "2027-01-01T11:39:57.003097+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola"
+   ],
+   "title_tr": "Demokratik Kongo Cumhuriyeti: “Ebola, sağlık yapılarının yetersiz hazırlandığı yeni alanlara yayılmaya devam ediyor”",
+   "summary_tr": "Ulusal Halk Sağlığı Enstitüsü'nün (INSP) son rakamlarına göre, Demokratik Kongo Cumhuriyeti'nde yıl, 14.000'den fazla doğrulanmış vaka ve 7.000'den fazla ölümle Ebola'nın baskısı altında başlıyor. Kuzey Kivu'nun Butembo kentinde Sınır Tanımayan Doktorlar (MSF) müdahaleyi destekliyor, finansman ve acente primleri ise kırılgan olmaya devam ediyor. Kuzey Kivu ve Türkiye'de nasıl bir değerlendirme yapılabilir?"
+  },
   {
    "id": "cf59d2d89e6e041f",
    "title": "RDC: nouveau bilan des inondations, le gouvernement prépare une deuxième phase d’assistance",
@@ -120,6 +150,21 @@
     "rebel"
    ],
    "title_tr": "Kongo ve isyancı gruplar, insani yardımın ulaştırılması için bir aylık ateşkes üzerinde anlaştı"
+  },
+  {
+   "id": "b7e9f75819076d92",
+   "title": "Congo and Rwanda-backed rebels announce one-month pause in fighting in east",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWlMxQXEtZ25raEZzd1d6Uy14T200Y3ZSNnVSZnNqWUJvTmFPdm0tc2JSa09iR2pnek1LaTRneHlpdzUxdVIyWThhS1JEQlFKeTdnTEVHYjQtUnFUcmZsQjMxOWMyOUo4MWwzN1hRaDJtUFFxU2NXd013M3JQaE83bldfeUxLTndad2lBZ0ZKTGt4Vm1ZaVBfdzN5NWpVUVRZaDFPSXB4RE9YcnUxdExsTmYyM3c?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-31T19:37:58+00:00",
+   "found": "2027-01-01T11:39:57.407503+00:00",
+   "priority": "normal",
+   "tags": [
+    "fighting",
+    "rebels"
+   ],
+   "title_tr": "Kongo ve Ruanda destekli isyancılar doğudaki çatışmalara bir ay ara verildiğini duyurdu"
   },
   {
    "id": "f5955ea1dd611f85",
@@ -1425,36 +1470,6 @@
    ],
    "title_tr": "DSÖ başkanı, Kongo'nun Ebola'yı yenme çabasını zorlaştıran çatışmanın sona ermesi çağrısında bulundu",
    "summary_tr": "Sağlık merkezlerine yönelik saldırılar ve yerinden edilme, 6.600'den fazla kişinin ölümüne neden olan salgını kontrol altına alma çabalarını engellemektedir."
-  },
-  {
-   "id": "217148b29560fda8",
-   "title": "WHO chief arrives in Congo to push for truce in the rebel conflict disrupting Ebola response",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWpNRzFKUmpsbEJjakRzNGF3VDFpUUxCdFhLR3Q2UVR2aVFqQ2lvR0pwOXVLaVBpZGR6UlRRSUtzSW1Dc3VsdVMwckdZc1VRYnBNYXlrVHEtdXdaMklCeWwwa2lwMGlGZjEzR2phQ0lSdEpUMDVlazJud3ZOS2lFRDhNaHBVMjZ1ekdqT0hpNXROZDI5bUFaYkZZcEVqM1ha?oc=5",
-   "source": "AP",
-   "published": "2026-12-18T08:53:00+00:00",
-   "found": "2026-12-18T14:42:47.242250+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "rebel"
-   ],
-   "title_tr": "DSÖ Başkanı, Ebola müdahalesini aksatan isyancı çatışmasında ateşkesi teşvik etmek için Kongo'ya geldi"
-  },
-  {
-   "id": "ec615f1b71e10431",
-   "title": "RDC: le projet de cantonnement des combattants du FDLR à Kitona divise Kinshasa et Kigali",
-   "summary": "En République démocratique du Congo, selon nos informations, le gouvernement espère organiser une première vague de transferts de combattants des Forces démocratiques de libération du Rwanda (FDLR) vers le site de cantonnement de Kitona, avant la fin janvier 2027. Cette question empoisonne les relations entre Kinshasa et Kigali, les autorités rwandaises accusent les forces congolaises d'entretenir",
-   "link": "https://www.rfi.fr/fr/afrique/20261218-rdc-le-projet-de-cantonnement-des-combattants-du-fdlr-%C3%A0-kitona-divise-kinshasa-et-kigali",
-   "source": "RFI (FR)",
-   "published": "2026-12-18T04:05:46+00:00",
-   "found": "2026-12-18T07:54:28.085582+00:00",
-   "priority": "normal",
-   "tags": [
-    "fdlr"
-   ],
-   "title_tr": "KDC: Kitona'daki FDLR savaşçılarının kışlalanması projesi Kinşasa ve Kigali'yi bölüyor",
-   "summary_tr": "Edindiğimiz bilgilere göre Demokratik Kongo Cumhuriyeti'nde hükümet, Ocak 2027'nin sonundan önce Ruanda Demokratik Kurtuluş Güçleri'nden (FDLR) savaşçıların Kitona toplanma alanına ilk nakil dalgasını gerçekleştirmeyi umuyor. Bu mesele Kinşasa ile Kigali arasındaki ilişkileri zehirliyor; Ruanda makamları, Kongo kuvvetlerini şu eylemleri sürdürmekle suçluyor:"
   }
  ]
 }
