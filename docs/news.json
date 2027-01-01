@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2026-12-31T22:29:05.734373+00:00",
+ "generated_at": "2027-01-01T03:07:15.320571+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -35,7 +35,7 @@
   {
    "source": "AP",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,38 @@
   }
  ],
  "items": [
+  {
+   "id": "cf59d2d89e6e041f",
+   "title": "RDC: nouveau bilan des inondations, le gouvernement prépare une deuxième phase d’assistance",
+   "summary": "À Kinshasa, capitale de la République démocratique du Congo (RDC), les inondations continuent de semer la mort et de laisser des familles dans l’angoisse. Le bilan s’alourdit : 123 morts, huit disparus. Face à cette tragédie, le gouvernement promet d’intensifier les recherches, l’assistance aux sinistrés et surtout de préparer leur réinstallation loin des zones dangereuses. Réuni en urgence sous l",
+   "link": "https://www.rfi.fr/fr/afrique/20261231-rdc-nouveau-bilan-des-inondations-le-gouvernement-pr%C3%A9pare-une-deuxi%C3%A8me-phase-d-assistance",
+   "source": "RFI (FR)",
+   "published": "2026-12-31T23:59:21+00:00",
+   "found": "2027-01-01T03:07:08.168178+00:00",
+   "priority": "high",
+   "tags": [
+    "morts"
+   ],
+   "title_tr": "DRC: yeni sel değerlendirmesi, hükümet yardımın ikinci aşamasını hazırlıyor",
+   "summary_tr": "Demokratik Kongo Cumhuriyeti'nin (DRC) başkenti Kinşasa'da seller ölümlere yol açmaya ve aileleri acı içinde bırakmaya devam ediyor. Ölü sayısı artıyor: 123 ölü, sekizi kayıp. Bu trajediyle karşı karşıya kalan hükümet, araştırmaları yoğunlaştırma, mağdurlara yardım etme ve her şeyden önce onların tehlikeli bölgelerden uzağa yerleştirilmesi için hazırlık yapma sözü veriyor. Acilen toplandı"
+  },
+  {
+   "id": "986330f993f6c014",
+   "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+   "summary": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.",
+   "link": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-31T23:45:46+00:00",
+   "found": "2027-01-01T03:07:07.852038+00:00",
+   "priority": "normal",
+   "tags": [
+    "ebola",
+    "fighting",
+    "rebel"
+   ],
+   "title_tr": "DR Kongo ve isyancı ittifakı çatışmalarda 'insani duraklama' ilan etti",
+   "summary_tr": "Düşmanlıkların sona ermesi, Ebola virüsünün harap ettiği bölgelere çok ihtiyaç duyulan insani yardımların ulaştırılmasına olanak sağlayabilir."
+  },
   {
    "id": "52502b0f2d2c910e",
    "title": "Rétrospective de 2026 : nos correspondants nous racontent leur évènement marquant de l'année",
