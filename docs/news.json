@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2027-01-02T07:31:25.885254+00:00",
+ "generated_at": "2027-01-02T15:07:26.327362+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -25,17 +25,17 @@
   {
    "source": "RFI (FR)",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "source": "Reuters",
    "ok": true,
-   "count": 100
+   "count": 92
   },
   {
    "source": "AP",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 16
   },
   {
    "source": "Africa Intelligence",
@@ -58,6 +58,21 @@
    ],
    "title_tr": "AB, AES ile ilişkilerin yeniden başlatılması çağrısında bulunuyor: \"Her şeyden önce, Sahel'i diğer güçlere terk etmemekle ilgilidir.\"",
    "summary_tr": "Yeni yılın başlangıcıyla birlikte RFI, size 2027 yılında Afrika gündemini şekillendirecek önemli anlara ve konulara dair kısa bir öngörü turu sunuyor. Sahel bölgesinde iş birliği ve güvenlik, Demokratik Kongo Cumhuriyeti'nde çok boyutlu kriz, yeniden yapılanma sürecindeki bir dünyada bölgesel kurumların zayıflaması. Bu yılın başında Afrika'dan gelen özel konuğumuz, ... merkezinin icra direktörü Gilles Yabi."
+  },
+  {
+   "id": "40fe7483ec7adbb5",
+   "title": "RDC: dans les Kivu, une nouvelle forme de solidarité s'organise autour du skate et de la trottinette",
+   "summary": "Une quarantaine de skaters et de trottinettistes installés entre Goma et Bukavu s’apprêtent à fêter leur première année d’existence en tant que « crew ». Surnommés les Kivu Riders, eux qui n’ont connu que la guerre dans leur région ont trouvé dans ce club une nouvelle famille et une nouvelle forme de solidarité.",
+   "link": "https://www.rfi.fr/fr/afrique/20270102-rdc-dans-les-kivu-une-nouvelle-forme-de-solidarit%C3%A9-s-organise-autour-du-skate-et-de-la-trottinette",
+   "source": "RFI (FR)",
+   "published": "2027-01-02T06:11:39+00:00",
+   "found": "2027-01-02T15:07:20.365304+00:00",
+   "priority": "normal",
+   "tags": [
+    "guerre"
+   ],
+   "title_tr": "Demokratik Kongo Cumhuriyeti: Kivus'ta kaykay ve scooter etrafında yeni bir dayanışma biçimi örgütleniyor",
+   "summary_tr": "Goma ve Bukavu arasında yaşayan yaklaşık kırk patenci ve scooter sürücüsü, bir \"ekip\" olarak varoluşlarının ilk yılını kutlamaya hazırlanıyor. Kivu Binicileri lakaplı, bölgelerinde sadece savaşı bilenler bu kulüpte yeni bir aile ve yeni bir dayanışma biçimi bulmuşlardır."
   },
   {
    "id": "3dc327bc0105fc42",
@@ -1466,21 +1481,6 @@
    ],
    "title_tr": "Demokratik Kongo Cumhuriyeti: IMF, ekonomiyi desteklemek ve Ebola ile mücadele etmek için 755 milyon dolar serbest bıraktı",
    "summary_tr": "Uluslararası Para Fonu, Demokratik Kongo Cumhuriyeti için para musluklarını açıyor. IMF Yönetim Kurulu, iki ekonomik programı inceledikten sonra 18 Aralık 2020 Cuma günü yaklaşık 755 milyon dolarlık yeni ödemeyi onayladı. Doğudaki savaş, Ebola ile ilgili sağlık krizi ve [eklentiler] nedeniyle baskı altında olan Kinşasa için önemli bir mali destek."
-  },
-  {
-   "id": "8e51c5131243dcc2",
-   "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzAwMUUzbENUT0ZhSHBMcS1tQTN2aXZTakhqbV9SRDJta3dic0VQUkZFdjZsWWY1WVhnamVISVdoYWgzSXlTUW1XUFBPWHZMY2Z6T0htWERtSldZN0R1eU8xeWQwYmg1WGF2SzlRUzYwZWpXZHJjcElKZ0lYQ3h0dGgzV08?oc=5",
-   "source": "AP",
-   "published": "2026-12-19T11:48:00+00:00",
-   "found": "2026-12-19T14:28:11.776833+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "violence"
-   ],
-   "title_tr": "DSÖ başkanı, şiddetin Ebola müdahalesini engellediği Doğu Kongo'da ateşkesi teşvik etmek için bölgeye geldi"
   }
  ]
 }
