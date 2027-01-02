@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2027-01-01T19:29:18.367864+00:00",
+ "generated_at": "2027-01-02T00:54:26.814195+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -35,7 +35,7 @@
   {
    "source": "AP",
    "ok": true,
-   "count": 15
+   "count": 17
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,60 @@
   }
  ],
  "items": [
+  {
+   "id": "3dc327bc0105fc42",
+   "title": "Est de la RDC: la trêve déjà fragilisée, le FRN dénonce des attaques",
+   "summary": "Dans l'est de la RDC, les rebelles du Front pour la refondation de la nation (FRN) ont dénoncé, vendredi 1er janvier, des attaques subies quelques heures seulement après l'entrée en vigueur de la « pause humanitaire » d'un mois renouvelable, signée avec le gouvernement congolais. La plupart des observateurs se font peu d'illusions sur l'effectivité de cette nouvelle trêve.",
+   "link": "https://www.rfi.fr/fr/afrique/20270101-est-de-la-rdc-la-tr%C3%AAve-d%C3%A9j%C3%A0-fragilis%C3%A9e-le-frn-d%C3%A9noncent-des-attaques",
+   "source": "RFI (FR)",
+   "published": "2027-01-01T22:19:14+00:00",
+   "found": "2027-01-02T00:54:16.939863+00:00",
+   "priority": "normal",
+   "tags": [
+    "rebelles"
+   ]
+  },
+  {
+   "id": "356de146ef7c16ce",
+   "title": "RD Congo : trêve d'un mois dans l'est entre les forces gouvernementales et les rebelles du FRN",
+   "summary": "Dans l'est de la République démocratique du Congo, les forces gouvernementales et les rebelles du FRN, soutenus par le Rwanda, ont signé un accord de « pause humanitaire » d’un mois renouvelable.. Cet accord a été négocié sous la médiation de plusieurs acteurs, notamment le Qatar et les Etats… Objectif : permettre l'acheminement de l'aide humanitaire dans les zones touchées par le conflit.",
+   "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20270101-rd-congo-une-tr%C3%AAve-d-un-mois-dans-l-est-entre",
+   "source": "France 24 (FR)",
+   "published": "2027-01-01T21:57:37+00:00",
+   "found": "2027-01-02T00:54:16.798395+00:00",
+   "priority": "normal",
+   "tags": [
+    "rebelles"
+   ]
+  },
+  {
+   "id": "dfd117513a157a7b",
+   "title": "DR Congo and rebel alliance agree to month-long ceasefire",
+   "summary": "In eastern DR Congo, the government and Rwanda-backed rebels agree to a month-long humanitarian truce aimed at allowing aid to reach civilians caught in the conflict. Meanwhile, in Mauritania, rising costs are fuelling a bread supply crisis, squeezing bakers and retailers and making it harder for residents to access their daily staple. And in Nigeria, the presidential campaign enters its final str",
+   "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
+   "source": "France 24",
+   "published": "2027-01-01T21:31:53+00:00",
+   "found": "2027-01-02T00:54:16.706093+00:00",
+   "priority": "normal",
+   "tags": [
+    "ceasefire",
+    "rebel",
+    "rebels"
+   ]
+  },
+  {
+   "id": "94430611c7272fdf",
+   "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
+   "summary": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-01T20:41:10+00:00",
+   "found": "2027-01-02T00:54:16.571851+00:00",
+   "priority": "normal",
+   "tags": [
+    "insecurity"
+   ]
+  },
   {
    "id": "23158592a94125f9",
    "title": "Retro 2026 : nos correspondants racontent leur événement marquant de l'année",
@@ -1453,21 +1507,6 @@
    ],
    "title_tr": "DSÖ Başkanı'nın ziyaret ettiği Demokratik Kongo Cumhuriyeti'ndeki Ebola salgını: Güvensizlik salgına karşı müdahaleyi etkiliyor",
    "summary_tr": "Ebola salgını, ilan edilmesinden yedi ay sonra Demokratik Kongo Cumhuriyeti'nde (DKC) yıkıma neden olmaya devam ediyor. DSÖ Direktörü Tedros Adhanom Ghebreyesus, yedi ay içinde üçüncü resmi ziyareti için 17 Aralık Perşembe gününden beri Kinşasa'da bulunuyor. Akredite diplomatik heyet, Kongo Ulusal Piskoposluk Konferansı (Cenco) Genel Sekreteri Peder Donatien N'shole ve"
-  },
-  {
-   "id": "1a6fe209df966e19",
-   "title": "IMF unlocks $755 million for Congo as Ebola outbreak spreads",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcjhvZU9SSFkyeTBkNzBKTFRXSVp1aVNuRWNpY3d4SjBKdENNQ0dVYi1saFR4TzRfUHRmc3Y4U2taNVQ1TmRZSVo4cEtPT1FaOThpVDN4d3ZWVkFQMkZ1VVk3elZTVFVjZDZMVzRmMGMzUTVodEh1cFJ4XzB1Y0hIcDA3RHJSZElYN0VJVVl2V1htQmN1TzdPWFBHWldVTmtFZ3dIUlRTZVNqdk1OaU5ocTJ3WkZDRzY5MzZBLXQ3eWtUQQ?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-18T23:15:44+00:00",
-   "found": "2026-12-19T08:25:33.210596+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "outbreak"
-   ],
-   "title_tr": "IMF, Ebola salgını yayılırken Kongo'ya 755 milyon dolar aktarıyor"
   }
  ]
 }
