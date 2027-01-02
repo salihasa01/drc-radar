@@ -1,6 +1,6 @@
 {
  "title": "DRC Güvenlik Radarı",
- "generated_at": "2027-01-02T00:54:26.814195+00:00",
+ "generated_at": "2027-01-02T07:31:25.885254+00:00",
  "sources": [
   {
    "source": "BBC",
@@ -34,8 +34,8 @@
   },
   {
    "source": "AP",
-   "ok": true,
-   "count": 17
+   "ok": false,
+   "count": 0
   },
   {
    "source": "Africa Intelligence",
@@ -44,6 +44,21 @@
   }
  ],
  "items": [
+  {
+   "id": "f910fbd4d483314e",
+   "title": "L'UE appelle à renouer avec l'AES: «Il s'agit avant tout de ne pas abandonner le Sahel aux autres puissances»",
+   "summary": "Avec la nouvelle année qui s'ouvre, RFI vous propose une petite tournée prospective des moments et sujets forts qui animeront l'actualité africaine en 2027. Coopération et sécurité au Sahel, crise multidimensionnelle en RDC, affaiblissement des institutions régionales dans un monde en pleine recomposition. Le Grand Invité Afrique de ce début d'année est Gilles Yabi, directeur exécutif du centre de",
+   "link": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20270102-l-ue-appelle-%C3%A0-renouer-avec-l-aes-il-s-agit-avant-tout-de-ne-pas-abandonner-le-sahel-aux-autres-puissances",
+   "source": "RFI (FR)",
+   "published": "2027-01-02T06:31:18+00:00",
+   "found": "2027-01-02T07:31:08.593542+00:00",
+   "priority": "normal",
+   "tags": [
+    "securite"
+   ],
+   "title_tr": "AB, AES ile ilişkilerin yeniden başlatılması çağrısında bulunuyor: \"Her şeyden önce, Sahel'i diğer güçlere terk etmemekle ilgilidir.\"",
+   "summary_tr": "Yeni yılın başlangıcıyla birlikte RFI, size 2027 yılında Afrika gündemini şekillendirecek önemli anlara ve konulara dair kısa bir öngörü turu sunuyor. Sahel bölgesinde iş birliği ve güvenlik, Demokratik Kongo Cumhuriyeti'nde çok boyutlu kriz, yeniden yapılanma sürecindeki bir dünyada bölgesel kurumların zayıflaması. Bu yılın başında Afrika'dan gelen özel konuğumuz, ... merkezinin icra direktörü Gilles Yabi."
+  },
   {
    "id": "3dc327bc0105fc42",
    "title": "Est de la RDC: la trêve déjà fragilisée, le FRN dénonce des attaques",
@@ -55,7 +70,9 @@
    "priority": "normal",
    "tags": [
     "rebelles"
-   ]
+   ],
+   "title_tr": "Doğu Demokratik Kongo Cumhuriyeti: Zaten kırılgan olan ateşkes, FRN'nin saldırıları kınamasıyla daha da zayıfladı",
+   "summary_tr": "Kongo Demokratik Cumhuriyeti'nin doğusunda, Ulusu Yeniden Kurma Cephesi (FRN) isyancıları, Kongo hükümeti ile imzalanan bir aylık yenilenebilir \"insani ateşkesin\" yürürlüğe girmesinden sadece birkaç saat sonra, 1 Ocak Cuma günü maruz kaldıkları saldırıları kınadı. Gözlemcilerin çoğu, bu yeni ateşkesin etkinliği konusunda pek yanılgıya kapılmıyor."
   },
   {
    "id": "356de146ef7c16ce",
@@ -68,7 +85,9 @@
    "priority": "normal",
    "tags": [
     "rebelles"
-   ]
+   ],
+   "title_tr": "Demokratik Kongo Cumhuriyeti: Doğu'da hükümet güçleri ile FRN isyancıları arasında bir aylık ateşkes",
+   "summary_tr": "Demokratik Kongo Cumhuriyeti'nin doğusunda, hükümet güçleri ve Ruanda destekli FRN isyancıları, bir ay süreyle geçerli olacak ve yenilenebilir bir \"insani yardım arası\" anlaşması imzaladılar. Bu anlaşma, Katar ve ABD başta olmak üzere çeşitli aktörlerin arabuluculuğuyla müzakere edildi. Amaç: İnsani yardımın çatışmalardan etkilenen bölgelere ulaştırılmasını sağlamak."
   },
   {
    "id": "dfd117513a157a7b",
@@ -83,7 +102,9 @@
     "ceasefire",
     "rebel",
     "rebels"
-   ]
+   ],
+   "title_tr": "Demokratik Kongo Cumhuriyeti ve isyancı ittifakı bir aylık ateşkes üzerinde anlaştı",
+   "summary_tr": "Doğu Demokratik Kongo Cumhuriyeti'nde hükümet ve Ruanda destekli isyancılar, çatışmanın ortasında kalan sivillere yardım ulaştırılmasını sağlamak amacıyla bir aylık insani ateşkes üzerinde anlaştı. Bu arada Moritanya'da artan maliyetler ekmek tedarik krizini körüklüyor, fırıncıları ve perakendecileri zorluyor ve halkın günlük temel gıda maddesine erişimini zorlaştırıyor. Nijerya'da ise cumhurbaşkanlığı seçim kampanyası son aşamasına giriyor."
   },
   {
    "id": "94430611c7272fdf",
@@ -96,7 +117,9 @@
    "priority": "normal",
    "tags": [
     "insecurity"
-   ]
+   ],
+   "title_tr": "Goma sakinleri, devam eden güvenlik sorunları karşısında 2027 için umutlarını koruyor",
+   "summary_tr": "Goma sakinleri, devam eden çatışmalara ve derinleşen insani krize rağmen 2024'ü barış umuduyla karşıladı."
   },
   {
    "id": "23158592a94125f9",
@@ -1458,55 +1481,6 @@
     "violence"
    ],
    "title_tr": "DSÖ başkanı, şiddetin Ebola müdahalesini engellediği Doğu Kongo'da ateşkesi teşvik etmek için bölgeye geldi"
-  },
-  {
-   "id": "3294a796f868728f",
-   "title": "UN extends peacekeeping mission in DR Congo for a year",
-   "summary": "France-led UN resolution urges armed groups to halt violence in eastern DRC and calls for Rwandan troop withdrawal.",
-   "link": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-19T07:17:08+00:00",
-   "found": "2026-12-19T08:25:32.499615+00:00",
-   "priority": "normal",
-   "tags": [
-    "violence"
-   ],
-   "title_tr": "BM, Demokratik Kongo Cumhuriyeti'ndeki barış gücü misyonunu bir yıl uzattı",
-   "summary_tr": "Fransa öncülüğündeki BM kararı, silahlı grupları Demokratik Kongo Cumhuriyeti'nin (DKC) doğusundaki şiddeti durdurmaya çağırıyor ve Ruanda askerlerinin geri çekilmesini talep ediyor."
-  },
-  {
-   "id": "c70289765a594ec4",
-   "title": "RDC: le mandat de la Monusco renouvelé pour un an dans le Sud-Kivu",
-   "summary": "Le mandat de la Monusco a été renouvelé pour une nouvelle année lors d’un vote vendredi 18 décembre 2026 au Conseil de sécurité des Nations unies. Une année de plus qui pourrait voir le retour des casques bleus dans le Sud-Kivu, plus de deux ans après leur retrait.",
-   "link": "https://www.rfi.fr/fr/afrique/20261219-rdc-le-mandat-de-la-monusco-renouvel%C3%A9-pour-un-an-dans-le-sud-kivu",
-   "source": "RFI (FR)",
-   "published": "2026-12-19T04:02:05+00:00",
-   "found": "2026-12-19T08:25:32.795100+00:00",
-   "priority": "normal",
-   "tags": [
-    "casques bleus",
-    "monusco",
-    "securite"
-   ],
-   "title_tr": "Demokratik Kongo Cumhuriyeti: MONUSCO'nun Güney Kivu'daki görev süresi bir yıl uzatıldı",
-   "summary_tr": "MONUSCO'nun görev süresi, 18 Aralık 2026 Cuma günü Birleşmiş Milletler Güvenlik Konseyi'nde yapılan oylama ile bir yıl daha uzatıldı. Bu, mavi berelilerin çekilmelerinden iki yıldan uzun bir süre sonra Güney Kivu'ya geri dönebilecekleri bir yıl daha olabilir."
-  },
-  {
-   "id": "e4c6120e42f9b59f",
-   "title": "Épidémie d'Ebola en RDC: l'insécurité influence la riposte, pointe le patron de l'OMS en visite",
-   "summary": "L’épidémie d’Ebola continue de faire des ravages en RDC, sept mois après sa déclaration. Le directeur de l’OMS, Tedros Adhanom Ghebreyesus, est à Kinshasa depuis jeudi 17 décembre pour sa troisième visite officielle en sept mois. Rencontre avec le corps diplomatique accrédité, Mgr Donatien N’shole, le secrétaire général de la Conférence épiscopale nationale du Congo (Cenco) ou encore la cheffe du ",
-   "link": "https://www.rfi.fr/fr/afrique/20261219-%C3%A9pid%C3%A9mie-d-ebola-en-rdc-l-ins%C3%A9curit%C3%A9-influence-la-riposte-pointe-le-patron-de-l-oms-en-visite",
-   "source": "RFI (FR)",
-   "published": "2026-12-19T04:00:52+00:00",
-   "found": "2026-12-19T08:25:32.798331+00:00",
-   "priority": "normal",
-   "tags": [
-    "ebola",
-    "insecurite",
-    "violences"
-   ],
-   "title_tr": "DSÖ Başkanı'nın ziyaret ettiği Demokratik Kongo Cumhuriyeti'ndeki Ebola salgını: Güvensizlik salgına karşı müdahaleyi etkiliyor",
-   "summary_tr": "Ebola salgını, ilan edilmesinden yedi ay sonra Demokratik Kongo Cumhuriyeti'nde (DKC) yıkıma neden olmaya devam ediyor. DSÖ Direktörü Tedros Adhanom Ghebreyesus, yedi ay içinde üçüncü resmi ziyareti için 17 Aralık Perşembe gününden beri Kinşasa'da bulunuyor. Akredite diplomatik heyet, Kongo Ulusal Piskoposluk Konferansı (Cenco) Genel Sekreteri Peder Donatien N'shole ve"
   }
  ]
 }
